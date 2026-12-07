@@ -1,0 +1,88 @@
+{
+  "source_checkout_commit": "fee38d30cef8b3380afd3cfd826ed60450bb2dfa",
+  "archived_on": "2026-11-28",
+  "files": [
+    {
+      "original_path": "experiments/bfcl/config_ar.yaml",
+      "archived_path": "experiments/bfcl/archive/stage4/config_ar.yaml",
+      "operation": "move",
+      "sha256": "f6aadc748a4c73c6efd42a505e2a7fa2646a6e289f7219213ecd4a8e2e47745e"
+    },
+    {
+      "original_path": "experiments/bfcl/config_ar_sanity.yaml",
+      "archived_path": "experiments/bfcl/archive/stage4/config_ar_sanity.yaml",
+      "operation": "move",
+      "sha256": "ddbd56f74eca3529677c79edcd7e720c4513ca28ecbc088beb08ea4738b1ac67"
+    },
+    {
+      "original_path": "experiments/bfcl/config_orig.yaml",
+      "archived_path": "experiments/bfcl/archive/stage4/config_orig.yaml",
+      "operation": "move",
+      "sha256": "710f370f4fb8369170c2ae6218e554f90c98d938798cf29108c70af83c9a2d85"
+    },
+    {
+      "original_path": "experiments/bfcl/config_rev.yaml",
+      "archived_path": "experiments/bfcl/archive/stage4/config_rev.yaml",
+      "operation": "move",
+      "sha256": "bf55261b993aa8263ef52e560f630ba0dc58f7e61a17874185e496af759beee9"
+    },
+    {
+      "original_path": "experiments/bfcl/config_sanity.yaml",
+      "archived_path": "experiments/bfcl/archive/stage4/config_sanity.yaml",
+      "operation": "move",
+      "sha256": "ed6b552241349448e0d9b8fb4bbd3453b2081ff5a5bb81ea51001744a3f5242d"
+    },
+    {
+      "original_path": "experiments/bfcl/config_smoke.yaml",
+      "archived_path": "experiments/bfcl/archive/stage4/config_smoke.yaml",
+      "operation": "move",
+      "sha256": "67010439b0b5d08aa35c54ebd004e151155091f7e4846a6cabb27d86862071a7"
+    },
+    {
+      "original_path": "experiments/bfcl/PREREG.md",
+      "archived_path": "experiments/bfcl/archive/stage4/PREREG.md",
+      "operation": "move",
+      "sha256": "acfe3226ba25c2f8d0e8f5c310bd109fa311d0a6c58f400916ef3ee5c6539e04"
+    },
+    {
+      "original_path": "experiments/bfcl/DECISIONS.md",
+      "archived_path": "experiments/bfcl/archive/stage4/DECISIONS.md",
+      "operation": "move",
+      "sha256": "b247efebf253b118fdce75b188bcf6c4f95c8b9ef567a51556fd8ac9cd510e66"
+    }
+  ],
+  "legacy_module_snapshots": [
+    {
+      "original_path": "experiments/bfcl/prep.py",
+      "archived_path": "experiments/bfcl/archive/stage4/prep.py",
+      "sha256": "3e7eb16b9fcb578524a705b0a899e307471901f5b3bd0925642565753b1c6b74"
+    },
+    {
+      "original_path": "experiments/bfcl/exp.py",
+      "archived_path": "experiments/bfcl/archive/stage4/exp.py",
+      "sha256": "81ff79c47d734f12bef37e03b6f78bbf0e05063792605b7b67e1eb6a0615507e"
+    },
+    {
+      "original_path": "experiments/bfcl/ar.py",
+      "archived_path": "experiments/bfcl/archive/stage4/ar.py",
+      "sha256": "6c99df2b7c22f43fa70311ae8216a8281edf4fb11229d6bd13f6f17e068f2cd1"
+    },
+    {
+      "original_path": "experiments/bfcl/score.py",
+      "archived_path": "experiments/bfcl/archive/stage4/score.py",
+      "sha256": "7027acc48dfb663eff4cd3da8d87ee05be0ec2a6d1811580022478bd12a693f2"
+    },
+    {
+      "original_path": "experiments/bfcl/analyze.py",
+      "archived_path": "experiments/bfcl/archive/stage4/analyze.py",
+      "sha256": "90e96c9e44d9bc2a23e73f4823379b4ff5c4520330104a6158f83e41ecc59523"
+    },
+    {
+      "original_path": "experiments/bfcl/lenient.py",
+      "archived_path": "experiments/bfcl/archive/stage4/lenient.py",
+      "sha256": "257092aeef2eb6404b603c1dc87ef2cf42d2237139815c4ea3d8e13e7a1204ed"
+    }
+  ],
+  "original_init_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "fresh_start_policy": "Historical source/configs archived byte-for-byte; no archived predictions, scores, or conclusions enter the new study. Historical prepared IDs serve only as exclusion metadata."
+}

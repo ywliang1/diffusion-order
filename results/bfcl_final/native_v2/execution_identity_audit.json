@@ -1,0 +1,79 @@
+{
+  "parent_freeze_sha256": "68f895eca0d4258d2202343e51be93a83877f4456e346f7fc11ed6161d9fdf72",
+  "identical_inputs": true,
+  "unchanged_scientific_modules": {
+    "decode.py": {
+      "identical_bytes": true,
+      "sha256": "5f5bbb38f3730a633a9cdc610b6559733c537ff6a6501c9a6ee402404367e588"
+    },
+    "score.py": {
+      "identical_bytes": true,
+      "sha256": "f221cd829de20d6bf567c45e177f210f0827f3ff05552597509840226246a4bd"
+    },
+    "reference.py": {
+      "identical_bytes": true,
+      "sha256": "77b4323bf9ce369536124c6df5ea2a7bd43e20220ef74628255f7ae9be4da28a"
+    },
+    "prepare.py": {
+      "identical_bytes": true,
+      "sha256": "d6bd28660cc7dd48c44c564fe738067a9421d0ef86e7f36715fb4f1bd59508ef"
+    },
+    "evaluate.py": {
+      "identical_bytes": true,
+      "sha256": "bc9626f8d4cf449ed2d57d5ac8fe0660c481655f49ba29fda4d10597c5e8690c"
+    }
+  },
+  "unchanged_worker_functions": [
+    "ar_decode",
+    "atomic_state",
+    "expected_runs",
+    "load_bundle",
+    "preflight",
+    "read_shard",
+    "run",
+    "stem",
+    "validate_trace",
+    "verify"
+  ],
+  "worker_plan": {
+    "llada": {
+      "shards": 3,
+      "questions": [
+        17,
+        17,
+        16
+      ],
+      "completions": [
+        85,
+        85,
+        80
+      ]
+    },
+    "dream": {
+      "shards": 4,
+      "questions": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "completions": [
+        65,
+        65,
+        60,
+        60
+      ]
+    },
+    "qwen": {
+      "shards": 1,
+      "questions": [
+        50
+      ],
+      "completions": [
+        100
+      ]
+    }
+  },
+  "total_completions": 600,
+  "no_prior_native_predictions": true
+}

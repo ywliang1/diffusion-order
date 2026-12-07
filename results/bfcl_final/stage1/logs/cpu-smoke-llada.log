@@ -1,0 +1,6 @@
+/data/rbg/users/linrui/llada/.venv/lib/python3.12/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:45<03:46, 45.26s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [01:43<03:31, 52.78s/it]Loading checkpoint shards:  50%|█████     | 3/6 [02:50<02:58, 59.50s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [03:55<02:03, 61.52s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [04:57<01:01, 61.56s/it]Loading checkpoint shards: 100%|██████████| 6/6 [05:21<00:00, 48.92s/it]Loading checkpoint shards: 100%|██████████| 6/6 [05:21<00:00, 53.57s/it]
+MODEL LOADED llada cpu seconds 341.23
+CPU smoke time limit reached
+FINISHED time_limited_partial 0 / 6

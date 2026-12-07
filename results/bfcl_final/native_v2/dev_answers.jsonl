@@ -1,0 +1,50 @@
+{"id": "live_multiple_1012-241-0", "ground_truth": [{"get_synthetic_locations": {"sort": ["created_at"], "offset": [0], "limit": [50], "filter": ["details:alpha,beta,gamma"]}}]}
+{"id": "live_multiple_1014-243-0", "ground_truth": [{"get_identity_provider_patch": {"tenant_id": ["12345-tenant-id"], "include_rules": ["", false]}}]}
+{"id": "live_multiple_1041-268-0", "ground_truth": [{"get_sensor_readings_history_by_interval": {"perPage": [10], "timespan": [36000], "metrics": [["temperature"]], "t0": [null, ""], "t1": [null, ""], "interval": [86400]}}]}
+{"id": "live_multiple_1048-275-0", "ground_truth": [{"Hotels_2_SearchHouse": {"where_to": ["Paris"], "number_of_adults": [2]}}]}
+{"id": "live_multiple_127-49-0", "ground_truth": [{"search_engine.query": {"prompt": ["history of kites and how they're made", "history of kites and how they are made"], "since_year": ["", 2023], "source": ["", "all"], "include_facts": ["", true]}}]}
+{"id": "live_multiple_140-54-0", "ground_truth": [{"weather.get": {"city": ["London"], "country": ["GB"], "units": ["", "metric"], "include_forecast": ["", false]}}]}
+{"id": "live_multiple_157-60-0", "ground_truth": [{"get_adriel_projects": {"start_date": ["2021-01-01"], "end_date": ["2021-12-31"], "include_archived": ["", false]}}]}
+{"id": "live_multiple_170-70-0", "ground_truth": [{"get_adriel_detail_experience_and_education": {"experience_or_education_type": ["", "work_experience"], "experience_or_education_name": ["Internship at Sebelas Maret University", "Sebelas Maret University", "Internship"]}}]}
+{"id": "live_multiple_182-77-0", "ground_truth": [{"math_gcd": {"a": [100], "b": [120]}}]}
+{"id": "live_multiple_185-80-0", "ground_truth": [{"get_activity_by_participants": {"participant_count": [5], "activity_type": ["education"], "price": ["", 0.0], "accessibility": ["", 0.0]}}]}
+{"id": "live_multiple_191-85-0", "ground_truth": [{"sort_list": {"elements": [["Sam", "Alice", "Jack"]], "order": ["", "asc"]}}]}
+{"id": "live_multiple_216-92-0", "ground_truth": [{"find_flights": {"origin": ["BER"], "destination": ["JFK"], "date": ["2021-10-10"], "passengers": [2]}}]}
+{"id": "live_multiple_23-5-0", "ground_truth": [{"search_products": {"color": ["red"], "size": ["8"], "category": ["shoes"], "price_min": ["", 0.0], "price_max": ["", null], "brand": ["", null]}}]}
+{"id": "live_multiple_243-107-4", "ground_truth": [{"search_web_tool": {"query": ["Find a recent news article about corona virus", "recent news article about corona virus", "recent news corona virus"], "num_results": ["", 3], "source": ["news"]}}]}
+{"id": "live_multiple_244-108-0", "ground_truth": [{"version_api.VersionApi.get_version": {}}]}
+{"id": "live_multiple_247-111-0", "ground_truth": [{"analysis_api.AnalysisApi.retrieve_analysis": {"project": ["SUPERFANCY"], "component": ["AB1010CD"], "vulnerability": ["ef903ac-893-f00"]}}]}
+{"id": "live_multiple_256-120-0", "ground_truth": [{"vex_api.VexApi.export_project_as_cyclone_dx1": {"uuid": ["123e4567-e89b-12d3-a456-426614174000"], "download": ["", false]}}]}
+{"id": "live_multiple_29-9-0", "ground_truth": [{"multiply": {"a": [3], "b": [10]}}]}
+{"id": "live_multiple_376-135-0", "ground_truth": [{"Services_4_FindProvider": {"city": ["Santa Rosa, CA"], "type": ["Psychologist"]}}]}
+{"id": "live_multiple_46-18-1", "ground_truth": [{"inventory_management": {"product_id": ["12345-67890"], "sizes": [["40"]], "color": ["", "any"], "quantity": ["", 1]}}]}
+{"id": "live_multiple_485-147-0", "ground_truth": [{"Trains_1_FindTrains": {"_from": ["New York, NY"], "to": ["Los Angeles, CA"], "date_of_journey": ["04/25/2023"]}}]}
+{"id": "live_multiple_567-155-7", "ground_truth": [{"Events_3_FindEvents": {"event_type": ["Theater"], "city": ["Los Angeles"], "date": ["2023-03-04"]}}]}
+{"id": "live_multiple_584-157-5", "ground_truth": [{"Media_3_FindMovies": {"genre": ["Sci-fi"], "starring": ["Chris Hemsworth, Zoe Saldana"]}}]}
+{"id": "live_multiple_61-23-0", "ground_truth": [{"get_movies": {"city": ["Noida"], "cinema_hall": ["", null], "movie_date": ["", null], "movie_language": ["", null], "movie_format": ["", "2D"]}}]}
+{"id": "live_multiple_64-26-0", "ground_truth": [{"uber.eat.order": {"restaurant_id": ["McDonald's"], "items": [[{"item_id": ["burger123"], "quantity": [5]}, {"item_id": ["wing456"], "quantity": [6]}]], "delivery_instructions": [""]}}]}
+{"id": "live_multiple_69-30-0", "ground_truth": [{"add_postgres_server": {"nickname": ["PrimaryDB"], "host": ["db.example.com"], "port": [5432, ""], "database": ["inventory"], "username": ["admin"], "password": ["1234567890"]}}]}
+{"id": "live_multiple_78-35-2", "ground_truth": [{"dartfx_help": {"topic": ["charts"], "language": ["Spanish"]}}]}
+{"id": "live_multiple_910-189-0", "ground_truth": [{"version_api.VersionApi.get_version": {}}]}
+{"id": "live_multiple_973-213-0", "ground_truth": [{"get_service_providers": {"avg_rating": ["", 0.0], "province_id": [1], "district_name": ["", "All"], "sub_district_name": ["", "All"], "start_available_date": ["", "now"], "end_available_date": ["", "indefinite"], "min_age": ["", 18], "max_age": ["", 65], "has_quality_problem": ["", false], "has_late_check_in": ["", false], "is_excellent": ["", false], "is_package": ["", false], "is_subscription": ["", false], "available_for_pet": ["", false], "professional_group_id": ["", null], "job_qty": ["", 0], "service_ids": [[2]]}}]}
+{"id": "live_multiple_997-228-0", "ground_truth": [{"usage_api.UsageApi.get_hosts_per_day": {"day": [15], "month": [2], "year": [2022]}}]}
+{"id": "live_simple_101-60-0", "ground_truth": [{"askForSSID": {"prompt_message": ["Please enter the Wi-Fi network name you wish to connect to:"], "default_ssid": ["", "default_network"], "retry_attempts": ["", 3], "hide_input": ["", false]}}]}
+{"id": "live_simple_103-61-1", "ground_truth": [{"calculate_tax": {"purchase_amount": [999.0], "state": ["CA"], "county": ["", null], "city": ["", null], "tax_exempt": ["", false], "discount_rate": ["", 0.0], "apply_special_tax": ["", false]}}]}
+{"id": "live_simple_106-63-0", "ground_truth": [{"record": {"acc_routing_start": [["Please provide the routing number for my account.", "Which account number should I use for setting up eStatements?", "Please give me the account number for my business checking account."]], "activate_card_start": [["Activate my new card for loyalty program enrollment", "Can you walk me through the activation process for my new bank card?"]], "atm_finder_start": [["Looking for the closest ATM for cash withdrawal, can you assist me in finding one?", "Locate ATM for immediate cash needs", "I urgently need to find an ATM for cash withdrawal, can you help me locate the nearest one?", "Searching for ATM for money withdrawal", "Find ATM for urgent cash needs", "Need to find ATM for quick cash emergency"]], "auto_loan_payment_start": [], "bank_hours_start": [], "cancel_card_start": [["I want to cancel my card and ensure the safety of my account."]], "card_rewards_start": [["What rewards are offered for my card?", "What rewards are available on my card?", "What are the benefits of using my rewards points for entertainment?"]], "cashier_check_start": [["Can I purchase a cashier's check through this chat service?", "I need a cashier's check, how can I get one?"]], "clean_goodbye_start": [["I'm done here. Goodbye!", "Thanks for your assistance. Goodbye!", "You're amazing. Goodbye!"]]}}]}
+{"id": "live_simple_113-69-0", "ground_truth": [{"calculate_dynamic_pricing": {"geolocation": ["34.0522, -118.2437"], "base_price": [100.0], "minimum_price": [90.0], "location_multiplier": ["", 1.0]}}]}
+{"id": "live_simple_135-88-0", "ground_truth": [{"requests.get": {"url": ["https://api.example.com/v1/data"], "params": [{"limit": [50]}]}}]}
+{"id": "live_simple_174-100-0", "ground_truth": [{"get_service_id": {"service_id": [2], "unit": ["", 1]}}]}
+{"id": "live_simple_235-124-0", "ground_truth": [{"play_spotify_song": {"query": ["track:Friends artist:Marshmello"], "shuffle": ["", false], "volume": ["", 50]}}]}
+{"id": "live_simple_247-129-0", "ground_truth": [{"version_api.VersionApi.get_version": {}}]}
+{"id": "live_simple_26-6-0", "ground_truth": [{"uber.ride": {"loc": ["123 Đường Đại học, Berkeley, CA", "123 University Street, Berkeley, CA"], "type": ["plus"], "time": [10]}}]}
+{"id": "live_simple_50-22-0", "ground_truth": [{"get_latest_carbon_intensity": {"zone": ["Great Britain", "GB"]}}]}
+{"id": "simple_python_111", "ground_truth": [{"random.normalvariate": {"mu": [0], "sigma": [1]}}]}
+{"id": "simple_python_149", "ground_truth": [{"get_stock_price": {"company_names": [["Apple", "Microsoft"], [["Apple"], ["Microsoft"]], ["AAPL", "MSFT"]]}}]}
+{"id": "simple_python_178", "ground_truth": [{"get_lawsuit_details": {"case_number": ["LAX2019080202"], "court_location": ["Los Angeles"], "additional_details": ["", ["attorneys", "plaintiffs", "defendants", "charges", "court_updates"]]}}]}
+{"id": "simple_python_191", "ground_truth": [{"locate_tallest_mountains": {"location": ["Denver, Colorado", "Denver", "CO"], "radius": [50], "amount": [5]}}]}
+{"id": "simple_python_322", "ground_truth": [{"sports_ranking.get_current": {"team": ["Liverpool Football Club", "Liverpool", "LFC"], "league": ["Premier League", "EPL", "English Premier League"], "season": ["", "2023-2024"]}}]}
+{"id": "simple_python_332", "ground_truth": [{"chess.rating": {"player_name": ["Magnus Carlsen"], "variant": ["classical", ""]}}]}
+{"id": "simple_python_360", "ground_truth": [{"find_recipe": {"recipeName": ["pasta carbonara"], "maxCalories": [500]}}]}
+{"id": "simple_python_364", "ground_truth": [{"find_restaurant": {"location": ["Brooklyn", "Brooklyn, NY"], "type": ["Italian"], "diet_option": ["Gluten-free"]}}]}
+{"id": "simple_python_383", "ground_truth": [{"book_room": {"hotel_name": ["The Plaza"], "room_type": ["Single", "single"], "num_nights": [2]}}]}
+{"id": "simple_python_85", "ground_truth": [{"geo_distance.calculate": {"start_location": ["Boston, MA"], "end_location": ["Washington, D.C."], "units": ["miles", ""]}}]}

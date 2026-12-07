@@ -1,0 +1,88 @@
+{
+  "scope": "200 original native BFCL held-out single-turn questions",
+  "frozen_at_utc": "2026-11-30T08:32:47.982324+00:00",
+  "source_base_commit": "fee38d30cef8b3380afd3cfd826ed60450bb2dfa",
+  "parent_freeze_sha256": "e19a095d3c2e86df09a2417869311da23424969b4df8ba292de5be48c070657c",
+  "development_scores_sha256": "830041e6aa669f571792d15813f08b7dfd3d4122416821f865e69505d1ac1b52",
+  "no_native_main_predictions_before_freeze": true,
+  "code_sha256": {
+    "dlm/models.py": "2ff3816c4c31e7a2d60afb44534376c7b25f04765146bac3c50f9fc11d34bce7",
+    "dlm/schedules.py": "e900f063046c888f48b751dc6c1ad2f3fb0f5772ad11910b226dabd06a7c5501",
+    "experiments/bfcl/final_stage/native_main/PREREG.md": "381fcc08b40eafdd67f1e2e72570791586c882f0de15557d366c69e50cb593e5",
+    "experiments/bfcl/final_stage/native_main/__init__.py": "eaa98bf7f9a9f76f9cc5da0aff211bf0ff014371ab148ac974fb859f372c34b0",
+    "experiments/bfcl/final_stage/native_main/analyze.py": "04ca1feabeea2e700ff5f63af316df405b0522ae5ebeb09f460111964d8bcadf",
+    "experiments/bfcl/final_stage/native_main/common.py": "d377428ef3e7e3024646417ee2746cad2d50619927f42775e69073262fc78504",
+    "experiments/bfcl/final_stage/native_main/decode.py": "5f5bbb38f3730a633a9cdc610b6559733c537ff6a6501c9a6ee402404367e588",
+    "experiments/bfcl/final_stage/native_main/evaluate.py": "85864776eeb3322e8bfdb70bec640764779aa43fc8a65e8f71ef360a9f5c5011",
+    "experiments/bfcl/final_stage/native_main/launch.py": "41e6c0443746c6030da1802d544592ef1be38846471564a7ffb69be9c60cbdc3",
+    "experiments/bfcl/final_stage/native_main/prepare.py": "48528ccf19a231e6559b154893838a108fca950aa7a4c3eb1f974ad60e3cf077",
+    "experiments/bfcl/final_stage/native_main/run.py": "1f14b70f2bde3d0164162f9773be8954f6d9a30d1512d3b53d0b388a91ce6ce2",
+    "experiments/bfcl/final_stage/native_main/run_main.sh": "7312e896c7211b5a358b308fbc094e7d763db11632e9c3bce33e9c53bead3e14",
+    "experiments/bfcl/final_stage/native_main/stats.py": "ed3d1a3409c21591cc8a0682705a9b5c11f06989d77ebe8ce8ba049a34551fc1",
+    "experiments/bfcl/final_stage/native_v2/DEV_PROTOCOL.md": "eb9c831a2bf3c3d8abc9c1861509037ca62f4cf7beea52210c01d6ab1178a93c",
+    "experiments/bfcl/final_stage/native_v2/EXECUTION_AMENDMENT.md": "070165a8fbf9499c45c6c47026ec9cfea7a8d3fda0cdd0b2ed3c3227a014b1c7",
+    "experiments/bfcl/final_stage/native_v2/common.py": "94f098f03979c386e6e316eb0a112e85458569d239de71d4399fcc10c6345884",
+    "experiments/bfcl/final_stage/native_v2/decode.py": "5f5bbb38f3730a633a9cdc610b6559733c537ff6a6501c9a6ee402404367e588",
+    "experiments/bfcl/final_stage/native_v2/evaluate.py": "bc9626f8d4cf449ed2d57d5ac8fe0660c481655f49ba29fda4d10597c5e8690c",
+    "experiments/bfcl/final_stage/native_v2/launch.py": "3656823871d8f6d5d442c211152c2b461bb84bdd915f26d0be5c1990ff5edf52",
+    "experiments/bfcl/final_stage/native_v2/prepare.py": "d6bd28660cc7dd48c44c564fe738067a9421d0ef86e7f36715fb4f1bd59508ef",
+    "experiments/bfcl/final_stage/native_v2/reference.py": "77b4323bf9ce369536124c6df5ea2a7bd43e20220ef74628255f7ae9be4da28a",
+    "experiments/bfcl/final_stage/native_v2/run.py": "0e74283c08fb158f53e471d8a5c1c6bdc3d7bdf837779f50bab0b60390be29e2",
+    "experiments/bfcl/final_stage/native_v2/run_dev.sh": "22ca0e403ed5ae78b1af470641580fdc1ba4d611da64c5b76f42aa9dd8bfcfcb",
+    "experiments/bfcl/final_stage/native_v2/score.py": "f221cd829de20d6bf567c45e177f210f0827f3ff05552597509840226246a4bd",
+    "experiments/bfcl/inventory.py": "c5d38f6f1eaec429706df8a7d5bf65ec16220782492ee98f6e30bbd8be75ff66",
+    "tests/test_bfcl_native_main.py": "e70366c417ecb929f6d44c80225153bdb802effd5e399cb268e63271c8848de2"
+  },
+  "data_sha256": {
+    "test.jsonl": "9834791887842326e5fe71960d87f87f972a66504987812185b1525641e0ab3b",
+    "split_manifest.json": "2448e8f83d27664158c21a6379699dc3bab990214e70a11c8adda55ad3296be9",
+    "source_provenance.json": "96cf1f743e23d590b453fd9591f569db8d215a1689e117fd52cb78e334ac3b4c",
+    "stop_token_audit.json": "880dacc7bb27a12e2c52f19c396d9d2a2da1e51101e00636183b45289b69e3f4",
+    "context_audit.json": "ed9ec15dcce88151c0fd45ba1d3dfd0488c976783b1921979e2a79838326640c",
+    "native_question_audit.json": "eff5442f9a62b6060d20691e47553435f72639b4186da49baab64e5d0b27a61c",
+    "main_config.json": "b336f4211531957f2f1fba506fe0261f54696f1e051501e333b80b58b2c872ae",
+    "promotion_audit.json": "9494c6d190fda12c773278a63716465481aab0599c7b826e95f707126a5563a7",
+    "software_validation.json": "c52681e75422d4c544cfd21fd5201acfdff63f5130da94cd80b537e820dccf21"
+  },
+  "models": {
+    "llada": "08b83a6feb34df1a6011b80c3c00c7563e963b07",
+    "dream": "05334cb9faaf763692dcf9d8737c642be2b2a6ae",
+    "qwen": "a09a35458c702b33eeacc393d103063234e8bc28"
+  },
+  "config": {
+    "stage": "native-bfcl-held-out-main",
+    "seed": 1299201,
+    "split": "test",
+    "questions": 200,
+    "category_counts": {
+      "simple_python": 50,
+      "live_simple": 50,
+      "live_multiple": 100
+    },
+    "output_tokens": 384,
+    "context_limit": 4096,
+    "diffusion_passes": 384,
+    "masked_tokens_committed_per_pass": 1,
+    "main_generation_enabled": true,
+    "models": [
+      "llada",
+      "dream",
+      "qwen"
+    ],
+    "shards": {
+      "llada": 3,
+      "dream": 4,
+      "qwen": 1
+    },
+    "completions": 2400,
+    "bootstrap_replicates": 100000,
+    "bootstrap_seed": 830291,
+    "primary_comparisons": [
+      "CF-L2R",
+      "NPF-CF",
+      "NPF-L2R"
+    ],
+    "primary_family_size": 6,
+    "eos_rule": "fill the entire canvas, then crop at the earliest final EOS by output position"
+  }
+}

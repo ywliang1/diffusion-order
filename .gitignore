@@ -7,3 +7,4 @@ phase1/model_code/
 weights/
 results/*/traces/
 results/equivalence_smoke/
+results/bfcl_final/**/traces/

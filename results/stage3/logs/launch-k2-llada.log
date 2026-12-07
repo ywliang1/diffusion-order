@@ -1,0 +1,2 @@
+attempt 1: exit codes [('llada', 0, 0)]; incomplete []
+MERGED /data/rbg/users/linrui/llada/results/stage3/traces/main-k2-llada.jsonl rows 2400 gpu {'NVIDIA A100-PCIE-40GB'}

@@ -1,0 +1,25 @@
+{
+  "stage": "native-bfcl-development-only",
+  "seed": 1299201,
+  "output_tokens": 384,
+  "output_rule": "round up (longest validated dev reference + EOS + 32-token margin) to a multiple of 64",
+  "dev_reference_max_tokens": {
+    "llada": {
+      "python": 285,
+      "json": 306
+    },
+    "dream": {
+      "python": 274,
+      "json": 303
+    },
+    "qwen": {
+      "python": 274,
+      "json": 303
+    }
+  },
+  "context_limit": 4096,
+  "masked_tokens_committed_per_pass": 1,
+  "diffusion_passes": 384,
+  "eos_rule": "fill the entire canvas, then crop at the earliest final EOS by output position",
+  "main_generation_enabled": false
+}

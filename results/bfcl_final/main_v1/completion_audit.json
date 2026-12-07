@@ -1,0 +1,141 @@
+{
+  "scope": "completion/integrity audit only; no interim statistical analysis",
+  "completed": 16043,
+  "expected": 19200,
+  "remaining": 3157,
+  "completed_workers": 6,
+  "workers": [
+    {
+      "model": "llada",
+      "shard": 0,
+      "status": "complete",
+      "completed": 2400,
+      "expected": 2400,
+      "settings": {
+        "model": "llada",
+        "gpu": 0,
+        "trace": "main",
+        "shard_index": 0,
+        "expect_gpu": ""
+      },
+      "state_sha256": "d711311ce3aa8d19c62d4da6a81204bbb4133a4ae32ef7327b58751d82888a33",
+      "trace_sha256": "62cc981dcb6559c282879eb80fe9aba1225c10f485ca2fee16db7a8fc59d7b64"
+    },
+    {
+      "model": "llada",
+      "shard": 1,
+      "status": "complete",
+      "completed": 2400,
+      "expected": 2400,
+      "settings": {
+        "model": "llada",
+        "gpu": 1,
+        "trace": "main",
+        "shard_index": 1,
+        "expect_gpu": ""
+      },
+      "state_sha256": "d696f3ae9d522204003a45a7118e9fc2e79064866aa674f67508bf5d1f2bf75e",
+      "trace_sha256": "c0b41fc325bd45962c0816f80556e5dbd1b8435a6c76b20988622ef950730314"
+    },
+    {
+      "model": "llada",
+      "shard": 2,
+      "status": "complete",
+      "completed": 2400,
+      "expected": 2400,
+      "settings": {
+        "model": "llada",
+        "gpu": 2,
+        "trace": "main",
+        "shard_index": 2,
+        "expect_gpu": ""
+      },
+      "state_sha256": "231e5f1a0bce4e77acfe51cbe22702bb8132b46c7ebeaf497343448fe0ee80b5",
+      "trace_sha256": "33bb0c14b96cef488f0f0218984f4f878d17b4341136850c456377ac34016a78"
+    },
+    {
+      "model": "llada",
+      "shard": 3,
+      "status": "complete",
+      "completed": 2400,
+      "expected": 2400,
+      "settings": {
+        "model": "llada",
+        "gpu": 3,
+        "trace": "main",
+        "shard_index": 3,
+        "expect_gpu": ""
+      },
+      "state_sha256": "df9f2067f3b20afc7d1eaab64363c6cca5818c16ac700d1db4e96c902aa35f92",
+      "trace_sha256": "85020b892eabe119bd5baf3003907cfab5bc00fd7200bef9409565237542646e"
+    },
+    {
+      "model": "dream",
+      "shard": 0,
+      "status": "interrupted_or_failed",
+      "completed": 819,
+      "expected": 2400,
+      "settings": {
+        "model": "dream",
+        "gpu": 4,
+        "trace": "main",
+        "shard_index": 0,
+        "expect_gpu": ""
+      },
+      "state_sha256": "fecf0df1ce47f774fe89252c9537c07fcbd71ff157c581f2304db29fc5695a72",
+      "trace_sha256": "acbeca7f6d2baeadbf892888799e26a0f7ed8e0114a4415b5fdc03b980bb1970"
+    },
+    {
+      "model": "dream",
+      "shard": 1,
+      "status": "interrupted_or_failed",
+      "completed": 824,
+      "expected": 2400,
+      "settings": {
+        "model": "dream",
+        "gpu": 5,
+        "trace": "main",
+        "shard_index": 1,
+        "expect_gpu": ""
+      },
+      "state_sha256": "22d65b5b9ca1741fc0e66a132382047857f964e2e7040832955f08459e95cf8c",
+      "trace_sha256": "001192293b20f40745c50fcf25b2c3db54ec1579043deee283490ed808bea081"
+    },
+    {
+      "model": "dream",
+      "shard": 2,
+      "status": "complete",
+      "completed": 2400,
+      "expected": 2400,
+      "settings": {
+        "model": "dream",
+        "gpu": 6,
+        "trace": "main",
+        "shard_index": 2,
+        "expect_gpu": ""
+      },
+      "state_sha256": "d8760bdbb4a52473375a21c7cbc7d385232d226b7d5793c9c980f997cc1274a1",
+      "trace_sha256": "4bbfebc2c4800f39ea3ce6621a7b8da7537c08addc5ef08db8393561196adbf5"
+    },
+    {
+      "model": "dream",
+      "shard": 3,
+      "status": "complete",
+      "completed": 2400,
+      "expected": 2400,
+      "settings": {
+        "model": "dream",
+        "gpu": 7,
+        "trace": "main",
+        "shard_index": 3,
+        "expect_gpu": ""
+      },
+      "state_sha256": "a4c6faf3e4d3606b8de5c640dadb8a9509394085812acb3bbf53919f9e9c8978",
+      "trace_sha256": "eb4858c3366c92bc9593278270261fc651d6d1e32836db5bab8c451fe33fc917"
+    }
+  ],
+  "failed_error": "CUDA error: unspecified launch failure",
+  "frozen_source_and_data_unchanged": true,
+  "all_saved_run_ids_and_metadata_validated": true,
+  "statistical_analysis": "not run: both models and all shards are required"
+}

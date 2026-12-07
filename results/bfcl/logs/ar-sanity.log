@@ -1,0 +1,4 @@
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  4.42it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  4.32it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00,  3.96it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  4.16it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  4.16it/s]
+PROGRESS 0 100
+PROGRESS 50 100
+DONE /data/rbg/users/linrui/llada/results/bfcl/traces/sanity-ar-qwen.jsonl

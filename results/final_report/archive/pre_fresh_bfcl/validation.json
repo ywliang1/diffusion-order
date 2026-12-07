@@ -1,0 +1,90 @@
+{
+  "pdfs": {
+    "task_example": {
+      "width_pdf_points": 218.268,
+      "height_pdf_points": 140.4,
+      "minimum_font_pt": 8.0,
+      "embedded_truetype": true,
+      "text_within_page": true,
+      "height_reduction_percent": 20.41,
+      "font_families": [
+        "DejaVuSansMono",
+        "DejaVuSerif"
+      ]
+    },
+    "pf_df_gap": {
+      "width_pdf_points": 385.512,
+      "height_pdf_points": 172.8,
+      "minimum_font_pt": 8.0,
+      "embedded_truetype": true,
+      "text_within_page": true,
+      "height_reduction_percent": 34.25,
+      "font_families": [
+        "DejaVuSerif"
+      ]
+    },
+    "rank_role_position": {
+      "width_pdf_points": 385.512,
+      "minimum_font_pt": 9.0,
+      "embedded_truetype": true,
+      "text_within_page": true
+    },
+    "bfcl_errors": {
+      "width_pdf_points": 385.512,
+      "minimum_font_pt": 8.0,
+      "embedded_truetype": true,
+      "text_within_page": true
+    },
+    "bfcl_commit_heatmap": {
+      "width_pdf_points": 385.512,
+      "minimum_font_pt": 9.0,
+      "embedded_truetype": true,
+      "text_within_page": true
+    }
+  },
+  "plot_data_comparison": {
+    "rank_role_position": {
+      "values_checked": 48,
+      "maximum_absolute_difference": 0.0
+    },
+    "pf_df_gap": {
+      "values_checked": 36,
+      "maximum_absolute_difference": 0.0
+    },
+    "bfcl_errors": {
+      "values_checked": 80,
+      "maximum_absolute_difference": 0.0
+    },
+    "bfcl_commit_heatmap": {
+      "values_checked": 512,
+      "maximum_absolute_difference": 0.0
+    }
+  },
+  "checks": [
+    "Both target PDFs embed the same DejaVu Serif family as the confirmed SAPER paper references.",
+    "Only the literal JSON scaffold retains DejaVu Sans Mono.",
+    "Fonts remain at least 8 pt; compact ACL page dimensions and text bounds verified.",
+    "All numerical diagnostics and input hashes unchanged.",
+    "Other three figure PDFs/PNGs retain identical hashes and modification times.",
+    "Updated analysis-file SHA-256 hashes verified.",
+    "Gap figure height increased to 2.40 inches with fixed header/footer margins; font sizes unchanged; all other figures retain identical hashes and timestamps."
+  ],
+  "task_source": {
+    "stage": "exp4",
+    "model": "llada",
+    "source_id": 23,
+    "key": "k35",
+    "a": "coins",
+    "b": "dump",
+    "matched_one_hop": true
+  },
+  "font_reference": {
+    "family": "DejaVu Serif",
+    "verified_with": "pdffonts",
+    "reference_pdfs": [
+      "/data/rbg/users/linrui/SAPER/protein_contrastive/paper/pertask_r10.pdf",
+      "/data/rbg/users/linrui/SAPER/protein_contrastive/paper/merging_modes.pdf",
+      "/data/rbg/users/linrui/SAPER/protein_contrastive/film_analysis/outputs/film_cosine_paper.pdf"
+    ]
+  }
+}

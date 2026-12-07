@@ -1,0 +1,17 @@
+{
+  "study": "bfcl-derived-main-v1",
+  "split": "test",
+  "table_size": 32,
+  "source_count": 400,
+  "position_strata": 8,
+  "data_seed": 1299061,
+  "decode_seed": 1299061,
+  "bootstrap_seed": 1299077,
+  "bootstrap_replicates": 10000,
+  "models": ["llada", "dream"],
+  "schedules": ["PF", "DF", "CF"],
+  "primary_outcome": "dependent_correct",
+  "primary_contrast": "(PF-DF)_two_hop - (PF-DF)_one_hop",
+  "primary_family_size": 2,
+  "context_limit": 4096
+}

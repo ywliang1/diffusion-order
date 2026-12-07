@@ -1,0 +1,18 @@
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  3.28it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  3.13it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00,  3.13it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  3.41it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  3.31it/s]
+PROGRESS 0 800
+PROGRESS 50 800
+PROGRESS 100 800
+PROGRESS 150 800
+PROGRESS 200 800
+PROGRESS 250 800
+PROGRESS 300 800
+PROGRESS 350 800
+PROGRESS 400 800
+PROGRESS 450 800
+PROGRESS 500 800
+PROGRESS 550 800
+PROGRESS 600 800
+PROGRESS 650 800
+PROGRESS 700 800
+PROGRESS 750 800
+DONE /data/rbg/users/linrui/llada/results/bfcl/traces/test-ar-qwen.jsonl

@@ -1,0 +1,50 @@
+{
+  "snapshot_version": "2026.3.23",
+  "cases_audited": 200,
+  "counts": {
+    "trading_cases": 50,
+    "cases_using_default_orders": 8,
+    "cases_with_non_record_order_entries": 42,
+    "state_eligible_cases": 48,
+    "state_eligible_order_records": 56,
+    "native_same_turn_name_quote_place": 0,
+    "native_same_turn_order_quote_place": 0
+  },
+  "reference_function_counts": {
+    "get_stock_info": 43,
+    "fund_account": 5,
+    "send_message": 11,
+    "view_messages_sent": 5,
+    "place_order": 29,
+    "get_order_details": 32,
+    "cancel_order": 19,
+    "get_account_info": 14,
+    "create_ticket": 4,
+    "add_to_watchlist": 19,
+    "get_watchlist": 20,
+    "get_available_stocks": 10,
+    "get_ticket": 3,
+    "resolve_ticket": 4,
+    "post_tweet": 2,
+    "ticket_login": 1,
+    "remove_stock_from_watchlist": 7,
+    "close_ticket": 1,
+    "withdraw_funds": 1,
+    "trading_logout": 2,
+    "get_current_time": 2,
+    "delete_message": 3,
+    "message_login": 1,
+    "mean": 1,
+    "mention": 1
+  },
+  "unique_eligible_resolved_states": 16,
+  "unique_eligible_relevant_states": 2,
+  "unique_symbol_price_answers": 2,
+  "interpretation": "These are structural counts, not model results. Shared answers/states are not independent examples.",
+  "source_hashes": {
+    "eval_checker/multi_turn_eval/func_source_code/trading_bot.py": "cc2e3949035b561e9d07418b081561aa07b211672200e2e511aec074bf79fcb2",
+    "data/BFCL_v4_multi_turn_base.json": "1a21a995d06fd6f20ba55de7bced30ef953ec35e998f502ec2ecf4d66ef1c43a",
+    "data/possible_answer/BFCL_v4_multi_turn_base.json": "1fee67823b317571649177dd89d63969feaae4e810cc7448ee55ba797fb7c8fc",
+    "data/multi_turn_func_doc/trading_bot.json": "1a7933fd8f0cb8fbec38aeae05cb8c24132747cad4904fe1c13ac3d01fc22c2d"
+  }
+}

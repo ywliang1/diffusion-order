@@ -1,0 +1,56 @@
+{
+  "llada": {
+    "revision": "08b83a6feb34df1a6011b80c3c00c7563e963b07",
+    "end_ids": [
+      126348,
+      126081
+    ],
+    "end_tokens": [
+      "<|eot_id|>",
+      "<|endoftext|>"
+    ],
+    "mask_id": 126336,
+    "all_control_ids_verified": true,
+    "registered_special_flags": [
+      false,
+      true
+    ],
+    "note": "Control-token validity uses literal round trips, model EOS and chat-template boundaries, not special-token metadata alone."
+  },
+  "dream": {
+    "revision": "05334cb9faaf763692dcf9d8737c642be2b2a6ae",
+    "end_ids": [
+      151645,
+      151643
+    ],
+    "end_tokens": [
+      "<|im_end|>",
+      "<|endoftext|>"
+    ],
+    "mask_id": 151666,
+    "all_control_ids_verified": true,
+    "registered_special_flags": [
+      false,
+      true
+    ],
+    "note": "Control-token validity uses literal round trips, model EOS and chat-template boundaries, not special-token metadata alone."
+  },
+  "qwen": {
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "end_ids": [
+      151645,
+      151643
+    ],
+    "end_tokens": [
+      "<|im_end|>",
+      "<|endoftext|>"
+    ],
+    "mask_id": null,
+    "all_control_ids_verified": true,
+    "registered_special_flags": [
+      true,
+      true
+    ],
+    "note": "Control-token validity uses literal round trips, model EOS and chat-template boundaries, not special-token metadata alone."
+  }
+}

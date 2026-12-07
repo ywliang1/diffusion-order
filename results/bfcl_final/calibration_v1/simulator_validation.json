@@ -1,0 +1,179 @@
+{
+  "checks": [
+    {
+      "source_id": "cal1-dev-n16-s0",
+      "simulator_chain": true,
+      "simulator_order": true,
+      "official_gold": true,
+      "official_wrong_price_rejected": true
+    },
+    {
+      "source_id": "cal1-dev-n16-s1",
+      "simulator_chain": true,
+      "simulator_order": true,
+      "official_gold": true,
+      "official_wrong_price_rejected": true
+    },
+    {
+      "source_id": "cal1-dev-n16-s2",
+      "simulator_chain": true,
+      "simulator_order": true,
+      "official_gold": true,
+      "official_wrong_price_rejected": true
+    },
+    {
+      "source_id": "cal1-dev-n16-s3",
+      "simulator_chain": true,
+      "simulator_order": true,
+      "official_gold": true,
+      "official_wrong_price_rejected": true
+    },
+    {
+      "source_id": "cal1-dev-n16-s4",
+      "simulator_chain": true,
+      "simulator_order": true,
+      "official_gold": true,
+      "official_wrong_price_rejected": true
+    },
+    {
+      "source_id": "cal1-dev-n16-s5",
+      "simulator_chain": true,
+      "simulator_order": true,
+      "official_gold": true,
+      "official_wrong_price_rejected": true
+    },
+    {
+      "source_id": "cal1-dev-n16-s6",
+      "simulator_chain": true,
+      "simulator_order": true,
+      "official_gold": true,
+      "official_wrong_price_rejected": true
+    },
+    {
+      "source_id": "cal1-dev-n16-s7",
+      "simulator_chain": true,
+      "simulator_order": true,
+      "official_gold": true,
+      "official_wrong_price_rejected": true
+    },
+    {
+      "source_id": "cal1-dev-n32-s0",
+      "simulator_chain": true,
+      "simulator_order": true,
+      "official_gold": true,
+      "official_wrong_price_rejected": true
+    },
+    {
+      "source_id": "cal1-dev-n32-s1",
+      "simulator_chain": true,
+      "simulator_order": true,
+      "official_gold": true,
+      "official_wrong_price_rejected": true
+    },
+    {
+      "source_id": "cal1-dev-n32-s2",
+      "simulator_chain": true,
+      "simulator_order": true,
+      "official_gold": true,
+      "official_wrong_price_rejected": true
+    },
+    {
+      "source_id": "cal1-dev-n32-s3",
+      "simulator_chain": true,
+      "simulator_order": true,
+      "official_gold": true,
+      "official_wrong_price_rejected": true
+    },
+    {
+      "source_id": "cal1-dev-n32-s4",
+      "simulator_chain": true,
+      "simulator_order": true,
+      "official_gold": true,
+      "official_wrong_price_rejected": true
+    },
+    {
+      "source_id": "cal1-dev-n32-s5",
+      "simulator_chain": true,
+      "simulator_order": true,
+      "official_gold": true,
+      "official_wrong_price_rejected": true
+    },
+    {
+      "source_id": "cal1-dev-n32-s6",
+      "simulator_chain": true,
+      "simulator_order": true,
+      "official_gold": true,
+      "official_wrong_price_rejected": true
+    },
+    {
+      "source_id": "cal1-dev-n32-s7",
+      "simulator_chain": true,
+      "simulator_order": true,
+      "official_gold": true,
+      "official_wrong_price_rejected": true
+    },
+    {
+      "source_id": "cal1-dev-n64-s0",
+      "simulator_chain": true,
+      "simulator_order": true,
+      "official_gold": true,
+      "official_wrong_price_rejected": true
+    },
+    {
+      "source_id": "cal1-dev-n64-s1",
+      "simulator_chain": true,
+      "simulator_order": true,
+      "official_gold": true,
+      "official_wrong_price_rejected": true
+    },
+    {
+      "source_id": "cal1-dev-n64-s2",
+      "simulator_chain": true,
+      "simulator_order": true,
+      "official_gold": true,
+      "official_wrong_price_rejected": true
+    },
+    {
+      "source_id": "cal1-dev-n64-s3",
+      "simulator_chain": true,
+      "simulator_order": true,
+      "official_gold": true,
+      "official_wrong_price_rejected": true
+    },
+    {
+      "source_id": "cal1-dev-n64-s4",
+      "simulator_chain": true,
+      "simulator_order": true,
+      "official_gold": true,
+      "official_wrong_price_rejected": true
+    },
+    {
+      "source_id": "cal1-dev-n64-s5",
+      "simulator_chain": true,
+      "simulator_order": true,
+      "official_gold": true,
+      "official_wrong_price_rejected": true
+    },
+    {
+      "source_id": "cal1-dev-n64-s6",
+      "simulator_chain": true,
+      "simulator_order": true,
+      "official_gold": true,
+      "official_wrong_price_rejected": true
+    },
+    {
+      "source_id": "cal1-dev-n64-s7",
+      "simulator_chain": true,
+      "simulator_order": true,
+      "official_gold": true,
+      "official_wrong_price_rejected": true
+    }
+  ],
+  "all_passed": true,
+  "data_sha256": {
+    "symbol_pool.json": "47007cf50444fac0a7f1bb61d0ec948e3b7e06cbfae4868a78d78307aec95000",
+    "sources.jsonl": "fd45be90d26d72fc835a8075da466a7b00f64e870639c5a279be2686bec0b0e2",
+    "items.jsonl": "24ee6332e312f0063f1048e52efc637c0fa54337f5397295726f169e43ccb8c4",
+    "schemas.json": "9e8f8e39cac2f3a6f59dc2e2854eeb7404893af02bea085df05d6fa21cda89ca"
+  }
+}

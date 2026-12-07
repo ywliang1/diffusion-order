@@ -1,0 +1,1427 @@
+{
+  "scope": "BFCL-derived held-out controlled study; not native BFCL leaderboard results",
+  "freeze_sha256": "0d354f4f96473319e0b88377f52f3ede0b20d355859d539eef8100761fec2e45",
+  "trace_sha256": {
+    "llada": {
+      "0": "62cc981dcb6559c282879eb80fe9aba1225c10f485ca2fee16db7a8fc59d7b64",
+      "1": "c0b41fc325bd45962c0816f80556e5dbd1b8435a6c76b20988622ef950730314",
+      "2": "33bb0c14b96cef488f0f0218984f4f878d17b4341136850c456377ac34016a78",
+      "3": "85020b892eabe119bd5baf3003907cfab5bc00fd7200bef9409565237542646e"
+    },
+    "dream": {
+      "0": "00f87fa02d45d81f913553abcb3fa374b1192dc71c9fcfde184cad0cab71972f",
+      "1": "69c8473098ac22321efb7ac58a5099abb4b3f4b75773dd588e05645987bfd9f2",
+      "2": "4bbfebc2c4800f39ea3ce6621a7b8da7537c08addc5ef08db8393561196adbf5",
+      "3": "eb4858c3366c92bc9593278270261fc651d6d1e32836db5bab8c451fe33fc917"
+    }
+  },
+  "config": {
+    "study": "bfcl-derived-main-v1",
+    "split": "test",
+    "table_size": 32,
+    "source_count": 400,
+    "position_strata": 8,
+    "data_seed": 1299061,
+    "decode_seed": 1299061,
+    "bootstrap_seed": 1299077,
+    "bootstrap_replicates": 10000,
+    "models": [
+      "llada",
+      "dream"
+    ],
+    "schedules": [
+      "PF",
+      "DF",
+      "CF"
+    ],
+    "primary_outcome": "dependent_correct",
+    "primary_contrast": "(PF-DF)_two_hop - (PF-DF)_one_hop",
+    "primary_family_size": 2,
+    "context_limit": 4096
+  },
+  "models": {
+    "llada": {
+      "completed": 9600,
+      "independent_sources": 400,
+      "official": {
+        "ast_checked": 9600,
+        "parse_failures_counted_as_errors": 0,
+        "all_checked_scores_agree": true
+      },
+      "summed_worker_seconds": 23539.75591230503,
+      "longest_worker_seconds": 5946.624835883005,
+      "decode_seconds": 21445.097210315405,
+      "gpu_names": [
+        "NVIDIA RTX A6000"
+      ],
+      "errors": {
+        "two_hop_df_wrong_price": 69,
+        "historical_price_matches": 69,
+        "historical_price_share": 1.0,
+        "wrong_price_nonnumeric": 0,
+        "wrong_price_and_symbol": 0,
+        "cf_commit_patterns": {
+          "1": {
+            "interleaved": 1499,
+            "prerequisite_then_dependent": 87,
+            "dependent_then_prerequisite": 14
+          },
+          "2": {
+            "interleaved": 1552,
+            "prerequisite_then_dependent": 47,
+            "dependent_then_prerequisite": 1
+          }
+        }
+      }
+    },
+    "dream": {
+      "completed": 9600,
+      "independent_sources": 400,
+      "official": {
+        "ast_checked": 9600,
+        "parse_failures_counted_as_errors": 0,
+        "all_checked_scores_agree": true
+      },
+      "summed_worker_seconds": 30302.013174157008,
+      "longest_worker_seconds": 7728.638252060016,
+      "decode_seconds": 28002.82333314477,
+      "gpu_names": [
+        "NVIDIA RTX A6000"
+      ],
+      "errors": {
+        "two_hop_df_wrong_price": 97,
+        "historical_price_matches": 72,
+        "historical_price_share": 0.7422680412371134,
+        "wrong_price_nonnumeric": 0,
+        "wrong_price_and_symbol": 25,
+        "cf_commit_patterns": {
+          "1": {
+            "dependent_then_prerequisite": 519,
+            "interleaved": 993,
+            "prerequisite_then_dependent": 88
+          },
+          "2": {
+            "interleaved": 1426,
+            "dependent_then_prerequisite": 73,
+            "prerequisite_then_dependent": 101
+          }
+        }
+      }
+    }
+  },
+  "estimates": {
+    "llada/dependent_correct/h1/PF": {
+      "model": "llada",
+      "metric": "dependent_correct",
+      "kind": "arm",
+      "hop": 1,
+      "order": "PF",
+      "primary": false,
+      "estimate": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "llada/dependent_correct/h1/DF": {
+      "model": "llada",
+      "metric": "dependent_correct",
+      "kind": "arm",
+      "hop": 1,
+      "order": "DF",
+      "primary": false,
+      "estimate": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "llada/dependent_correct/h1/CF": {
+      "model": "llada",
+      "metric": "dependent_correct",
+      "kind": "arm",
+      "hop": 1,
+      "order": "CF",
+      "primary": false,
+      "estimate": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "llada/dependent_correct/gap_h1": {
+      "model": "llada",
+      "metric": "dependent_correct",
+      "kind": "contrast",
+      "hop": 1,
+      "contrast": "PF-DF",
+      "primary": false,
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "llada/dependent_correct/cf_minus_df_h1": {
+      "model": "llada",
+      "metric": "dependent_correct",
+      "kind": "contrast",
+      "hop": 1,
+      "contrast": "CF-DF",
+      "primary": false,
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "llada/dependent_correct/pf_minus_cf_h1": {
+      "model": "llada",
+      "metric": "dependent_correct",
+      "kind": "contrast",
+      "hop": 1,
+      "contrast": "PF-CF",
+      "primary": false,
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "llada/dependent_correct/h2/PF": {
+      "model": "llada",
+      "metric": "dependent_correct",
+      "kind": "arm",
+      "hop": 2,
+      "order": "PF",
+      "primary": false,
+      "estimate": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "llada/dependent_correct/h2/DF": {
+      "model": "llada",
+      "metric": "dependent_correct",
+      "kind": "arm",
+      "hop": 2,
+      "order": "DF",
+      "primary": false,
+      "estimate": 0.956875,
+      "ci95": [
+        0.943125,
+        0.97
+      ]
+    },
+    "llada/dependent_correct/h2/CF": {
+      "model": "llada",
+      "metric": "dependent_correct",
+      "kind": "arm",
+      "hop": 2,
+      "order": "CF",
+      "primary": false,
+      "estimate": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "llada/dependent_correct/gap_h2": {
+      "model": "llada",
+      "metric": "dependent_correct",
+      "kind": "contrast",
+      "hop": 2,
+      "contrast": "PF-DF",
+      "primary": false,
+      "estimate": 0.043125,
+      "ci95": [
+        0.03,
+        0.056875
+      ]
+    },
+    "llada/dependent_correct/cf_minus_df_h2": {
+      "model": "llada",
+      "metric": "dependent_correct",
+      "kind": "contrast",
+      "hop": 2,
+      "contrast": "CF-DF",
+      "primary": false,
+      "estimate": 0.043125,
+      "ci95": [
+        0.03,
+        0.056875
+      ]
+    },
+    "llada/dependent_correct/pf_minus_cf_h2": {
+      "model": "llada",
+      "metric": "dependent_correct",
+      "kind": "contrast",
+      "hop": 2,
+      "contrast": "PF-CF",
+      "primary": false,
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "llada/dependent_correct/interaction": {
+      "model": "llada",
+      "metric": "dependent_correct",
+      "kind": "contrast",
+      "contrast": "gap_h2-gap_h1",
+      "primary": true,
+      "estimate": 0.043125,
+      "ci95": [
+        0.03,
+        0.056875
+      ],
+      "ci97_5_bonferroni": [
+        0.028125,
+        0.059375
+      ],
+      "positive_adjusted_interval": true
+    },
+    "llada/full_call_correct/h1/PF": {
+      "model": "llada",
+      "metric": "full_call_correct",
+      "kind": "arm",
+      "hop": 1,
+      "order": "PF",
+      "primary": false,
+      "estimate": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "llada/full_call_correct/h1/DF": {
+      "model": "llada",
+      "metric": "full_call_correct",
+      "kind": "arm",
+      "hop": 1,
+      "order": "DF",
+      "primary": false,
+      "estimate": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "llada/full_call_correct/h1/CF": {
+      "model": "llada",
+      "metric": "full_call_correct",
+      "kind": "arm",
+      "hop": 1,
+      "order": "CF",
+      "primary": false,
+      "estimate": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "llada/full_call_correct/gap_h1": {
+      "model": "llada",
+      "metric": "full_call_correct",
+      "kind": "contrast",
+      "hop": 1,
+      "contrast": "PF-DF",
+      "primary": false,
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "llada/full_call_correct/cf_minus_df_h1": {
+      "model": "llada",
+      "metric": "full_call_correct",
+      "kind": "contrast",
+      "hop": 1,
+      "contrast": "CF-DF",
+      "primary": false,
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "llada/full_call_correct/pf_minus_cf_h1": {
+      "model": "llada",
+      "metric": "full_call_correct",
+      "kind": "contrast",
+      "hop": 1,
+      "contrast": "PF-CF",
+      "primary": false,
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "llada/full_call_correct/h2/PF": {
+      "model": "llada",
+      "metric": "full_call_correct",
+      "kind": "arm",
+      "hop": 2,
+      "order": "PF",
+      "primary": false,
+      "estimate": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "llada/full_call_correct/h2/DF": {
+      "model": "llada",
+      "metric": "full_call_correct",
+      "kind": "arm",
+      "hop": 2,
+      "order": "DF",
+      "primary": false,
+      "estimate": 0.956875,
+      "ci95": [
+        0.943125,
+        0.97
+      ]
+    },
+    "llada/full_call_correct/h2/CF": {
+      "model": "llada",
+      "metric": "full_call_correct",
+      "kind": "arm",
+      "hop": 2,
+      "order": "CF",
+      "primary": false,
+      "estimate": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "llada/full_call_correct/gap_h2": {
+      "model": "llada",
+      "metric": "full_call_correct",
+      "kind": "contrast",
+      "hop": 2,
+      "contrast": "PF-DF",
+      "primary": false,
+      "estimate": 0.043125,
+      "ci95": [
+        0.03,
+        0.056875
+      ]
+    },
+    "llada/full_call_correct/cf_minus_df_h2": {
+      "model": "llada",
+      "metric": "full_call_correct",
+      "kind": "contrast",
+      "hop": 2,
+      "contrast": "CF-DF",
+      "primary": false,
+      "estimate": 0.043125,
+      "ci95": [
+        0.03,
+        0.056875
+      ]
+    },
+    "llada/full_call_correct/pf_minus_cf_h2": {
+      "model": "llada",
+      "metric": "full_call_correct",
+      "kind": "contrast",
+      "hop": 2,
+      "contrast": "PF-CF",
+      "primary": false,
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "llada/full_call_correct/interaction": {
+      "model": "llada",
+      "metric": "full_call_correct",
+      "kind": "contrast",
+      "contrast": "gap_h2-gap_h1",
+      "primary": false,
+      "estimate": 0.043125,
+      "ci95": [
+        0.03,
+        0.056875
+      ]
+    },
+    "dream/dependent_correct/h1/PF": {
+      "model": "dream",
+      "metric": "dependent_correct",
+      "kind": "arm",
+      "hop": 1,
+      "order": "PF",
+      "primary": false,
+      "estimate": 0.999375,
+      "ci95": [
+        0.998125,
+        1.0
+      ]
+    },
+    "dream/dependent_correct/h1/DF": {
+      "model": "dream",
+      "metric": "dependent_correct",
+      "kind": "arm",
+      "hop": 1,
+      "order": "DF",
+      "primary": false,
+      "estimate": 0.99875,
+      "ci95": [
+        0.996875,
+        1.0
+      ]
+    },
+    "dream/dependent_correct/h1/CF": {
+      "model": "dream",
+      "metric": "dependent_correct",
+      "kind": "arm",
+      "hop": 1,
+      "order": "CF",
+      "primary": false,
+      "estimate": 0.998125,
+      "ci95": [
+        0.995,
+        1.0
+      ]
+    },
+    "dream/dependent_correct/gap_h1": {
+      "model": "dream",
+      "metric": "dependent_correct",
+      "kind": "contrast",
+      "hop": 1,
+      "contrast": "PF-DF",
+      "primary": false,
+      "estimate": 0.000625,
+      "ci95": [
+        -0.00125,
+        0.003125
+      ]
+    },
+    "dream/dependent_correct/cf_minus_df_h1": {
+      "model": "dream",
+      "metric": "dependent_correct",
+      "kind": "contrast",
+      "hop": 1,
+      "contrast": "CF-DF",
+      "primary": false,
+      "estimate": -0.000625,
+      "ci95": [
+        -0.00375,
+        0.001875
+      ]
+    },
+    "dream/dependent_correct/pf_minus_cf_h1": {
+      "model": "dream",
+      "metric": "dependent_correct",
+      "kind": "contrast",
+      "hop": 1,
+      "contrast": "PF-CF",
+      "primary": false,
+      "estimate": 0.00125,
+      "ci95": [
+        0.0,
+        0.003125
+      ]
+    },
+    "dream/dependent_correct/h2/PF": {
+      "model": "dream",
+      "metric": "dependent_correct",
+      "kind": "arm",
+      "hop": 2,
+      "order": "PF",
+      "primary": false,
+      "estimate": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "dream/dependent_correct/h2/DF": {
+      "model": "dream",
+      "metric": "dependent_correct",
+      "kind": "arm",
+      "hop": 2,
+      "order": "DF",
+      "primary": false,
+      "estimate": 0.939375,
+      "ci95": [
+        0.92375,
+        0.954375
+      ]
+    },
+    "dream/dependent_correct/h2/CF": {
+      "model": "dream",
+      "metric": "dependent_correct",
+      "kind": "arm",
+      "hop": 2,
+      "order": "CF",
+      "primary": false,
+      "estimate": 0.999375,
+      "ci95": [
+        0.998125,
+        1.0
+      ]
+    },
+    "dream/dependent_correct/gap_h2": {
+      "model": "dream",
+      "metric": "dependent_correct",
+      "kind": "contrast",
+      "hop": 2,
+      "contrast": "PF-DF",
+      "primary": false,
+      "estimate": 0.060625,
+      "ci95": [
+        0.045625,
+        0.07625
+      ]
+    },
+    "dream/dependent_correct/cf_minus_df_h2": {
+      "model": "dream",
+      "metric": "dependent_correct",
+      "kind": "contrast",
+      "hop": 2,
+      "contrast": "CF-DF",
+      "primary": false,
+      "estimate": 0.06,
+      "ci95": [
+        0.045625,
+        0.075625
+      ]
+    },
+    "dream/dependent_correct/pf_minus_cf_h2": {
+      "model": "dream",
+      "metric": "dependent_correct",
+      "kind": "contrast",
+      "hop": 2,
+      "contrast": "PF-CF",
+      "primary": false,
+      "estimate": 0.000625,
+      "ci95": [
+        0.0,
+        0.001875
+      ]
+    },
+    "dream/dependent_correct/interaction": {
+      "model": "dream",
+      "metric": "dependent_correct",
+      "kind": "contrast",
+      "contrast": "gap_h2-gap_h1",
+      "primary": true,
+      "estimate": 0.06,
+      "ci95": [
+        0.045625,
+        0.075625
+      ],
+      "ci97_5_bonferroni": [
+        0.04375,
+        0.0775
+      ],
+      "positive_adjusted_interval": true
+    },
+    "dream/full_call_correct/h1/PF": {
+      "model": "dream",
+      "metric": "full_call_correct",
+      "kind": "arm",
+      "hop": 1,
+      "order": "PF",
+      "primary": false,
+      "estimate": 0.999375,
+      "ci95": [
+        0.998125,
+        1.0
+      ]
+    },
+    "dream/full_call_correct/h1/DF": {
+      "model": "dream",
+      "metric": "full_call_correct",
+      "kind": "arm",
+      "hop": 1,
+      "order": "DF",
+      "primary": false,
+      "estimate": 0.99875,
+      "ci95": [
+        0.996875,
+        1.0
+      ]
+    },
+    "dream/full_call_correct/h1/CF": {
+      "model": "dream",
+      "metric": "full_call_correct",
+      "kind": "arm",
+      "hop": 1,
+      "order": "CF",
+      "primary": false,
+      "estimate": 0.998125,
+      "ci95": [
+        0.995,
+        1.0
+      ]
+    },
+    "dream/full_call_correct/gap_h1": {
+      "model": "dream",
+      "metric": "full_call_correct",
+      "kind": "contrast",
+      "hop": 1,
+      "contrast": "PF-DF",
+      "primary": false,
+      "estimate": 0.000625,
+      "ci95": [
+        -0.00125,
+        0.003125
+      ]
+    },
+    "dream/full_call_correct/cf_minus_df_h1": {
+      "model": "dream",
+      "metric": "full_call_correct",
+      "kind": "contrast",
+      "hop": 1,
+      "contrast": "CF-DF",
+      "primary": false,
+      "estimate": -0.000625,
+      "ci95": [
+        -0.00375,
+        0.001875
+      ]
+    },
+    "dream/full_call_correct/pf_minus_cf_h1": {
+      "model": "dream",
+      "metric": "full_call_correct",
+      "kind": "contrast",
+      "hop": 1,
+      "contrast": "PF-CF",
+      "primary": false,
+      "estimate": 0.00125,
+      "ci95": [
+        0.0,
+        0.003125
+      ]
+    },
+    "dream/full_call_correct/h2/PF": {
+      "model": "dream",
+      "metric": "full_call_correct",
+      "kind": "arm",
+      "hop": 2,
+      "order": "PF",
+      "primary": false,
+      "estimate": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "dream/full_call_correct/h2/DF": {
+      "model": "dream",
+      "metric": "full_call_correct",
+      "kind": "arm",
+      "hop": 2,
+      "order": "DF",
+      "primary": false,
+      "estimate": 0.939375,
+      "ci95": [
+        0.92375,
+        0.954375
+      ]
+    },
+    "dream/full_call_correct/h2/CF": {
+      "model": "dream",
+      "metric": "full_call_correct",
+      "kind": "arm",
+      "hop": 2,
+      "order": "CF",
+      "primary": false,
+      "estimate": 0.999375,
+      "ci95": [
+        0.998125,
+        1.0
+      ]
+    },
+    "dream/full_call_correct/gap_h2": {
+      "model": "dream",
+      "metric": "full_call_correct",
+      "kind": "contrast",
+      "hop": 2,
+      "contrast": "PF-DF",
+      "primary": false,
+      "estimate": 0.060625,
+      "ci95": [
+        0.045625,
+        0.07625
+      ]
+    },
+    "dream/full_call_correct/cf_minus_df_h2": {
+      "model": "dream",
+      "metric": "full_call_correct",
+      "kind": "contrast",
+      "hop": 2,
+      "contrast": "CF-DF",
+      "primary": false,
+      "estimate": 0.06,
+      "ci95": [
+        0.045625,
+        0.075625
+      ]
+    },
+    "dream/full_call_correct/pf_minus_cf_h2": {
+      "model": "dream",
+      "metric": "full_call_correct",
+      "kind": "contrast",
+      "hop": 2,
+      "contrast": "PF-CF",
+      "primary": false,
+      "estimate": 0.000625,
+      "ci95": [
+        0.0,
+        0.001875
+      ]
+    },
+    "dream/full_call_correct/interaction": {
+      "model": "dream",
+      "metric": "full_call_correct",
+      "kind": "contrast",
+      "contrast": "gap_h2-gap_h1",
+      "primary": false,
+      "estimate": 0.06,
+      "ci95": [
+        0.045625,
+        0.075625
+      ]
+    }
+  },
+  "by_layout": [
+    {
+      "model": "llada",
+      "hop": 1,
+      "order": "PF",
+      "input_layout": "orders_first",
+      "output_layout": "symbol_first",
+      "count": 400,
+      "dependent_correct": 400,
+      "symbol_correct": 400,
+      "both_fields_correct": 400,
+      "full_call_correct": 400,
+      "parse_valid": 400
+    },
+    {
+      "model": "llada",
+      "hop": 1,
+      "order": "PF",
+      "input_layout": "orders_first",
+      "output_layout": "price_first",
+      "count": 400,
+      "dependent_correct": 400,
+      "symbol_correct": 400,
+      "both_fields_correct": 400,
+      "full_call_correct": 400,
+      "parse_valid": 400
+    },
+    {
+      "model": "llada",
+      "hop": 1,
+      "order": "PF",
+      "input_layout": "quotes_first",
+      "output_layout": "symbol_first",
+      "count": 400,
+      "dependent_correct": 400,
+      "symbol_correct": 400,
+      "both_fields_correct": 400,
+      "full_call_correct": 400,
+      "parse_valid": 400
+    },
+    {
+      "model": "llada",
+      "hop": 1,
+      "order": "PF",
+      "input_layout": "quotes_first",
+      "output_layout": "price_first",
+      "count": 400,
+      "dependent_correct": 400,
+      "symbol_correct": 400,
+      "both_fields_correct": 400,
+      "full_call_correct": 400,
+      "parse_valid": 400
+    },
+    {
+      "model": "llada",
+      "hop": 1,
+      "order": "DF",
+      "input_layout": "orders_first",
+      "output_layout": "symbol_first",
+      "count": 400,
+      "dependent_correct": 400,
+      "symbol_correct": 400,
+      "both_fields_correct": 400,
+      "full_call_correct": 400,
+      "parse_valid": 400
+    },
+    {
+      "model": "llada",
+      "hop": 1,
+      "order": "DF",
+      "input_layout": "orders_first",
+      "output_layout": "price_first",
+      "count": 400,
+      "dependent_correct": 400,
+      "symbol_correct": 400,
+      "both_fields_correct": 400,
+      "full_call_correct": 400,
+      "parse_valid": 400
+    },
+    {
+      "model": "llada",
+      "hop": 1,
+      "order": "DF",
+      "input_layout": "quotes_first",
+      "output_layout": "symbol_first",
+      "count": 400,
+      "dependent_correct": 400,
+      "symbol_correct": 400,
+      "both_fields_correct": 400,
+      "full_call_correct": 400,
+      "parse_valid": 400
+    },
+    {
+      "model": "llada",
+      "hop": 1,
+      "order": "DF",
+      "input_layout": "quotes_first",
+      "output_layout": "price_first",
+      "count": 400,
+      "dependent_correct": 400,
+      "symbol_correct": 400,
+      "both_fields_correct": 400,
+      "full_call_correct": 400,
+      "parse_valid": 400
+    },
+    {
+      "model": "llada",
+      "hop": 1,
+      "order": "CF",
+      "input_layout": "orders_first",
+      "output_layout": "symbol_first",
+      "count": 400,
+      "dependent_correct": 400,
+      "symbol_correct": 400,
+      "both_fields_correct": 400,
+      "full_call_correct": 400,
+      "parse_valid": 400
+    },
+    {
+      "model": "llada",
+      "hop": 1,
+      "order": "CF",
+      "input_layout": "orders_first",
+      "output_layout": "price_first",
+      "count": 400,
+      "dependent_correct": 400,
+      "symbol_correct": 400,
+      "both_fields_correct": 400,
+      "full_call_correct": 400,
+      "parse_valid": 400
+    },
+    {
+      "model": "llada",
+      "hop": 1,
+      "order": "CF",
+      "input_layout": "quotes_first",
+      "output_layout": "symbol_first",
+      "count": 400,
+      "dependent_correct": 400,
+      "symbol_correct": 400,
+      "both_fields_correct": 400,
+      "full_call_correct": 400,
+      "parse_valid": 400
+    },
+    {
+      "model": "llada",
+      "hop": 1,
+      "order": "CF",
+      "input_layout": "quotes_first",
+      "output_layout": "price_first",
+      "count": 400,
+      "dependent_correct": 400,
+      "symbol_correct": 400,
+      "both_fields_correct": 400,
+      "full_call_correct": 400,
+      "parse_valid": 400
+    },
+    {
+      "model": "llada",
+      "hop": 2,
+      "order": "PF",
+      "input_layout": "orders_first",
+      "output_layout": "symbol_first",
+      "count": 400,
+      "dependent_correct": 400,
+      "symbol_correct": 400,
+      "both_fields_correct": 400,
+      "full_call_correct": 400,
+      "parse_valid": 400
+    },
+    {
+      "model": "llada",
+      "hop": 2,
+      "order": "PF",
+      "input_layout": "orders_first",
+      "output_layout": "price_first",
+      "count": 400,
+      "dependent_correct": 400,
+      "symbol_correct": 400,
+      "both_fields_correct": 400,
+      "full_call_correct": 400,
+      "parse_valid": 400
+    },
+    {
+      "model": "llada",
+      "hop": 2,
+      "order": "PF",
+      "input_layout": "quotes_first",
+      "output_layout": "symbol_first",
+      "count": 400,
+      "dependent_correct": 400,
+      "symbol_correct": 400,
+      "both_fields_correct": 400,
+      "full_call_correct": 400,
+      "parse_valid": 400
+    },
+    {
+      "model": "llada",
+      "hop": 2,
+      "order": "PF",
+      "input_layout": "quotes_first",
+      "output_layout": "price_first",
+      "count": 400,
+      "dependent_correct": 400,
+      "symbol_correct": 400,
+      "both_fields_correct": 400,
+      "full_call_correct": 400,
+      "parse_valid": 400
+    },
+    {
+      "model": "llada",
+      "hop": 2,
+      "order": "DF",
+      "input_layout": "orders_first",
+      "output_layout": "symbol_first",
+      "count": 400,
+      "dependent_correct": 395,
+      "symbol_correct": 400,
+      "both_fields_correct": 395,
+      "full_call_correct": 395,
+      "parse_valid": 400
+    },
+    {
+      "model": "llada",
+      "hop": 2,
+      "order": "DF",
+      "input_layout": "orders_first",
+      "output_layout": "price_first",
+      "count": 400,
+      "dependent_correct": 394,
+      "symbol_correct": 400,
+      "both_fields_correct": 394,
+      "full_call_correct": 394,
+      "parse_valid": 400
+    },
+    {
+      "model": "llada",
+      "hop": 2,
+      "order": "DF",
+      "input_layout": "quotes_first",
+      "output_layout": "symbol_first",
+      "count": 400,
+      "dependent_correct": 374,
+      "symbol_correct": 400,
+      "both_fields_correct": 374,
+      "full_call_correct": 374,
+      "parse_valid": 400
+    },
+    {
+      "model": "llada",
+      "hop": 2,
+      "order": "DF",
+      "input_layout": "quotes_first",
+      "output_layout": "price_first",
+      "count": 400,
+      "dependent_correct": 368,
+      "symbol_correct": 400,
+      "both_fields_correct": 368,
+      "full_call_correct": 368,
+      "parse_valid": 400
+    },
+    {
+      "model": "llada",
+      "hop": 2,
+      "order": "CF",
+      "input_layout": "orders_first",
+      "output_layout": "symbol_first",
+      "count": 400,
+      "dependent_correct": 400,
+      "symbol_correct": 400,
+      "both_fields_correct": 400,
+      "full_call_correct": 400,
+      "parse_valid": 400
+    },
+    {
+      "model": "llada",
+      "hop": 2,
+      "order": "CF",
+      "input_layout": "orders_first",
+      "output_layout": "price_first",
+      "count": 400,
+      "dependent_correct": 400,
+      "symbol_correct": 400,
+      "both_fields_correct": 400,
+      "full_call_correct": 400,
+      "parse_valid": 400
+    },
+    {
+      "model": "llada",
+      "hop": 2,
+      "order": "CF",
+      "input_layout": "quotes_first",
+      "output_layout": "symbol_first",
+      "count": 400,
+      "dependent_correct": 400,
+      "symbol_correct": 400,
+      "both_fields_correct": 400,
+      "full_call_correct": 400,
+      "parse_valid": 400
+    },
+    {
+      "model": "llada",
+      "hop": 2,
+      "order": "CF",
+      "input_layout": "quotes_first",
+      "output_layout": "price_first",
+      "count": 400,
+      "dependent_correct": 400,
+      "symbol_correct": 400,
+      "both_fields_correct": 400,
+      "full_call_correct": 400,
+      "parse_valid": 400
+    },
+    {
+      "model": "dream",
+      "hop": 1,
+      "order": "PF",
+      "input_layout": "orders_first",
+      "output_layout": "symbol_first",
+      "count": 400,
+      "dependent_correct": 400,
+      "symbol_correct": 400,
+      "both_fields_correct": 400,
+      "full_call_correct": 400,
+      "parse_valid": 400
+    },
+    {
+      "model": "dream",
+      "hop": 1,
+      "order": "PF",
+      "input_layout": "orders_first",
+      "output_layout": "price_first",
+      "count": 400,
+      "dependent_correct": 400,
+      "symbol_correct": 400,
+      "both_fields_correct": 400,
+      "full_call_correct": 400,
+      "parse_valid": 400
+    },
+    {
+      "model": "dream",
+      "hop": 1,
+      "order": "PF",
+      "input_layout": "quotes_first",
+      "output_layout": "symbol_first",
+      "count": 400,
+      "dependent_correct": 400,
+      "symbol_correct": 400,
+      "both_fields_correct": 400,
+      "full_call_correct": 400,
+      "parse_valid": 400
+    },
+    {
+      "model": "dream",
+      "hop": 1,
+      "order": "PF",
+      "input_layout": "quotes_first",
+      "output_layout": "price_first",
+      "count": 400,
+      "dependent_correct": 399,
+      "symbol_correct": 399,
+      "both_fields_correct": 399,
+      "full_call_correct": 399,
+      "parse_valid": 400
+    },
+    {
+      "model": "dream",
+      "hop": 1,
+      "order": "DF",
+      "input_layout": "orders_first",
+      "output_layout": "symbol_first",
+      "count": 400,
+      "dependent_correct": 399,
+      "symbol_correct": 399,
+      "both_fields_correct": 399,
+      "full_call_correct": 399,
+      "parse_valid": 400
+    },
+    {
+      "model": "dream",
+      "hop": 1,
+      "order": "DF",
+      "input_layout": "orders_first",
+      "output_layout": "price_first",
+      "count": 400,
+      "dependent_correct": 399,
+      "symbol_correct": 399,
+      "both_fields_correct": 399,
+      "full_call_correct": 399,
+      "parse_valid": 400
+    },
+    {
+      "model": "dream",
+      "hop": 1,
+      "order": "DF",
+      "input_layout": "quotes_first",
+      "output_layout": "symbol_first",
+      "count": 400,
+      "dependent_correct": 400,
+      "symbol_correct": 400,
+      "both_fields_correct": 400,
+      "full_call_correct": 400,
+      "parse_valid": 400
+    },
+    {
+      "model": "dream",
+      "hop": 1,
+      "order": "DF",
+      "input_layout": "quotes_first",
+      "output_layout": "price_first",
+      "count": 400,
+      "dependent_correct": 400,
+      "symbol_correct": 400,
+      "both_fields_correct": 400,
+      "full_call_correct": 400,
+      "parse_valid": 400
+    },
+    {
+      "model": "dream",
+      "hop": 1,
+      "order": "CF",
+      "input_layout": "orders_first",
+      "output_layout": "symbol_first",
+      "count": 400,
+      "dependent_correct": 400,
+      "symbol_correct": 400,
+      "both_fields_correct": 400,
+      "full_call_correct": 400,
+      "parse_valid": 400
+    },
+    {
+      "model": "dream",
+      "hop": 1,
+      "order": "CF",
+      "input_layout": "orders_first",
+      "output_layout": "price_first",
+      "count": 400,
+      "dependent_correct": 399,
+      "symbol_correct": 399,
+      "both_fields_correct": 399,
+      "full_call_correct": 399,
+      "parse_valid": 400
+    },
+    {
+      "model": "dream",
+      "hop": 1,
+      "order": "CF",
+      "input_layout": "quotes_first",
+      "output_layout": "symbol_first",
+      "count": 400,
+      "dependent_correct": 399,
+      "symbol_correct": 399,
+      "both_fields_correct": 399,
+      "full_call_correct": 399,
+      "parse_valid": 400
+    },
+    {
+      "model": "dream",
+      "hop": 1,
+      "order": "CF",
+      "input_layout": "quotes_first",
+      "output_layout": "price_first",
+      "count": 400,
+      "dependent_correct": 399,
+      "symbol_correct": 399,
+      "both_fields_correct": 399,
+      "full_call_correct": 399,
+      "parse_valid": 400
+    },
+    {
+      "model": "dream",
+      "hop": 2,
+      "order": "PF",
+      "input_layout": "orders_first",
+      "output_layout": "symbol_first",
+      "count": 400,
+      "dependent_correct": 400,
+      "symbol_correct": 400,
+      "both_fields_correct": 400,
+      "full_call_correct": 400,
+      "parse_valid": 400
+    },
+    {
+      "model": "dream",
+      "hop": 2,
+      "order": "PF",
+      "input_layout": "orders_first",
+      "output_layout": "price_first",
+      "count": 400,
+      "dependent_correct": 400,
+      "symbol_correct": 400,
+      "both_fields_correct": 400,
+      "full_call_correct": 400,
+      "parse_valid": 400
+    },
+    {
+      "model": "dream",
+      "hop": 2,
+      "order": "PF",
+      "input_layout": "quotes_first",
+      "output_layout": "symbol_first",
+      "count": 400,
+      "dependent_correct": 400,
+      "symbol_correct": 400,
+      "both_fields_correct": 400,
+      "full_call_correct": 400,
+      "parse_valid": 400
+    },
+    {
+      "model": "dream",
+      "hop": 2,
+      "order": "PF",
+      "input_layout": "quotes_first",
+      "output_layout": "price_first",
+      "count": 400,
+      "dependent_correct": 400,
+      "symbol_correct": 400,
+      "both_fields_correct": 400,
+      "full_call_correct": 400,
+      "parse_valid": 400
+    },
+    {
+      "model": "dream",
+      "hop": 2,
+      "order": "DF",
+      "input_layout": "orders_first",
+      "output_layout": "symbol_first",
+      "count": 400,
+      "dependent_correct": 369,
+      "symbol_correct": 393,
+      "both_fields_correct": 369,
+      "full_call_correct": 369,
+      "parse_valid": 400
+    },
+    {
+      "model": "dream",
+      "hop": 2,
+      "order": "DF",
+      "input_layout": "orders_first",
+      "output_layout": "price_first",
+      "count": 400,
+      "dependent_correct": 380,
+      "symbol_correct": 395,
+      "both_fields_correct": 380,
+      "full_call_correct": 380,
+      "parse_valid": 400
+    },
+    {
+      "model": "dream",
+      "hop": 2,
+      "order": "DF",
+      "input_layout": "quotes_first",
+      "output_layout": "symbol_first",
+      "count": 400,
+      "dependent_correct": 380,
+      "symbol_correct": 392,
+      "both_fields_correct": 380,
+      "full_call_correct": 380,
+      "parse_valid": 400
+    },
+    {
+      "model": "dream",
+      "hop": 2,
+      "order": "DF",
+      "input_layout": "quotes_first",
+      "output_layout": "price_first",
+      "count": 400,
+      "dependent_correct": 374,
+      "symbol_correct": 395,
+      "both_fields_correct": 374,
+      "full_call_correct": 374,
+      "parse_valid": 400
+    },
+    {
+      "model": "dream",
+      "hop": 2,
+      "order": "CF",
+      "input_layout": "orders_first",
+      "output_layout": "symbol_first",
+      "count": 400,
+      "dependent_correct": 400,
+      "symbol_correct": 400,
+      "both_fields_correct": 400,
+      "full_call_correct": 400,
+      "parse_valid": 400
+    },
+    {
+      "model": "dream",
+      "hop": 2,
+      "order": "CF",
+      "input_layout": "orders_first",
+      "output_layout": "price_first",
+      "count": 400,
+      "dependent_correct": 400,
+      "symbol_correct": 400,
+      "both_fields_correct": 400,
+      "full_call_correct": 400,
+      "parse_valid": 400
+    },
+    {
+      "model": "dream",
+      "hop": 2,
+      "order": "CF",
+      "input_layout": "quotes_first",
+      "output_layout": "symbol_first",
+      "count": 400,
+      "dependent_correct": 400,
+      "symbol_correct": 400,
+      "both_fields_correct": 400,
+      "full_call_correct": 400,
+      "parse_valid": 400
+    },
+    {
+      "model": "dream",
+      "hop": 2,
+      "order": "CF",
+      "input_layout": "quotes_first",
+      "output_layout": "price_first",
+      "count": 400,
+      "dependent_correct": 399,
+      "symbol_correct": 399,
+      "both_fields_correct": 399,
+      "full_call_correct": 399,
+      "parse_valid": 400
+    }
+  ],
+  "analysis_environment": {
+    "numpy": "1.26.4",
+    "bfcl": "2026.3.23"
+  },
+  "units": "Accuracy/contrast values are proportions; multiply by 100 for percentage points."
+}

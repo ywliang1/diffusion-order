@@ -1,0 +1,13 @@
+model,format,policy,questions,correct,parse_error,wrong_function,wrong_call_count,argument_error
+llada,python,CF,200,155,11,1,6,27
+llada,python,L2R,200,110,17,0,43,30
+llada,python,NPF,200,148,8,7,6,31
+llada,json,CF,200,149,12,3,6,30
+llada,json,L2R,200,160,5,2,6,27
+dream,python,CF,200,74,42,3,9,72
+dream,python,L2R,200,132,36,2,3,27
+dream,python,NPF,200,130,38,3,1,28
+dream,json,CF,200,140,22,5,6,27
+dream,json,L2R,200,154,5,4,5,32
+qwen,python,AR,200,161,5,3,1,30
+qwen,json,AR,200,163,3,5,3,26

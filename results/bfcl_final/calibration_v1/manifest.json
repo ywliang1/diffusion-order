@@ -1,0 +1,30 @@
+{
+  "stage": "calibration-v1-development-only",
+  "seed": 1299029,
+  "sizes": [
+    16,
+    32,
+    64
+  ],
+  "sources_per_size": 8,
+  "source_count": 24,
+  "item_count": 192,
+  "expected_decodes_per_model": 576,
+  "models": [
+    "llada",
+    "dream"
+  ],
+  "orders": [
+    "PF",
+    "DF",
+    "CF"
+  ],
+  "no_heldout_generation": true,
+  "no_historical_outputs_or_scores": true,
+  "data_sha256": {
+    "symbol_pool.json": "47007cf50444fac0a7f1bb61d0ec948e3b7e06cbfae4868a78d78307aec95000",
+    "sources.jsonl": "fd45be90d26d72fc835a8075da466a7b00f64e870639c5a279be2686bec0b0e2",
+    "items.jsonl": "24ee6332e312f0063f1048e52efc637c0fa54337f5397295726f169e43ccb8c4",
+    "schemas.json": "9e8f8e39cac2f3a6f59dc2e2854eeb7404893af02bea085df05d6fa21cda89ca"
+  }
+}

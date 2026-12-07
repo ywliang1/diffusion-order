@@ -1,0 +1,557 @@
+\documentclass[11pt]{article}
+
+% "preprint" = non-anonymous with page numbers (same as the proposal).
+\usepackage[preprint]{acl}
+
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage{url}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{inconsolata}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{booktabs}
+\usepackage{xcolor}
+
+% ---------------------------------------------------------------------
+% Team macros
+% ---------------------------------------------------------------------
+% Placeholder notes; delete \todo{} calls as sections are written.
+% To hide every note at once, swap in the empty definition below.
+\newcommand{\todo}[1]{{\color{red!70!black}\textbf{[TODO:} #1\textbf{]}}}
+% \newcommand{\todo}[1]{}
+
+% Order names, so the spelling stays consistent across sections.
+\newcommand{\PF}{\textsc{PF}}    % prerequisite-first
+\newcommand{\DF}{\textsc{DF}}    % dependent-first
+\newcommand{\CF}{\textsc{CF}}    % confidence-first
+\newcommand{\LR}{\textsc{L2R}}   % left-to-right
+\newcommand{\RL}{\textsc{R2L}}   % right-to-left
+\newcommand{\RND}{\textsc{Rand}} % uniformly random
+\newcommand{\NPF}{\textsc{NPF}}  % name-prefix-first
+
+\title{Generation Order in Diffusion Tool Calling:\\
+Dependencies, Position, and Correctness}
+
+\author{Yiwei Liang, Linrui Ma, Xiaoyang Wu, Yeyin Zhu \\
+  6.4610 Natural Language Processing \\
+  Massachusetts Institute of Technology \\
+  \href{https://www.overleaf.com/project/6afe55ab02e06a98c090144c}{Click here to get Overleaf project link}}
+
+\begin{document}
+\maketitle
+
+% Length in the ACL preprint format: Abstract to Conclusion ends on page 12; References start on page 13.
+% Words: Abstract 230 | Intro 830 | Related 670 | Method 2,030 | Results 1,970 | Discussion 490 | Limitations 320 | Conclusion 140
+
+% =====================================================================
+\begin{abstract}
+
+Tool calls often contain fields that depend on each other: for example, a customer ID determines which order ID is correct. In masked diffusion decoding, the order of commitment determines which generated values are available as context for later predictions. We study this effect using matched one-hop and two-hop lookups with identical answers, independently varying which field is the prerequisite and where it appears in the output. With single-token values, committing the prerequisite first improved dependent-field accuracy over the reverse order by 54.5 percentage points for LLaDA and 14.9 for Dream on two-hop lookups, compared with $-1.0$ and 8.6 points on one-hop controls. Under confidence-first decoding, the commitment order depended more on a field's dependency role than on its position. Still, on LLaDA's two-hop lookups, explicitly committing the prerequisite first raised dependent-field accuracy from 76.8\% under confidence-first decoding to 89.5\%. The larger two-hop gain also appeared in a preregistered task built from BFCL's trading API, at 4.3 points for LLaDA and 6.0 for Dream. On 200 original BFCL questions, decoding order changed Python call accuracy by up to 29 points, but the best order differed by model. Confidence-first beat left-to-right by 22.5 points for LLaDA and trailed it by 29.0 points for Dream. These results suggest that decoders should account for logical dependencies when they are known, but that no single order is best for whole tool calls.
+
+\end{abstract}
+
+% =====================================================================
+\section{Introduction}
+\label{sec:intro}
+
+Tool calling gives language models the ability to call external functions to carry out user requests. However, reliability requires more than correct formatting: a call can be well formed and still fail by choosing the wrong tool or passing the wrong arguments. For example, if a customer asks for the status of their most recent order, a well-formed call with the wrong order ID could return the status of a different order. Recent evaluations have reported formatting and reliability problems in diffusion-based agents \citep{lu2026bitter}, motivating closer study of how these models build tool calls.
+
+Masked diffusion language models generate text by repeatedly predicting tokens at the masked positions, so they can fill in an output in many different orders. For instance, in a confidence-first setting, the decoder commits to the most confident prediction among the remaining masked positions. But this rule does not explicitly account for dependencies between output fields. In the order-status example, the customer ID determines which orders to search, so the order ID depends on it. If the decoder commits to an order ID before identifying the customer, the committed value can stay wrong even after the correct customer ID is filled in. This raises the question of whether confidence-first decoding follows reference dependencies or tends to prioritize fields based on their position in the output.
+
+Autoregressive models do not face this choice. They always write the output from left to right, so a field can only use the fields to its left. A diffusion model can in principle write the customer ID first even if it appears last in the JSON object. This flexibility is often described as an advantage. It is only an advantage if the decoder actually uses it to resolve prerequisites first. Whether it does is an empirical question, and the answer matters for anyone who wants to use diffusion models to produce structured outputs.
+
+Therefore, we propose three research questions: \textbf{RQ1:} Under confidence-first decoding, how much do a field's dependency role (prerequisite or dependent) and its position in the output each affect when it is committed? \textbf{RQ2:} Does filling the prerequisite first improve dependent-field accuracy compared with filling the dependent first, and is the gain larger on two-hop lookups than on matched one-hop tasks? \textbf{RQ3:} When a model writes a whole tool call, how do confidence-first, left-to-right, and function-name-first decoding compare?
+
+We investigate RQ1 and RQ2 using paired lookup tasks on two frozen models. In each two-hop lookup, one field can only be found through the other, and a matched one-hop control has the same answer without that dependency. We compare confidence-first decoding with schedules that fill the prerequisite or the dependent field first, and we vary which field is the prerequisite independently of where it appears in the output. We then repeat the \PF{} versus \DF{} test in a preregistered task built from BFCL's trading API. For RQ3, we generate complete calls for 200 held-out BFCL questions \citep{yan2024bfcl}.
+
+The matched control is central to our design. A schedule can help for reasons that have nothing to do with the dependency. For example, it may write shorter fields first or avoid a formatting mistake. In the control, the same answer is read directly from one row, so any such general advantage should appear there too. We therefore treat the two-hop gain minus the one-hop gain as our main measure of a dependency effect.
+
+Our findings answer all three questions. For RQ2, we found that filling the prerequisite first raises LLaDA’s dependent-field accuracy by 54.5 points on two-hop items, with no gain on one-hop controls, and the effect holds with longer values. The gain also holds in the BFCL-derived task, although it is smaller there because that task is near ceiling. For RQ1, we also found that a field's role has much more impact on when it is committed than its output position. However, on LLaDA's harder lookups, confidence-first decoding is still less accurate than prerequisite-first. For RQ3, decoding order changes native call accuracy a lot, but the best order depends on the model. Confidence-first is the most accurate order for LLaDA and the least accurate for Dream, and committing the function name first does not beat both baselines for either model.
+
+In summary, this paper makes four contributions.
+\begin{itemize}
+  \setlength\itemsep{0pt}
+  \item A matched two-hop and one-hop design that separates a field's dependency role from its output position, with single-token and multi-token values.
+  \item Evidence from two models that reversing a dependency harms the dependent field, together with an error analysis showing that the wrong answers are mostly copies of a nearby distractor.
+  \item A preregistered replication of the dependency effect in a task built from a real tool API.
+  \item A preregistered comparison of decoding orders on 200 original BFCL questions, with paired tests, two output formats, and an error analysis.
+\end{itemize}
+
+Section~\ref{sec:related} reviews related work. Section~\ref{sec:method} describes the tasks, decoding orders, and analysis. Section~\ref{sec:results} reports the results for each research question, and Section~\ref{sec:discussion} discusses what they mean for decoder design. Section~\ref{sec:next} lists the limitations.
+
+% =====================================================================
+\section{Related Work}
+\label{sec:related}
+
+\paragraph{Masked diffusion language models.}
+Discrete diffusion models generate text by learning to reverse a corruption process over tokens \citep{austin2021structured}. Masked diffusion is the variant in which every corrupted token becomes a mask, and recent work has shown that it can be trained with a simple weighted masked language modeling loss \citep{sahoo2024simple}. LLaDA and Dream scale this approach to models with seven to eight billion parameters that follow instructions \citep{nie2025large,ye2025dream}. The idea of filling masks in an order chosen by the model's confidence comes from earlier non-autoregressive work. Mask-Predict repeatedly re-predicts the least confident tokens in machine translation \citep{ghazvininejad2019mask}, and MaskGIT keeps the most confident image tokens at each step \citep{chang2022maskgit}. \citet{kim2025train} argue that masked diffusion models face some very hard subproblems during training, and that choosing the order at inference time can avoid them. Our work asks a narrower question about the same choice. We test whether the order follows the dependencies between output fields.
+
+\paragraph{Confidence and dependency.}
+Previous research into this area has identified two related challenges: choosing effective commitment orders and preserving token dependencies. Commitment order matters because a committed token becomes fixed context for every later prediction. There are two factors that can decide which token to commit next: Model confidence reflects how sure the model is about a token's value, while logical dependency asks whether that value can only be determined after another token is resolved. However, they do not always agree. A token can be predicted confidently while still depending on an unresolved one.
+
+The studies we build on each emphasize one of these factors. On the dependency side, ParallelBench indicates that parallel decoding hurts generation quality when there are strong dependencies between tokens \citep{kang2025parallelbench}. On the confidence side, SOAR keeps confidence as its signal and searches over alternative unmasking decisions when confidence is low \citep{cao2026search}, while Self-Aware Scheduling replaces the confidence rule with a learned ordering policy \citep{xu2026scheduling}. The Flexibility Trap points to a cost of flexible ordering: in math and coding tasks, arbitrary-order decoding can skip uncertain tokens that matter for reasoning \citep{ni2026flexibility}. Together, these studies suggest that confidence alone is an imperfect guide to order, but they do not test whether a confidence-based order follows the dependencies between output fields.
+
+\paragraph{Trajectory analyses.}
+Trajectory analyses describe the orders models actually take, and they give different pictures. Entity tokens are unmasked early in graph-to-text generation \citep{wang2026unmasked}, while in DiffusionGemma's structured JSON, the commitment looks largely arbitrary \citep{asaria2026neither}. However, neither study separates a field’s dependency role from its position in the output. We vary the two independently, which lets us test whether confidence-first order follows logical dependency. We also test whether committing the prerequisite first improves the dependent field even when confidence favors the opposite order.
+
+\paragraph{Multi-hop composition.}
+Our two-hop lookups are a small instance of compositional reasoning. Autoregressive models often answer each single hop correctly but fail to compose them \citep{press2023measuring}, and there is only partial evidence that they carry out the first hop internally before producing the answer \citep{yang2024latent}. The order of training text also matters for autoregressive models, which often cannot recall a fact in the reverse direction from how it was learned \citep{berglund2024reversal}. These studies concern what the model knows. We hold the knowledge fixed in the prompt and vary only the order in which the answer is written.
+
+\paragraph{Structured output and tool calling.}
+Tool-calling research connects these decoding questions to practical reliability. Language models can learn when and how to call tools \citep{schick2023toolformer}, can be fine-tuned to call large API collections \citep{patil2023gorilla}, and can interleave reasoning with tool use over several steps \citep{yao2023react}. \citet{lu2026bitter} document formatting failures in diffusion-based agents, and BFCL provides function-calling tasks with AST-based evaluation \citep{yan2024bfcl}. A separate line of work enforces output syntax during decoding with grammars or finite-state machines \citep{willard2023efficient,geng2023grammar}, and other studies show that accuracy can change with prompt formatting and with the requested output format \citep{sclar2024quantifying,tam2024speak}. These methods constrain what may be written, not the order in which it is written. It remains open whether changing the commitment order mainly affects whether a call can be parsed, or also which function and arguments the model chooses. We test this in RQ3.
+
+% =====================================================================
+\section{Method and Setup}
+\label{sec:method}
+
+We used a pilot study to refine the lookup tasks before running the main diagnostic. The diagnostic uses confidence-first traces to examine how dependency role and output position affect commitment order (RQ1), and compares prerequisite-first and dependent-first schedules to test whether resolving the prerequisite first improves accuracy more on two-hop tasks than on matched one-hop controls (RQ2). We then test RQ2 again in a task built from BFCL, and we use original BFCL questions to compare orders on whole tool calls (RQ3). Table~\ref{tab:studies} lists every study in this paper.
+
+\begin{table*}[t]
+  \centering
+  \small
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{@{}llllll@{}}
+    \toprule
+    Study & RQ & Task & Size & Orders & GPU \\
+    \midrule
+    8-row study & RQ1 & Lookup, 1-token values & 200 sources & \CF & A6000 \\
+    Main lookup study & RQ1, RQ2 & Lookup, 1-token values & 100 or 200 sources & all six & A6000 \\
+    Multi-token runs & RQ1, RQ2 & Lookup, 2- and 3-token values & 100 sources & \PF, \DF, \CF & A100 \\
+    Three-field follow-up & RQ1 & Lookup with a third output field & 100 or 200 sources & \CF & A100 \\
+    BFCL-derived task & RQ2 & \texttt{place\_order} arguments & 400 states & \PF, \DF, \CF & A6000 \\
+    Native BFCL & RQ3 & Whole Python or JSON calls & 200 questions & \CF, \LR, \NPF & A6000 \\
+    \bottomrule
+  \end{tabular}
+  \caption{The studies in this paper. A source is one set of tables from which all of its matched items are built, and it is the unit of resampling for synthetic intervals. The main lookup study uses 100 sources for LLaDA and 200 for Dream. The BFCL-derived task and the native study were preregistered before any test data were generated.}
+  \label{tab:studies}
+\end{table*}
+
+\subsection{Models and decoding}
+\label{sec:decoding}
+
+We study two frozen masked diffusion models, LLaDA-8B-Instruct \citep{nie2025large} and Dream-v0-Instruct-7B \citep{ye2025dream}. Every run decodes greedily, commits one token per forward pass, and never changes a committed token, which keeps the number of tokens committed per forward pass fixed across schedules. We compare left-to-right (\LR), right-to-left (\RL), random (\RND, three seeds), and confidence-first (\CF), which at step $s$ commits
+\begin{equation}
+  i^{*} = \arg\max_{i \in \mathcal{M}_s} \max_{v} \,
+  p_\theta\!\left(x_i = v \mid x^{(s)}\right).
+\end{equation}
+Here $\mathcal{M}_s$ is the set of positions that are still masked at step $s$, and $x^{(s)}$ is the current partly filled output. The committed token is the most probable value $v$ at position $i^{*}$. Under \LR{} and \RL, $i^{*}$ is the leftmost or rightmost masked position. Under \RND, it is drawn uniformly from $\mathcal{M}_s$. Because every order commits one token per pass, the orders use the same computation for the same output length.
+
+Prerequisite-first (\PF) and dependent-first (\DF) restrict the confidence rule to one field at a time. Let $P$ and $D$ be the positions of the prerequisite and dependent fields. \PF{} applies the rule above to $\mathcal{M}_s \cap P$ until that set is empty and then to $\mathcal{M}_s \cap D$. \DF{} does the reverse. Both schedules use the known roles, but the model still predicts every token.
+
+\subsection{Synthetic lookup task}
+\label{sec:synthetic}
+
+\paragraph{Dependency diagnostic.}
+Each prompt has an anchor table and a mapping table and asks for a JSON object with fields \texttt{a} and \texttt{b}, with only the values masked (Figure~\ref{fig:task}). In a \emph{two-hop} item, the query key's anchor row gives one field, the \emph{prerequisite}. The other field, the \emph{dependent}, is found by looking the prerequisite up in the mapping table. The anchor row also contains an auxiliary value \texttt{h}, which is never part of the answer and acts as a distractor next to the prerequisite. All values are random words, so the model cannot guess them from prior knowledge.
+
+\paragraph{Pilot and format search.}
+In a pilot, accuracy on the direct-lookup control stayed below our 90\% target because models often read the wrong column, so every table value now carries an explicit label. In the pilot's original format, direct lookup of \texttt{b} reached only 23--29\% for LLaDA and 33--40\% for Dream. When LLaDA got it wrong, it copied the \texttt{h} value from the target row in 426 of 449 errors. We then tried four row formats on a development set. The two formats with explicit labels such as \texttt{key=k35 | a=coins} raised direct lookup to 89--100\%, but they also made two-hop lookup too easy at small table sizes. No format met both of our preset targets for both models. We kept the labeled format and instead made the task harder by adding rows. The prerequisite field also always appeared on the left in the pilot, making it difficult to separate dependency role from output position. In the main diagnostic, we cross query direction with output layout (\texttt{ab} or \texttt{ba}) so that each field can serve as the prerequisite in either output position. Each two-hop item has a \emph{one-hop} control in which both values sit in the anchor row, so the roles are only labels.
+
+\paragraph{What each order shows.}
+The orders serve different purposes. \PF{} and \DF{} show the effect of respecting or reversing the dependency, and \CF{} shows what the model does without knowing the roles. \LR, \RL, and \RND{} ignore the roles, so each commits the prerequisite first in about half of the items. The roles are defined by the task's reference lookup procedure. Commitment traces show when the model fixes each output token, while the model's internal lookup process remains unobserved.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{figures/task_example.pdf}
+  \caption{A two-hop item and its matched one-hop control, built from the
+  same source. Only the relevant rows are shown; the real tables have
+  many distractor rows. In the two-hop item, \texttt{b} can only be found
+  through \texttt{a}. In the control, both values are in the anchor row.}
+  \label{fig:task}
+\end{figure}
+
+\paragraph{Data.}
+Each source yields eight items (two directions, two layouts, two-hop or one-hop). We chose table sizes on a development set, aiming for 40--80\% two-hop accuracy. LLaDA uses 128 rows (100 sources), where its development two-hop accuracy was 73\%. Dream did not reach the target range during development. No table size gave Dream 90\% accuracy on one-hop controls (81.5\% at 16 rows and lower with more rows), so a fallback rule fixed in advance chose 16 rows, where its two-hop accuracy was 96\%. We therefore used 16-row tables (200 sources) and report effects separately for each model because table sizes differ. We also repeat \PF{} versus \DF{} with two- and three-token values, using 64 rows for LLaDA because 128 rows of longer values exceed its context limit. For RQ1, we add \CF{} traces from an easier 8-row study (200 sources).
+
+\paragraph{Three-field follow-up.}
+With only two fields, the two commitment ranks in a trace always add up to the same total. A role effect and a position effect can be estimated, but not whether the dependency changes the position effect. We therefore add a third field \texttt{h} to the output, filled with the auxiliary value from the anchor row, which depends on neither answer field. We run all six orders of the three output fields under \CF, at 8 rows for both models and at 128 rows for LLaDA.
+
+\subsection{BFCL-derived task}
+\label{sec:bfcl-derived}
+
+To test RQ2 on a realistic call, we built a task from the trading API in BFCL's multi-turn simulator. The model fills the \texttt{symbol} and \texttt{price} arguments of a supplied \texttt{place\_order} call (Figure~\ref{fig:trading}). In the two-hop task, an order ID gives the stock symbol, and the symbol gives its current price in a second table. Each order also lists a historical price, which acts as a distractor. The one-hop control joins the two tables, so both answers sit in one row, and the gold call is the same in both tasks. A volume table fills the place of the second table in the control, so both prompts contain two tables of the same size.
+
+We counterbalance the order of the input tables and of the output fields, giving four layouts. The symbol has two masked tokens and the price has six, so each decode takes eight forward passes. We use 32-row tables, the smallest size that met a difficulty rule fixed before calibration. On eight calibration sources, \DF{} two-hop accuracy fell from 32 and 30 of 32 at 16 rows to 28 and 29 of 32 at 32 rows, and to 24 and 22 of 32 at 64 rows, for LLaDA and Dream. The main study uses 400 new states (19{,}200 decodes). Symbols come from a fixed pool of 256 invented names, so the test uses new combinations, not new symbols. The BFCL simulator checks that every state and gold call is valid. The models only read the tables and do not query the simulator. We run \PF, \DF, and \CF{} and score the dependent price. The design and analysis were preregistered, and intervals are adjusted for the two model contrasts (97.5\%).
+
+\begin{figure}[t]
+  \centering
+  \small
+  \setlength{\fboxsep}{4pt}
+  \fbox{\parbox{0.94\columnwidth}{\raggedright
+  \textbf{Request.} Buy 1 share of the same stock as historical order 17967, at its current quoted price.\\[3pt]
+  \textbf{Two-hop prompt} (two of 64 rows)\\
+  \texttt{\footnotesize \{"order\_id":17967,"symbol":"OUKH",\\ \ "historical\_price":408.94\}}\\
+  \texttt{\footnotesize \{"symbol":"OUKH","price":448.07\}}\\[3pt]
+  \textbf{One-hop control} (one of 64 rows)\\
+  \texttt{\footnotesize \{"order\_id":17967,"symbol":"OUKH",\\ \ "current\_price":448.07\}}\\[3pt]
+  \textbf{Masked call}\\
+  \texttt{\footnotesize place\_order(order\_type="Buy", price=[M]$\times$6, symbol="[M]$\times$2", amount=1)}\\[3pt]
+  \textbf{LLaDA, two-hop}\\
+  \PF{} and \CF{} \quad \texttt{\footnotesize price=448.07, symbol="OUKH"}\\
+  \DF{} \quad \texttt{\footnotesize price=408.94, symbol="OUKH"}
+  }}
+  \caption{An item from the BFCL-derived task. Under \DF, LLaDA writes the price before the symbol and copies the order's historical price. The same item is answered correctly under every order in the one-hop control.}
+  \label{fig:trading}
+\end{figure}
+
+\subsection{Native BFCL calls}
+\label{sec:native}
+
+For RQ3, we sampled 200 original BFCL questions (50 \texttt{simple\_python}, 50 \texttt{live\_simple}, and 100 \texttt{live\_multiple}). The first category gives one function to call. The other two come from real users, and \texttt{live\_multiple} also requires choosing among several candidate functions. We took one question per group of related requests and excluded every question used in development or earlier runs. The 25/25/50 mixture is our design choice, not an official BFCL aggregate.
+
+The model sees the official prompt and writes the whole response. No function name or call syntax is supplied. We compare \CF, \LR, and name-prefix-first (\NPF) in Python, and \CF{} and \LR{} in JSON. \NPF{} decodes left to right until the output contains a function name and an opening parenthesis, then switches to \CF. It uses the model's own predicted name, not the gold one, and stays left to right if no name appears. The idea behind \NPF{} is that the chosen function determines which arguments are valid, so it acts like a prerequisite for the rest of the call. We designed \NPF{} on 50 separate development questions, where it scored 74\% for LLaDA and 70\% for Dream.
+
+Each diffusion decode fills a 384-token canvas in 384 passes and is cut at the first end token. We do not stop early when an end token appears, because \CF{} often commits an end token far to the right before it writes anything else. As a reference, Qwen2.5-7B-Instruct \citep{qwen2024} generates the same calls left to right. This reference uses a different architecture and much less computation, so we report it only as context.
+
+We score Python with the official parser and AST checker. The checker sorts each wrong response into one class, a parse error, a wrong function, a wrong number of calls, or an argument error. We score JSON with two preregistered routes, because the official JSON parser mishandles nested values. One route reads the JSON strictly and passes it to the official AST checker, and the other runs the unchanged official pipeline. No output is repaired, and every error rate uses all 200 questions.
+
+\subsection{Measures and statistics}
+\label{sec:stats}
+
+For RQ2, we measure the \PF{} $-$ \DF{} gap in dependent-field accuracy on two-hop items minus the same gap on one-hop controls,
+\begin{equation}
+  \Delta = (\mathrm{acc}^{2}_{\PF} - \mathrm{acc}^{2}_{\DF}) - (\mathrm{acc}^{1}_{\PF} - \mathrm{acc}^{1}_{\DF}),
+\end{equation}
+where the superscript gives the number of hops. We use the roles from each matched two-hop item to define the schedules and identify the field to score in its one-hop control. A positive $\Delta$ means that prerequisite-first helps more when there is a real dependency.
+
+For RQ1, we use confidence-first traces to estimate how commitment timing varies with dependency role and output position. If field $f$ has tokens at positions $T_f$, its normalized commitment rank is
+\begin{equation}
+  r_f = \frac{1}{|T_f|} \sum_{i \in T_f} \frac{s_i}{N - 1},
+\end{equation}
+where $s_i$ is the step at which position $i$ is committed, counted from 0, and $N$ is the number of content tokens. A rank of 0 means committed first and 1 means committed last. We report the role effect as dependent minus prerequisite rank and the position effect as right minus left rank. For the three-field follow-up, we also fit a Plackett--Luce ranking model \citep{plackett1975analysis,luce1959individual} with role and output slot as predictors. A field's fitted score says how likely it is to be committed before the others.
+
+Brackets give 95\% bootstrap intervals \citep{efron1993introduction}. We resample whole sources, so that all items built from the same tables stay together, and we use 10{,}000 resamples. For the BFCL-derived task, we resample states within strata defined by where the target sits in the table. For native BFCL, we resample questions within each category, and we test the six primary contrasts with exact paired McNemar tests \citep{mcnemar1947note}. The six primary tests are \CF{} $-$ \LR, \NPF{} $-$ \CF, and \NPF{} $-$ \LR{} in Python for each model. A test rejects if its Bonferroni-adjusted $p$-value is below 0.05.
+
+\subsection{Implementation}
+\label{sec:impl}
+
+We run both models with PyTorch and Hugging Face Transformers, using each model's released inference code at pinned revisions. All runs use bfloat16, no key-value cache, and a batch size of one. The single-token runs and both BFCL studies used NVIDIA RTX A6000 GPUs, and the two- and three-token runs and the three-field follow-up used A100 GPUs. Bootstrap intervals use 10{,}000 resamples (100{,}000 for native BFCL).
+
+Before the main studies, we rebuilt the decoding code and replayed all 10{,}260 pilot outputs per model. Every output matched. We found two sources of small changes. Batching several prompts together changed 1 of 150 LLaDA decisions and 11 of 150 Dream decisions, so every later run uses a batch size of one. Moving from A6000 to A100 GPUs changed 2.4\% of LLaDA's and 4.8\% of Dream's outputs, and about half of these changes occurred where the top two candidates differed in probability by less than 0.02. The largest change in any cell's accuracy was 1.3 points. We therefore keep each study on one GPU type and compare studies only at the level of effects. A full rerun of the two- and three-token runs reproduced all 9{,}600 outputs exactly.
+
+% =====================================================================
+\section{Results}
+\label{sec:results}
+
+\subsection{Prerequisite-first helps where there is a dependency (RQ2)}
+\label{sec:h2}
+
+Filling the prerequisite first strongly improves the dependent field, and the gain is larger on two-hop items than on matched one-hop controls for both models (Table~\ref{tab:h2}, Figure~\ref{fig:pfdf}). For LLaDA, \PF{} beats \DF{} by 54.5 points [49.7, 59.2] on two-hop items, while the gap on one-hop controls is $-1.0$ [$-2.8$, 0.5]. The difference between the two, $\Delta$, is 55.5 points [50.7, 60.2]. Dream shows the same pattern at a smaller scale: 14.9 points [11.8, 18.1] on two-hop items versus 8.6 [6.0, 11.2] on one-hop controls, partly because its two-hop accuracy is close to ceiling. Its $\Delta$ is 6.2 points [2.4, 10.2].
+
+The result holds with longer values (Table~\ref{tab:multitoken}). LLaDA's two-hop gap stays at 42.8 points with two-token values and 42.0 with three, while its one-hop gaps stay near zero. Dream's evidence is weaker with two-token values (+3.2) but clear with three (+14.5). With two-token values, Dream's $\Delta$ interval touches zero, so the effect is supported in five of the six combinations of model and value length.
+
+\begin{table}[t]
+  \centering
+  \small
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{@{}lrrrrrr@{}}
+    \toprule
+    Model & \PF & \CF & \DF & \LR & \RL & \RND \\
+    \midrule
+    LLaDA & 89.5 & 76.8 & 35.0 & 59.5 & 65.0 & 62.3 \\
+    Dream & 96.5 & 95.6 & 81.6 & 88.8 & 89.4 & 89.2 \\
+    \bottomrule
+  \end{tabular}
+  \caption{Dependent-field accuracy (\%) on two-hop items with single-token values, by decoding order (PF = prerequisite-first, DF = dependent-first).
+  LLaDA uses 128-row tables and Dream 16-row tables, so the two rows are
+  not directly comparable.}
+  \label{tab:h2}
+\end{table}
+
+\begin{table}[t]
+  \centering
+  \small
+  \setlength{\tabcolsep}{3pt}
+  \begin{tabular}{@{}lrrrr@{}}
+    \toprule
+    & \multicolumn{2}{c}{\PF{} $-$ \DF} & & \\
+    \cmidrule(lr){2-3}
+    Model, $k$ & 2-hop & 1-hop & $\Delta$ & Blocks \\
+    \midrule
+    LLaDA, 2 & 42.8 & 0.2 & 42.5 [38.2, 46.8] & 93.5 \\
+    LLaDA, 3 & 42.0 & 0.0 & 42.0 [37.0, 47.0] & 92.5 \\
+    Dream, 2 & 3.2 & 0.2 & 3.0 [0.0, 6.2] & 84.8 \\
+    Dream, 3 & 14.5 & 1.5 & 13.0 [7.5, 18.8] & 68.2 \\
+    \bottomrule
+  \end{tabular}
+  \caption{\PF{} $-$ \DF{} gaps in dependent-field accuracy (points) with values of $k$ tokens. LLaDA uses 64 rows and Dream 16, with 100 sources each. Blocks is the share (\%) of two-hop \CF{} traces in which each field is committed in one uninterrupted run.}
+  \label{tab:multitoken}
+\end{table}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=0.85\textwidth]{figures/pf_df_gap.pdf}
+  \caption{\PF{} $-$ \DF{} gap in dependent-field accuracy (points) on
+  two-hop items and one-hop controls, for one-, two-, and three-token
+  values. Two- and three-token runs use 64 rows for LLaDA and 16 for
+  Dream. Error bars are 95\% bootstrap intervals clustered by source.}
+  \label{fig:pfdf}
+\end{figure*}
+
+\paragraph{How \DF{} fails.}
+When \DF{} goes wrong, it often fills the dependent field with the auxiliary \texttt{h} value from the correct anchor row (42\% of LLaDA's wrong answers and 44\% of Dream's). This is the same column confusion we saw in the pilot. Without the prerequisite in place, the model falls back on a value that sits next to the query key. A wrong early commitment also spreads. Under \DF, LLaDA's accuracy on the prerequisite itself drops from 97.8\% to 72.0\%, even though that field can be read directly from the anchor row. An early wrong commitment can therefore damage a field that would otherwise be easy.
+
+\paragraph{The other orders.}
+The other orders fit the same picture. \LR, \RL, and \RND{} ignore the roles, so they fill the prerequisite first in about half of the items, and their accuracy lands about halfway between \PF{} and \DF. For LLaDA, their dependent-field accuracy ranges from 59.5\% to 65.0\%, compared with 89.5\% under \PF{} and 35.0\% under \DF. \CF{} lands closer to \PF{} than any role-blind order, which suggests that it often, but not always, commits the prerequisite first. Section~\ref{sec:rq1} examines this directly.
+
+\subsection{The effect holds in a BFCL-derived task (RQ2)}
+\label{sec:h2bfcl}
+
+In the BFCL-derived task, \PF{} again helps more on two-hop items than on one-hop controls (Table~\ref{tab:bfclctrl}). The two-hop gain over controls is 4.3 points for LLaDA [2.8, 5.9] and 6.0 for Dream [4.4, 7.8], and both intervals exclude zero. The effect is smaller than in the lookup tables because this task is near ceiling. \PF, \CF, and every one-hop control are at or near 100\%, and almost all errors come from \DF{} on two-hop items.
+
+These errors resemble the \texttt{h} copies above. When \DF{} gets the price wrong, it copies the order's historical price in 69 of 69 LLaDA errors and 72 of 97 Dream errors (Figure~\ref{fig:trading}). The historical price sits in the same row as the order ID, just as \texttt{h} sits in the anchor row. In both tasks, a model that has not yet fixed the prerequisite reaches for a number next to the query instead of following the link to the second table. All of LLaDA's wrong answers keep the correct symbol, while 25 of Dream's 97 also get the symbol wrong.
+
+The layout of the input also matters. LLaDA's \DF{} accuracy on two-hop items is 98.5--98.8\% when the order table comes first in the prompt, but 92.0--93.5\% when the quote table comes first. When the quotes come first, the order row with its historical price sits closer to the masked call. Dream's \DF{} accuracy ranges from 92.3\% to 95.0\% across the four layouts, without the same pattern. These layout results are descriptive, since the preregistered contrast averages over layouts.
+
+\begin{table}[t]
+  \centering
+  \small
+  \begin{tabular}{@{}llrrr@{}}
+    \toprule
+    Model & Task & \PF & \DF & \CF \\
+    \midrule
+    LLaDA & two-hop & 100.0 & 95.7 & 100.0 \\
+          & one-hop & 100.0 & 100.0 & 100.0 \\
+    Dream & two-hop & 100.0 & 93.9 & 99.9 \\
+          & one-hop & 99.9 & 99.9 & 99.8 \\
+    \bottomrule
+  \end{tabular}
+  \caption{Dependent-price accuracy (\%) in the BFCL-derived task over 400 states and four layouts. The two-hop gain of \PF{} over \DF, minus the same gain on one-hop controls, is +4.3 points for LLaDA and +6.0 for Dream.}
+  \label{tab:bfclctrl}
+\end{table}
+
+\subsection{Role matters more than output position (RQ1)}
+\label{sec:rq1}
+
+Under \CF, a field's dependency role shapes when it is committed much more than its output position does (Table~\ref{tab:h1}, Figure~\ref{fig:rank}). On two-hop items, \CF{} fills the prerequisite first in 69--82\% of traces, compared with 50--65\% on one-hop controls. The dependent field is committed 0.38 to 0.63 rank units later than the prerequisite in every setting. The role effect is similar with longer values, at 0.54--0.55 for LLaDA and 0.37 for Dream.
+
+Output-position effects were smaller than dependency-role effects and varied across settings. At 8 rows, moving a field from left to right barely changes its rank: +0.01 for LLaDA and $-0.05$ for Dream. In the harder RQ2 runs, the right field is committed 0.29 rank units later for LLaDA and 0.11 later for Dream. Most of LLaDA's effect comes from one combination of query direction and layout. In that cell, \CF{} commits the prerequisite first in only 43\% of traces and gets both fields right in 42\%. Without it, the position effect adjusted for role and field drops to +0.05 [0.01, 0.10]. With multi-token values, the position effects are between $-0.01$ and +0.07. Output position therefore matters only in some settings.
+
+\begin{table}[t]
+  \centering
+  \small
+  \setlength{\tabcolsep}{3.5pt}
+  \begin{tabular}{@{}llrrrr@{}}
+    \toprule
+    & & \multicolumn{2}{c}{Prereq.\ first (\%)} & \multicolumn{2}{c}{Rank effect} \\
+    \cmidrule(lr){3-4}\cmidrule(l){5-6}
+    Setting & Model & 2-hop & 1-hop & Role & Position \\
+    \midrule
+    8 rows  & LLaDA & 78.4 & 51.1 & +0.57 & +0.01 \\
+            & Dream & 68.9 & 49.9 & +0.38 & $-0.05$ \\
+    RQ2 runs & LLaDA & 81.5 & 58.2 & +0.63 & +0.29 \\
+            & Dream & 78.1 & 64.9 & +0.56 & +0.11 \\
+    \bottomrule
+  \end{tabular}
+  \caption{How often \CF{} commits the prerequisite first, and the effect of role (dependent $-$ prerequisite) and output position (right $-$ left) on normalized commitment rank. RQ2 runs use 128 rows for LLaDA and 16 for Dream. All rank effects except LLaDA's 8-row position effect exclude zero.}
+  \label{tab:h1}
+\end{table}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=0.85\textwidth]{figures/rank_role_position.pdf}
+  \caption{Normalized commitment rank under \CF{} on two-hop items, by dependency role and output position. Panels (a) and (b) use the 8-row study, and panels (c) and (d) use the main lookup study. The gap between the two lines is the role effect, and the slope of each line is the position effect. Error bars are 95\% bootstrap intervals clustered by source.}
+  \label{fig:rank}
+\end{figure*}
+
+\paragraph{Commitment inside a field.}
+With multi-token values, \CF{} usually finishes one field before it starts the other. Each field is committed as one block in 85--94\% of two-hop traces with two-token values, and in 68--93\% with three-token values (Table~\ref{tab:multitoken}). Inside a field, however, \CF{} does not write from left to right. The tokens of a two-token value are committed left to right in 42--51\% of traces, close to the 50\% expected by chance. For three-token values the share is 14--23\%, close to the 17\% expected by chance.
+
+\paragraph{\CF{} decisions are often close.}
+Many \CF{} choices are close calls. In the 8-row study, 91.1\% of LLaDA's traces contain at least one step where the top two candidate positions differ in confidence by less than 0.02, compared with 9.8\% of Dream's. LLaDA's commitment order is fully determined on a fixed software and hardware stack, but small numerical changes can reorder it. This is consistent with the output changes we saw across GPU types, about half of which occurred at such close calls.
+
+\paragraph{\CF{} and \PF{} are not the same.}
+The pull toward the prerequisite is useful but not reliable. LLaDA's two-hop accuracy is 76.8\% under \CF{} against 89.5\% under \PF{} (Table~\ref{tab:h2}), so a decoder that knew the roles would do better on these lookups. In the easier BFCL-derived task, however, \CF{} matches \PF{} (Table~\ref{tab:bfclctrl}) even though it rarely finishes one field before starting the other. Neither field is completed first in 1{,}552 of 1{,}600 LLaDA traces and 1{,}426 of 1{,}600 Dream traces. A correct \CF{} decode therefore does not simply follow the \PF{} schedule.
+
+\paragraph{Does the dependency change the position effect?}
+We also tested whether the dependency changes how much position matters. A three-field follow-up adds an independent field \texttt{h} to the output and runs all six field orders under \CF. We measure how much moving a field from the first to the last slot changes how often it is committed before \texttt{h}, and compare this change for the dependent and the prerequisite (Table~\ref{tab:threefield}). On two-hop items, the difference is +0.063 [0.017, 0.109] for LLaDA at 8 rows and +0.175 [0.105, 0.245] at 128 rows. But one-hop controls, where roles are only labels, show a similar or larger difference (+0.189 and +0.195). In the anchor row, the prerequisite always appears before \texttt{h}, so this effect most likely reflects where values sit in the input. Dream shows a small difference in the opposite direction ($-0.045$ [$-0.085$, $-0.006$]), with a one-hop value near zero. We therefore cannot yet tell whether the dependency changes the position effect.
+
+The three-field follow-up does confirm two earlier findings. First, \CF{} commits the prerequisite before the dependent in 79--92\% of two-hop traces but only 51--55\% of one-hop traces. Second, position matters more when the lookup is hard. At 128 rows, the Plackett--Luce model shows that LLaDA commits the last output slot much later than the first ($-1.01$ [$-1.28$, $-0.79$] in log-worth), while at 8 rows the slot effect is small for both models. This matches the large position effect in LLaDA's 128-row runs in Table~\ref{tab:h1}.
+
+\begin{table}[t]
+  \centering
+  \small
+  \setlength{\tabcolsep}{3pt}
+  \begin{tabular}{@{}lrrrrr@{}}
+    \toprule
+    & \multicolumn{2}{c}{Role $\times$ slot} & Slot & \multicolumn{2}{c}{Prereq.\ first} \\
+    \cmidrule(lr){2-3}\cmidrule(l){5-6}
+    Arm & 2-hop & 1-hop & effect & 2-hop & 1-hop \\
+    \midrule
+    LLaDA, 8 & +0.063 & +0.189 & $-0.13$ & 82.0 & 50.9 \\
+    Dream, 8 & $-0.045$ & +0.021 & $-0.03$ & 78.6 & 55.0 \\
+    LLaDA, 128 & +0.175 & +0.195 & $-1.01$ & 91.5 & 54.6 \\
+    \bottomrule
+  \end{tabular}
+  \caption{Three-field follow-up under \CF. Role $\times$ slot is the change in how often a field is committed before \texttt{h} when it moves from the first to the last output slot, for the dependent minus the prerequisite. Slot effect is the Plackett--Luce log-worth of the last slot minus the first on two-hop items. Prereq.\ first is the share of traces (\%) in which the prerequisite is committed before the dependent. Arms use 4{,}800 traces at 8 rows and 2{,}400 at 128 rows.}
+  \label{tab:threefield}
+\end{table}
+
+\subsection{Order matters in native calls, but no order is best for both models (RQ3)}
+\label{sec:rq3}
+
+On native BFCL questions, decoding order changes Python accuracy by up to 29 points, but the best order depends on the model (Table~\ref{tab:native}, Figure~\ref{fig:native}). For LLaDA, \CF{} beats \LR{} by 22.5 points [15.0, 30.0], winning 57 questions and losing 12. For Dream, \CF{} trails \LR{} by 29.0 points [$-37.0$, $-21.0$], winning 14 and losing 72. The direction is the same in each of the three categories (Table~\ref{tab:category}). \NPF{} beats the weaker baseline for each model, \LR{} for LLaDA and \CF{} for Dream, but not the stronger one. For Dream, \NPF{} finds no function name in 31 questions and stays left to right, so it behaves much like \LR. Four of the six tests reject after correction. The two that do not are not evidence that the orders are equivalent. The autoregressive reference scores 80.5\%, but it differs in architecture and compute.
+
+\begin{table}[t]
+  \centering
+  \small
+  \setlength{\tabcolsep}{3pt}
+  \begin{tabular}{@{}lrrrrrr@{}}
+    \toprule
+    & \multicolumn{3}{c}{Accuracy (\%)} & \multicolumn{3}{c}{Paired difference} \\
+    \cmidrule(lr){2-4}\cmidrule(l){5-7}
+    Model & \CF & \LR & \NPF & \CF{} vs & \NPF{} vs & \NPF{} vs \\
+          &     &     &      & \LR      & \CF       & \LR \\
+    \midrule
+    LLaDA & 77.5 & 55.0 & 74.0 & +22.5* & $-3.5$ & +19.0* \\
+    Dream & 37.0 & 66.0 & 65.0 & $-29.0$* & +28.0* & $-1.0$ \\
+    \bottomrule
+  \end{tabular}
+  \caption{Python accuracy on 200 held-out BFCL questions and paired differences in points. * marks differences that reject after Bonferroni correction for six tests. Qwen2.5-7B-Instruct, decoding left to right, scores 80.5\%.}
+  \label{tab:native}
+\end{table}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=0.85\textwidth]{figures/native_bfcl.pdf}
+  \caption{Native BFCL results in Python on 200 held-out questions. (a) Accuracy by decoding order with 95\% intervals. The dashed line is the autoregressive Qwen reference. (b) The six preregistered paired contrasts with Bonferroni-adjusted intervals (99.2\%). Filled points reject after correction.}
+  \label{fig:native}
+\end{figure*}
+
+\begin{table}[t]
+  \centering
+  \small
+  \setlength{\tabcolsep}{3.5pt}
+  \begin{tabular}{@{}llrrr@{}}
+    \toprule
+    Model & Order & \texttt{simple\_py} & \texttt{live\_simple} & \texttt{live\_mult} \\
+    \midrule
+    LLaDA & \CF  & 90.0 & 78.0 & 71.0 \\
+          & \LR  & 72.0 & 56.0 & 46.0 \\
+          & \NPF & 86.0 & 74.0 & 68.0 \\
+    Dream & \CF  & 48.0 & 34.0 & 33.0 \\
+          & \LR  & 66.0 & 64.0 & 67.0 \\
+          & \NPF & 64.0 & 64.0 & 66.0 \\
+    Qwen  & AR   & 90.0 & 78.0 & 77.0 \\
+    \bottomrule
+  \end{tabular}
+  \caption{Python accuracy (\%) by BFCL category. The first two categories have 50 questions each and \texttt{live\_multiple} has 100.}
+  \label{tab:category}
+\end{table}
+
+\paragraph{Error types.}
+The errors differ by model (Figure~\ref{fig:errors}). Choosing the wrong function is rare, at most 7 of 200 questions in any arm. LLaDA's \LR{} often writes too many calls, with 43 wrong-call-count errors against 6 under \CF. Figure~\ref{fig:example} shows a typical case, in which LLaDA writes a correct call under \LR{} and then repeats it. Dream's \CF{} mostly fails on arguments (72 of 200, against 27 under \LR) and on parsing (42). In whole calls, order therefore affects how a call is written and filled in more than which function is chosen.
+
+The paired wins tell the same story. Of the 57 questions that LLaDA gets right under \CF{} but wrong under \LR, 27 fail under \LR{} because of the call count, 17 because of an argument, and 13 because of parsing. Of the 72 questions that Dream gets right under \LR{} but wrong under \CF, 41 fail under \CF{} because of an argument, 26 because of parsing, and 5 because of the call count.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{figures/native_errors.pdf}
+  \caption{Wrong Python responses out of 200 by error type. Numbers at the right give the total number of wrong responses. Each response receives the first error class the official checker finds.}
+  \label{fig:errors}
+\end{figure}
+
+\begin{figure}[t]
+  \centering
+  \small
+  \setlength{\fboxsep}{4pt}
+  \fbox{\parbox{0.94\columnwidth}{\raggedright
+  \textbf{Request.} What are the synthetic locations, give me 5?\\[2pt]
+  \textbf{Candidates.} \texttt{\footnotesize get\_synthetic\_locations}, and two others\\[3pt]
+  \textbf{LLaDA \CF} \quad correct\\
+  \texttt{\footnotesize [get\_synthetic\_locations(limit=5)]}\\[2pt]
+  \textbf{LLaDA \LR} \quad wrong call count\\
+  \texttt{\footnotesize [get\_synthetic\_locations(limit=5, sort="asc", offset=0, filter=""), get\_synthetic\_locations(limit=5, ...)]}\\[2pt]
+  \textbf{Dream \CF} \quad argument error\\
+  \texttt{\footnotesize [get\_synthetic\_locations(\{"limit": 5\})}\\[2pt]
+  \textbf{Dream \LR} \quad correct\\
+  \texttt{\footnotesize [get\_synthetic\_locations(limit=5)]}
+  }}
+  \caption{One native question with opposite outcomes across models. The second call in the LLaDA \LR{} output repeats the first in full and is shortened here.}
+  \label{fig:example}
+\end{figure}
+
+\paragraph{Output format.}
+Output format also matters (Table~\ref{tab:json}). With the strict JSON route, LLaDA's \LR{} scores 80.0\% and its \CF{} 74.5\%, although this difference is not reliable ($-5.5$ [$-11.5$, 0.5]). Switching from Python to JSON raises LLaDA's \LR{} by 25.0 points and Dream's \CF{} by 33.0 points, mostly by removing the failures that dominated each arm in Python. Dream's \CF{} still trails its \LR{} in JSON, by 7.0 points with the strict route and 4.5 points with the official pipeline, and only the first interval excludes zero. The two JSON routes disagree on very few responses, at most 6 of 200 in any arm.
+
+\begin{table}[t]
+  \centering
+  \small
+  \begin{tabular}{@{}llrrr@{}}
+    \toprule
+    Model & Order & Python & JSON strict & JSON official \\
+    \midrule
+    LLaDA & \CF & 77.5 & 74.5 & 74.5 \\
+          & \LR & 55.0 & 80.0 & 79.5 \\
+    Dream & \CF & 37.0 & 70.0 & 73.0 \\
+          & \LR & 66.0 & 77.0 & 77.5 \\
+    Qwen  & AR  & 80.5 & 81.5 & 81.0 \\
+    \bottomrule
+  \end{tabular}
+  \caption{Accuracy (\%) by output format. JSON strict reads the output with a strict JSON parser before the official AST checker. JSON official uses the unchanged official pipeline.}
+  \label{tab:json}
+\end{table}
+
+\paragraph{\NPF{} and stopping.}
+\NPF{} switches to \CF{} after the function name in 197 of 200 LLaDA responses and 169 of 200 Dream responses. In most of these, the token that contains the opening parenthesis also contains the start of the first argument, so \NPF{} commits a little more than the name. All 34 responses that never switch are wrong. Stopping behavior also differs by order. Under \CF{} in Python, both models commit an end token at the very first step in all 200 responses, at a position far to the right of the eventual call. The model then fills the canvas up to that point. Under \LR{}, LLaDA's end token comes within 16 tokens of the canvas boundary in 15 responses. Nine of these contain between 3 and 23 calls, and the other six do not parse.
+
+\paragraph{Cost.}
+Every diffusion response uses 384 forward passes, so all diffusion orders cost the same. A response took 92 seconds on average for LLaDA and 109 seconds for Dream on one A6000, against about one second for Qwen with a key-value cache. The full native study used 768{,}000 diffusion forward passes. Most of the 384 positions end up after the end token, so a shorter canvas would be much cheaper. We did not tune the canvas length on test data.
+
+% =====================================================================
+\section{Discussion}
+\label{sec:discussion}
+
+\paragraph{Why reversing a dependency hurts.}
+In both the synthetic lookups and the BFCL-derived task, \DF{} errors are mostly copies of a value that sits next to the query key. In the synthetic task this is the \texttt{h} value in the anchor row, and in the trading task it is the historical price in the order row. This pattern suggests a simple account. Without the prerequisite in its output, the model has no anchor for the second lookup, and the most salient number near the query wins. Once that number is committed, it cannot be revised, and LLaDA's prerequisite accuracy under \DF{} shows that it can also damage the field that should have come first. We did not change the distractor directly, so this account fits the evidence but is not proven by it.
+
+\paragraph{\CF{} partly tracks the dependency.}
+\CF{} commits the prerequisite first far more often on two-hop items than on one-hop controls, in every study we ran. This alignment is useful, and on easy tasks it is enough to match \PF. It is not reliable on harder tasks, where \CF{} falls well short of \PF{} for LLaDA. The three-field follow-up also warns against reading the alignment as evidence that the model tracks the dependency itself. The prerequisite always appears earlier in the input than the auxiliary field, and the one-hop controls show that input location alone can shift commitment order. The safest conclusion is that \CF{} order is associated with the two-hop structure, for reasons we cannot yet separate.
+
+\paragraph{From fields to whole calls.}
+The native results look different from the controlled ones because native calls have no known prerequisite field. The main failures are about how a call is written. LLaDA under \LR{} keeps writing after the first complete call, and Dream under \CF{} produces malformed or mixed argument syntax. Neither failure is about which value depends on which. \NPF{} was designed to give the function name the role of a prerequisite, and it does fix the worst failure of each model. It does not beat the better baseline for either model. The strong effect of output format points the same way. Order and format interact, and their combined effect differs between two models of similar size trained in different ways.
+
+\paragraph{Implications for decoder design.}
+Three practical points follow. First, when a structured output has a known dependency, such as an ID that determines another argument, a decoder should commit the prerequisite first. This costs nothing extra under our one-token-per-pass setting, and in every controlled setting we ran, its dependent-field accuracy on two-hop items was at least as high as under \CF. Second, confidence-first decoding should not be assumed to find this order on its own, especially on hard inputs. Third, for whole tool calls there is no safe default order. A decoding order and output format should be validated for each model, and stopping behavior should be checked separately, because the fixed canvas hides how much of each output is wasted.
+
+% =====================================================================
+\section{Limitations and Next Steps}
+\label{sec:next}
+
+\paragraph{Task validity.}
+Our lookup design varies dependency role independently of output position, but not of where values appear in the prompt. Counterbalancing input position would help determine whether it contributes to the tendency of confidence-first decoding to commit prerequisites early. The labeled row format we used did not pass the format targets we set before the pilot for both models, so our synthetic results hold for this format at these table sizes. The two models also use different table sizes, and Dream is close to ceiling, so we compare effect sizes only within each model.
+
+\paragraph{Scope of the BFCL studies.}
+The BFCL-derived task is near ceiling and uses one API, and its prerequisite is always the symbol, so it tests RQ2 but not RQ1. The native study uses 200 questions from three categories, not the full benchmark. One of these questions has an empty set of accepted values for a required argument, and we kept it in every denominator. Its calls have no known prerequisite field, so it does not test whether the dependency effect transfers to native calls. It also does not cover multi-step tool use, where one call's result feeds the next.
+
+\paragraph{Statistics and hardware.}
+Each condition has one greedy output, so our intervals reflect variation across questions and sources, not across decoding randomness. Tests that do not reject do not show that two orders are equivalent. Different studies ran on different GPU types, which change 2--5\% of individual outputs, so we compare studies only at the level of effects.
+
+\paragraph{Next steps.}
+We do not yet know why \CF{} helps LLaDA and hurts Dream on native calls. A study that varies the canvas length and stopping rule would test whether stopping behavior explains part of the gap. Changing the distractor value while keeping the correct answer fixed would test our account of \DF{} errors. A natural next step is to test orders that respect dependencies across calls in multi-turn BFCL tasks.
+
+% =====================================================================
+\section{Conclusion}
+\label{sec:conclusion}
+
+We asked whether the order in which a diffusion language model commits the fields of a structured output affects their correctness. In matched lookup tasks, committing a prerequisite before its dependent field clearly helps, and the help is specific to items where the dependency exists. This holds for two models, for values of one to three tokens, and in a preregistered task built from a real trading API. Confidence-first decoding often lands on the helpful order, but not reliably, and we cannot yet separate the dependency from where values sit in the input. On whole BFCL calls, order changes accuracy by up to 29 points, but the best order depends on the model and the output format. Decoders for structured outputs should use dependencies when they are known, and should be tested per model and format when they are not.
+
+\section{Impact Statement}
+
+Our work concerns a failure mode that is easy to miss: a tool call that is well formed but uses a wrong value, such as an order ID for the wrong customer. Such errors can reach users of tool-calling agents without any visible sign of failure. Understanding how commitment order produces them could help developers build decoders that respect dependencies between fields. Our lookup tables and trading states are synthetic, and the native questions come from the public BFCL benchmark, so we collected no personal data. One risk is overgeneralizing from them. Our native results show that an order that helps one model can hurt another, so a schedule should be tested on the target model and output format before it is relied on.
+
+\section{AI Acknowledgement}
+
+We used Claude Opus 5.5 to generate portions of the project code and to help draft and revise this report, including the Method and Results text, the tables, the figures, and edits to other sections. We used GPT-6.2 Sol to help identify relevant papers for the Related Work section. We did not use AI for project brainstorming. We ran tests to verify the AI-generated code, read the original papers we cited, and checked each table, figure, and reported number against our experimental results. We take full responsibility for the content of this paper.
+
+\section{Reflection}
+
+We got the most writing done when all four of us sat down together. We could look at the same paragraph, talk about what was confusing, and change it right there. Then, we could read the new version together and see if it made more sense. For example, in our pilot, the prerequisite field was always on the left. If the model generated that field first, its role and its position were both possible explanations. We changed that in the main experiment by varying dependency role and output position independently, and working through the draft together helped us explain why the change mattered. These sessions worked well because everyone could say what they thought was missing while we were still looking at the same sentence. The hard part was finding a time when all four of us were free. When we left scheduling until close to the deadline, there were fewer open slots that worked for everyone. Next time, we would share our availability at the start of the project, pick a time that works for everyone, and put it on the calendar right away.
+
+\bibliography{reference}
+
+\end{document}

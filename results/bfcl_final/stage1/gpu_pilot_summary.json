@@ -1,0 +1,114 @@
+{
+  "scope": "fresh BFCL-derived development pilot; not held-out or official leaderboard results",
+  "freeze_sha256": "bfce7bcc4ffd465699faa30d3407b34f7a36cbe57e24a61f080e1368c4203856",
+  "models": {
+    "llada": {
+      "completed": 192,
+      "expected": 192,
+      "independent_sources": 8,
+      "full_call_correct": 192,
+      "official_ast_agrees": true,
+      "schedule_and_pass_checks": true,
+      "total_seconds": 441.7148756730021,
+      "decode_seconds": 133.71677595889196,
+      "gpu_names": [
+        "NVIDIA RTX A6000"
+      ],
+      "hosts": [
+        "rosetta21.csail.mit.edu"
+      ],
+      "by_hop_and_schedule": [
+        {
+          "hop": 1,
+          "order": "PF",
+          "count": 32,
+          "full_call_correct": 32
+        },
+        {
+          "hop": 1,
+          "order": "DF",
+          "count": 32,
+          "full_call_correct": 32
+        },
+        {
+          "hop": 1,
+          "order": "CF",
+          "count": 32,
+          "full_call_correct": 32
+        },
+        {
+          "hop": 2,
+          "order": "PF",
+          "count": 32,
+          "full_call_correct": 32
+        },
+        {
+          "hop": 2,
+          "order": "DF",
+          "count": 32,
+          "full_call_correct": 32
+        },
+        {
+          "hop": 2,
+          "order": "CF",
+          "count": 32,
+          "full_call_correct": 32
+        }
+      ]
+    },
+    "dream": {
+      "completed": 192,
+      "expected": 192,
+      "independent_sources": 8,
+      "full_call_correct": 192,
+      "official_ast_agrees": true,
+      "schedule_and_pass_checks": true,
+      "total_seconds": 437.7441879910184,
+      "decode_seconds": 137.37429122801404,
+      "gpu_names": [
+        "NVIDIA RTX A6000"
+      ],
+      "hosts": [
+        "rosetta21.csail.mit.edu"
+      ],
+      "by_hop_and_schedule": [
+        {
+          "hop": 1,
+          "order": "PF",
+          "count": 32,
+          "full_call_correct": 32
+        },
+        {
+          "hop": 1,
+          "order": "DF",
+          "count": 32,
+          "full_call_correct": 32
+        },
+        {
+          "hop": 1,
+          "order": "CF",
+          "count": 32,
+          "full_call_correct": 32
+        },
+        {
+          "hop": 2,
+          "order": "PF",
+          "count": 32,
+          "full_call_correct": 32
+        },
+        {
+          "hop": 2,
+          "order": "DF",
+          "count": 32,
+          "full_call_correct": 32
+        },
+        {
+          "hop": 2,
+          "order": "CF",
+          "count": 32,
+          "full_call_correct": 32
+        }
+      ]
+    }
+  }
+}

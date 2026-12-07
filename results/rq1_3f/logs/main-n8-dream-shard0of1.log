@@ -1,0 +1,33 @@
+
+LAUNCH attempt 1 Wed Nov 18 11:02:33 2026 host rosetta15.csail.mit.edu
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:04,  1.42s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:02<00:02,  1.33s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:03<00:01,  1.23s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:04<00:00,  1.15it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:04<00:00,  1.03s/it]
+/data/rbg/users/linrui/llada/.venv/lib/python3.12/site-packages/transformers/generation/configuration_utils.py:590: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.0` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`. This was detected when initializing the generation config instance, which means the corresponding file may hold incorrect parameterization and should be fixed.
+  warnings.warn(
+/data/rbg/users/linrui/llada/.venv/lib/python3.12/site-packages/transformers/generation/configuration_utils.py:590: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.0` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+START shard 0/1 groups 4800 todo 4800 gpu 3 NVIDIA A100-PCIE-40GB
+PROGRESS 200 rows 29.2s
+PROGRESS 400 rows 57.7s
+PROGRESS 600 rows 87.3s
+PROGRESS 800 rows 116.3s
+PROGRESS 1000 rows 145.3s
+PROGRESS 1200 rows 174.4s
+PROGRESS 1400 rows 203.9s
+PROGRESS 1600 rows 233.0s
+PROGRESS 1800 rows 262.2s
+PROGRESS 2000 rows 291.3s
+PROGRESS 2200 rows 320.3s
+PROGRESS 2400 rows 349.4s
+PROGRESS 2600 rows 378.5s
+PROGRESS 2800 rows 407.5s
+PROGRESS 3000 rows 436.8s
+PROGRESS 3200 rows 465.9s
+PROGRESS 3400 rows 494.9s
+PROGRESS 3600 rows 523.9s
+PROGRESS 3800 rows 553.1s
+PROGRESS 4000 rows 582.2s
+PROGRESS 4200 rows 611.4s
+PROGRESS 4400 rows 640.5s
+PROGRESS 4600 rows 669.7s
+PROGRESS 4800 rows 698.7s
+DONE shard 0 new 4800 seconds 698.7 peak_GB 15.54

@@ -1,0 +1,42 @@
+{
+  "all_native_questions_retained": true,
+  "original_answers_unmodified": true,
+  "denominator_per_arm": 200,
+  "annotation_defects": {
+    "live_simple_112-68-0": [
+      {
+        "function": "record",
+        "parameter": "acc_routing_start",
+        "required": true,
+        "defect": "empty set of accepted values in the original answer key"
+      },
+      {
+        "function": "record",
+        "parameter": "atm_finder_start",
+        "required": true,
+        "defect": "empty set of accepted values in the original answer key"
+      },
+      {
+        "function": "record",
+        "parameter": "faq_link_accounts_start",
+        "required": true,
+        "defect": "empty set of accepted values in the original answer key"
+      },
+      {
+        "function": "record",
+        "parameter": "get_balance_start",
+        "required": true,
+        "defect": "empty set of accepted values in the original answer key"
+      },
+      {
+        "function": "record",
+        "parameter": "get_transactions_start",
+        "required": true,
+        "defect": "empty set of accepted values in the original answer key"
+      }
+    ]
+  },
+  "annotation_audit_scope": "empty accepted option lists at top-level argument keys; not a complete label-quality audit",
+  "json_scoring": "strict complete JSON reader + unchanged official AST; unmodified official pipeline also saved",
+  "scores_sha256": "c4096a16a25facbd44b9a89bdc00f764bf91df4671eb0866354cbff015ce7b6d"
+}

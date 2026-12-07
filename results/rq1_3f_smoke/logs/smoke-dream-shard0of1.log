@@ -1,0 +1,9 @@
+
+LAUNCH attempt 1 Wed Nov 18 10:48:48 2026 host rosetta15.csail.mit.edu
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [01:22<04:06, 82.24s/it]Loading checkpoint shards:  50%|█████     | 2/4 [02:45<02:45, 82.88s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [04:00<01:19, 79.09s/it]Loading checkpoint shards: 100%|██████████| 4/4 [04:19<00:00, 55.62s/it]Loading checkpoint shards: 100%|██████████| 4/4 [04:19<00:00, 64.95s/it]
+/data/rbg/users/linrui/llada/.venv/lib/python3.12/site-packages/transformers/generation/configuration_utils.py:590: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.0` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`. This was detected when initializing the generation config instance, which means the corresponding file may hold incorrect parameterization and should be fixed.
+  warnings.warn(
+/data/rbg/users/linrui/llada/.venv/lib/python3.12/site-packages/transformers/generation/configuration_utils.py:590: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.0` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+START shard 0/1 groups 120 todo 120 gpu 3 NVIDIA A100-PCIE-40GB
+DONE shard 0 new 120 seconds 21.1 peak_GB 15.54

@@ -1,0 +1,7 @@
+model,first,second,wins,losses,wins_parse_error,wins_wrong_function,wins_wrong_call_count,wins_argument_error,losses_parse_error,losses_wrong_function,losses_wrong_call_count,losses_argument_error
+llada,CF,L2R,57,12,13,0,27,17,2,0,1,9
+llada,NPF,CF,12,19,5,0,2,5,4,2,4,9
+llada,NPF,L2R,44,6,9,0,24,11,1,0,0,5
+dream,CF,L2R,14,72,9,0,0,5,26,0,5,41
+dream,NPF,CF,67,11,23,0,5,39,9,0,0,2
+dream,NPF,L2R,9,11,0,0,1,8,2,0,0,9

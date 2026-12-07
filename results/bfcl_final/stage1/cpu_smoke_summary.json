@@ -1,0 +1,127 @@
+{
+  "scope": "CPU float32 pipeline smoke only; one independent development source, not the full bf16 pilot",
+  "models": {
+    "llada": {
+      "completed": 6,
+      "expected": 6,
+      "independent_sources": 1,
+      "symbol_correct": 6,
+      "price_correct": 6,
+      "full_call_correct": 6,
+      "official_ast_correct": 6,
+      "schedule_and_pass_checks": true,
+      "total_seconds": 241.81370318774134,
+      "records": [
+        {
+          "run_id": "llada-dev-n4-s0-h2-symbol_first-orders_first-PF",
+          "hop": 2,
+          "order": "PF",
+          "text": "place_order(order_type=\"Buy\", symbol=\"QUAS\", price=287.62, amount=1)",
+          "official_ast_correct": true,
+          "seconds": 44.10483596101403
+        },
+        {
+          "run_id": "llada-dev-n4-s0-h2-symbol_first-orders_first-DF",
+          "hop": 2,
+          "order": "DF",
+          "text": "place_order(order_type=\"Buy\", symbol=\"QUAS\", price=287.62, amount=1)",
+          "official_ast_correct": true,
+          "seconds": 38.86437955778092
+        },
+        {
+          "run_id": "llada-dev-n4-s0-h2-symbol_first-orders_first-CF",
+          "hop": 2,
+          "order": "CF",
+          "text": "place_order(order_type=\"Buy\", symbol=\"QUAS\", price=287.62, amount=1)",
+          "official_ast_correct": true,
+          "seconds": 36.0429208194837
+        },
+        {
+          "run_id": "llada-dev-n4-s0-h1-symbol_first-orders_first-PF",
+          "hop": 1,
+          "order": "PF",
+          "text": "place_order(order_type=\"Buy\", symbol=\"QUAS\", price=287.62, amount=1)",
+          "official_ast_correct": true,
+          "seconds": 36.39902058709413
+        },
+        {
+          "run_id": "llada-dev-n4-s0-h1-symbol_first-orders_first-DF",
+          "hop": 1,
+          "order": "DF",
+          "text": "place_order(order_type=\"Buy\", symbol=\"QUAS\", price=287.62, amount=1)",
+          "official_ast_correct": true,
+          "seconds": 36.130978542380035
+        },
+        {
+          "run_id": "llada-dev-n4-s0-h1-symbol_first-orders_first-CF",
+          "hop": 1,
+          "order": "CF",
+          "text": "place_order(order_type=\"Buy\", symbol=\"QUAS\", price=287.62, amount=1)",
+          "official_ast_correct": true,
+          "seconds": 37.60642093233764
+        }
+      ]
+    },
+    "dream": {
+      "completed": 6,
+      "expected": 6,
+      "independent_sources": 1,
+      "symbol_correct": 6,
+      "price_correct": 6,
+      "full_call_correct": 6,
+      "official_ast_correct": 6,
+      "schedule_and_pass_checks": true,
+      "total_seconds": 229.17189637199044,
+      "records": [
+        {
+          "run_id": "dream-dev-n4-s0-h2-symbol_first-orders_first-PF",
+          "hop": 2,
+          "order": "PF",
+          "text": "place_order(order_type=\"Buy\", symbol=\"QUAS\", price=287.62, amount=1)",
+          "official_ast_correct": true,
+          "seconds": 44.87679690029472
+        },
+        {
+          "run_id": "dream-dev-n4-s0-h2-symbol_first-orders_first-DF",
+          "hop": 2,
+          "order": "DF",
+          "text": "place_order(order_type=\"Buy\", symbol=\"QUAS\", price=287.62, amount=1)",
+          "official_ast_correct": true,
+          "seconds": 37.46801462583244
+        },
+        {
+          "run_id": "dream-dev-n4-s0-h2-symbol_first-orders_first-CF",
+          "hop": 2,
+          "order": "CF",
+          "text": "place_order(order_type=\"Buy\", symbol=\"QUAS\", price=287.62, amount=1)",
+          "official_ast_correct": true,
+          "seconds": 36.39560665469617
+        },
+        {
+          "run_id": "dream-dev-n4-s0-h1-symbol_first-orders_first-PF",
+          "hop": 1,
+          "order": "PF",
+          "text": "place_order(order_type=\"Buy\", symbol=\"QUAS\", price=287.62, amount=1)",
+          "official_ast_correct": true,
+          "seconds": 33.09121348336339
+        },
+        {
+          "run_id": "dream-dev-n4-s0-h1-symbol_first-orders_first-DF",
+          "hop": 1,
+          "order": "DF",
+          "text": "place_order(order_type=\"Buy\", symbol=\"QUAS\", price=287.62, amount=1)",
+          "official_ast_correct": true,
+          "seconds": 32.56370730791241
+        },
+        {
+          "run_id": "dream-dev-n4-s0-h1-symbol_first-orders_first-CF",
+          "hop": 1,
+          "order": "CF",
+          "text": "place_order(order_type=\"Buy\", symbol=\"QUAS\", price=287.62, amount=1)",
+          "official_ast_correct": true,
+          "seconds": 32.73901133518666
+        }
+      ]
+    }
+  }
+}

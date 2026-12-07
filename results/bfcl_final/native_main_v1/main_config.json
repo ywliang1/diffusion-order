@@ -1,0 +1,36 @@
+{
+  "stage": "native-bfcl-held-out-main",
+  "seed": 1299201,
+  "split": "test",
+  "questions": 200,
+  "category_counts": {
+    "simple_python": 50,
+    "live_simple": 50,
+    "live_multiple": 100
+  },
+  "output_tokens": 384,
+  "context_limit": 4096,
+  "diffusion_passes": 384,
+  "masked_tokens_committed_per_pass": 1,
+  "main_generation_enabled": true,
+  "models": [
+    "llada",
+    "dream",
+    "qwen"
+  ],
+  "shards": {
+    "llada": 3,
+    "dream": 4,
+    "qwen": 1
+  },
+  "completions": 2400,
+  "bootstrap_replicates": 100000,
+  "bootstrap_seed": 830291,
+  "primary_comparisons": [
+    "CF-L2R",
+    "NPF-CF",
+    "NPF-L2R"
+  ],
+  "primary_family_size": 6,
+  "eos_rule": "fill the entire canvas, then crop at the earliest final EOS by output position"
+}

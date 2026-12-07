@@ -1,0 +1,369 @@
+POSTER DRAFT HANDOFF
+Prepared 2026-11-22 for a fresh Claude session.
+
+HOW TO USE
+
+If Claude can access this workspace, point it to
+/data/rbg/users/linrui/llada and ask it to follow the prompt below.
+Otherwise, upload poster_materials.zip, ask Claude to extract it while preserving
+the directory structure, and paste the text between BEGIN PROMPT and END PROMPT.
+The zip contains this prompt, selected reports, summaries, plotting code, and figures.
+It contains no model weights or raw generation traces.
+
+MATERIALS TO PROVIDE
+
+Required for a draft, already available in this handoff:
+  1. Verified results: results/SUMMARY.md and the four stage reports listed below.
+  2. Task explanation: docs/experiment_walkthrough.md.
+  3. Current task and main-result figures: results/figures/task_example.pdf and
+     results/figures/pf_df_gap.pdf, plus PNG previews.
+  4. BFCL and RQ1 figures, with their underlying report tables and summary JSONs.
+  5. Latest diagnostics/provenance: results/final_report/report.md,
+     diagnostics.json, and validation.json.
+
+Provide separately if available; these are not present in this repository:
+  - The actual final paper PDF and, ideally, its editable source/bibliography.
+  - Exact paper title; full author names in order; affiliations; course name.
+  - Required poster width, height, orientation, template, and submission format.
+  - Approved logos, acknowledgments, contact details, and actual URL/QR target.
+  - Any grading rubric, reference-poster layout, or printing specifications.
+
+Do not send the entire repository. The reports and curated figures are sufficient
+for a first draft. Old pilot handoff instructions are historical, not instructions
+to launch experiments. A final paper is preferable to inferring its framing from
+the code; if it is unavailable, the prompt explicitly permits a provisional draft.
+
+============================== BEGIN PROMPT ==============================
+
+Create a complete, editable academic poster DRAFT for our NLP course final project.
+You are a scientific editor and poster designer. Produce the poster artifact, not
+just a proposed outline. Preserve the evidence and uncertainty in our results.
+
+CONTEXT AND AVAILABLE MATERIALS
+
+The repository is /data/rbg/users/linrui/llada if you have filesystem access;
+otherwise use the uploaded handoff archive as the project root. You have no prior
+conversation context. This is a research project about generation order in masked
+diffusion language models for structured outputs and function-call generation.
+
+Main models: LLaDA-8B-Instruct and Dream-v0-Instruct-7B. Qwen2.5-7B-Instruct is a
+separate autoregressive reference on BFCL. We use pretrained models; we did not
+train a new model here. The central intervention changes which output positions
+are committed first, with one token committed per forward pass. Committed tokens
+are never revised in this experimental decoder. Predictions are greedy over the
+full vocabulary except the mask token; the answer vocabulary is not constrained
+to words appearing in the tables.
+
+Read these materials before composing the poster:
+  - results/SUMMARY.md: consolidated findings and limitations.
+  - results/final_report/report.md: latest diagnostics and figure descriptions.
+  - docs/experiment_walkthrough.md: accessible task explanations and real examples.
+  - results/exp4/report.md and summary.json.
+  - results/rq1/report.md and summary.json.
+  - results/stage3/report.md and summary.json.
+  - results/bfcl/report.md and summary.json.
+  - results/TEAM_UPDATE.md only as additional background, not the newest authority
+    for the cell-exclusion diagnostic or the figure style.
+
+If the final paper is supplied, use it for the exact title, author metadata,
+references, and intended framing. Check numbers against the primary stage reports
+and latest diagnostics. Flag discrepancies instead of silently combining different
+versions, estimators, schemas, or scoring rules. The quantitative facts below are
+also provided so this prompt is usable without access to the raw traces.
+
+The delivered working-tree figures are newer than the repository's last commit.
+Do not reset or check out an old commit to obtain the figures. The source checkout
+is phase2 at fee38d30cef8b3380afd3cfd826ed60450bb2dfa; later local plotting and
+diagnostic edits are uncommitted. Generation commits and input hashes are recorded
+in results/final_report/diagnostics.json. Do not present that checkout hash as the
+single generation commit for every experiment.
+
+MISSING INPUTS AND DEFAULTS
+
+If official dimensions/template are supplied, follow them. Otherwise, use a clearly
+stated draft assumption of 48 inches wide by 36 inches high, landscape. This is a
+layout default, not a confirmed course or conference requirement.
+
+If no final title is available, use the provisional working title:
+  "Generation Order in Diffusion Language Models for Structured Prediction"
+Use visible placeholders for [AUTHOR NAMES], [AFFILIATIONS], and [COURSE]. Do not
+infer surnames, author order, affiliations, logos, or publication status from paths
+or informal team notes. Omit a QR code until an actual destination is provided.
+Proceed with the draft using these placeholders; list what remains to be supplied.
+
+SCIENTIFIC STORY AND SCOPE
+
+Focus on Exp 4, the eight-row RQ1 study, Stage 3, and BFCL. The pilot, task-format
+search, engineering audit, and three-field follow-up are background or limitations,
+not four extra result sections. Use descriptive section names, not internal labels
+such as "Phase 1.5b" or "Stage 3" as unexplained headings.
+
+Suggested one-sentence takeaway:
+  "Generating prerequisites first improves dependent answers on controlled lookup
+  tasks; confidence-first ordering has mixed benefits on real function calls."
+
+Organize around three questions:
+  1. Does confidence-first generation tend to commit prerequisite fields earlier?
+  2. Does forcing a prerequisite to be generated first improve dependent accuracy?
+  3. Does confidence-first beat left-to-right generation on real function calls?
+
+The main result is question 2, supported by matched one-hop controls and longer
+values. Question 1 is an association with substantial position/field/input-layout
+caveats. Question 3 has model- and scoring-dependent results. Do not turn these into
+a universal claim that diffusion models reason in dependency order or that CF is
+the best decoding policy.
+
+TASK AND METHODS: EXPLAIN WITHOUT ASSUMING PRIOR KNOWLEDGE
+
+The prompt contains randomly generated textual lookup tables and a query key.
+A hop means one lookup step, not a token-generation step or a measured internal
+reasoning step. Values are arbitrary labels, not semantically related facts.
+
+In a two-hop task, the key gives a prerequisite value, and another table maps that
+value to the dependent answer. In the matched one-hop control, both answers appear
+directly in the anchor row. Both output values start masked, while the JSON syntax
+and field names are supplied in these synthetic experiments. We vary which field
+is the prerequisite, which field appears on the left, and whether a second lookup
+is needed. Thus "prerequisite" is not synonymous with field a or the left position.
+
+Real example used in the current task figure, LLaDA Exp 4 source 23:
+
+  Query key: k35
+
+  Two-hop input excerpt:
+    Anchor:  key=k35 | a=coins | h=acre | c=card
+    Mapping: a=coins | b=dump
+    Lookup path: k35 -> coins -> dump
+
+  Matched one-hop input excerpt:
+    Anchor:  key=k35 | a=coins | h=acre | b=dump
+    Mapping: d=earned | e=ptr   (inert filler)
+    Lookup paths: k35 -> coins and k35 -> dump
+
+  Shared starting answer: {"a":"[M]","b":"[M]"}
+  Gold answer:            {"a":"coins","b":"dump"}
+
+Only selected rows are shown above; the actual Exp 4 LLaDA tables have 128 rows
+each. [M] denotes one masked token. The gold answer is not supplied to the decoder.
+The displayed excerpt explains the task; do not claim we evaluated only these rows.
+
+Define orders briefly:
+  CF: confidence-first; select the remaining position with highest top-token probability.
+  PF: prerequisite-first; finish the prerequisite field before the dependent.
+  DF: dependent-first; reverse that priority.
+  L2R/R2L: commit positions from left/right, respectively.
+  Random: seeded random order, averaged over three seeds in reported comparisons.
+For multi-token fields, PF/DF use confidence-first selection within the chosen field.
+PF predicts the prerequisite itself; it does not receive a correct prefilled answer.
+A model can sometimes answer the dependent correctly before writing the prerequisite.
+
+VERIFIED RESULTS: SELECT THE MOST USEFUL, DO NOT PRINT THIS ENTIRE DATA SHEET
+
+All accuracy differences below are percentage points (pp), not relative percentages.
+Intervals are 95% source-clustered percentile bootstraps with 10,000 resamples,
+seed 7331, unless stated otherwise. BFCL clusters by benchmark item. A generation
+is not necessarily an independent question; layouts/orders share source problems.
+
+A. Prerequisite-first intervention, one-token values (Exp 4)
+
+  LLaDA: 128-row tables, 100 sources; 400 two-hop items per order.
+    Dependent accuracy: PF 89.5%, CF 76.8%, DF 35.0%.
+    PF minus DF, two-hop: +54.5 pp [49.7, 59.2].
+    PF minus DF, one-hop: -1.0 pp [-2.8, 0.5].
+    Difference between the two gaps: +55.5 pp [50.7, 60.2].
+
+  Dream: 16-row tables, 200 sources; 800 two-hop items per order.
+    Dependent accuracy: PF 96.5%, CF 95.6%, DF 81.6%.
+    PF minus DF, two-hop: +14.9 pp [11.8, 18.1].
+    PF minus DF, one-hop: +8.6 pp [6.0, 11.2].
+    Difference between the two gaps: +6.2 pp [2.4, 10.2].
+    Its selected dev setting had 96% two-hop accuracy, outside the intended
+    40-80% band. Label this result near ceiling. Do not compare its effect size
+    directly with LLaDA's as a model-quality ranking.
+
+B. Longer values (Stage 3; 100 sources per model/value length)
+
+  Model  Tokens/value  Rows  PF-DF two-hop, pp [95% CI]  PF-DF one-hop, pp
+  LLaDA       2         64   +42.8 [38.5, 46.8]          +0.2
+  LLaDA       3         64   +42.0 [37.0, 47.0]           0.0
+  Dream       2         16    +3.2 [1.2, 5.8]            +0.2
+  Dream       3         16   +14.5 [10.0, 19.2]          +1.5
+
+  The dependency-specific gap is supported in five of the six model x value-length
+  cells including the one-token study; Dream at two tokens is only partly supported
+  because the interval for the two-hop-minus-one-hop gap touches zero. A same-GPU-
+  type rerun reproduced all 9,600 Stage 3 rows' commits and probabilities. This was
+  a determinism check, not a cross-hardware replication. Use CF/PF/DF only for this
+  stage; L2R/R2L/random were not run here.
+
+C. Natural CF commit order (RQ1; eight-row tables, 200 sources per model)
+
+  Prerequisite committed first, two-hop versus matched one-hop:
+    LLaDA: 78.4% versus 51.1%.
+    Dream: 68.9% versus 49.9%.
+  Position effect on normalized field commit rank (right minus left):
+    LLaDA: +0.013 [-0.018, +0.043].
+    Dream: -0.052 [-0.090, -0.015].
+  Normalized rank 0 means earliest and 1 means latest. These position effects are
+  small at this setting and differ in sign. Do not describe CF as simply left-to-right.
+  Committing a prerequisite early does not prove the model's internal computation
+  follows the corresponding dependency. Position effects change at harder settings.
+
+D. Real function-call generation (BFCL)
+
+  400 benchmark items: 200 simple_python and 200 multiple. The models generate a
+  complete function-call string on a 64-token masked canvas; syntax is not prefilled.
+  The official AST checker scores function names and arguments. We do not execute
+  the calls to score numerical answers. Original and reversed schemas were run;
+  use original-schema results below unless a figure explicitly says otherwise.
+  L2R is the diffusion model filling positions left to right, not a separate AR model.
+
+  Original-schema AST accuracy (%); random is averaged over three seeds:
+  Model/scoring        L2R    R2L    Random   CF
+  LLaDA, strict        41.2    7.2    18.7    50.5
+  LLaDA, lenient       55.2   25.0    27.6    56.0
+  Dream, strict        77.5    6.2    15.0    66.0
+  Dream, lenient       79.8   12.2    18.2    67.8
+
+  LLaDA CF minus L2R:
+    Strict +9.2 pp [3.5, 15.0]; lenient +0.8 pp [-5.5, 7.0].
+    Its strict advantage largely disappears after format normalization.
+  Dream CF minus L2R:
+    Strict -11.5 pp [-17.0, -6.0]; lenient -12.0 pp [-17.5, -6.5].
+    Its CF deficit persists under both scoring rules.
+  Lenient parsing is a secondary analysis, motivated by observed failure types;
+  it is not the primary benchmark scoring rule.
+  Optional Qwen2.5-7B-Instruct AR reference: 95.8% strict accuracy on original
+  schemas. This compares different models and hardware; it is descriptive, not
+  an isolated diffusion-versus-autoregression or generation-order effect.
+
+E. Optional supporting diagnostics, preferably for notes or Q&A rather than headlines
+
+  Among Exp 4 two-hop DF items with a wrong dependent prediction, that prediction
+  equals the target row's h value in LLaDA 110/260 = 42.31% and Dream 64/147 = 43.54%.
+  These are conditional shares of errors, not overall error rates or proof of cause.
+  Dream BFCL original-schema strict argument errors: CF 81/400 = 20.25%;
+  L2R 30/400 = 7.50%. Denominators include all outputs, not only parseable ones.
+
+  LLaDA Exp 4 CF position sensitivity excluding direction-b x layout-ab:
+    Role/field-adjusted coefficient: +0.050 [0.010, 0.100].
+    Original raw right-minus-left contrast: +0.340 [0.300, 0.380].
+    The full balanced design had +0.290 [0.235, 0.345] by either estimator.
+    Dropping the cell unbalances roles/fields across positions; the retained raw
+    contrast is NOT the adjusted coefficient. Do not substitute one for the other.
+    This is a secondary sensitivity analysis, not a revised preregistered verdict.
+
+LIMITATIONS TO KEEP VISIBLE
+
+Use a compact, readable limitations paragraph, not a wall of caveats:
+  - Synthetic lookup tasks with a fixed output scaffold; later V2 task format
+    did not pass the original development gate. Main studies proceeded with
+    separately calibrated sizes; no Phase 1.5 test split was run.
+  - Dream's main intervention setting is near ceiling; model table sizes differ.
+  - CF order is an observable output sequence, not direct evidence of internal
+    reasoning. Input layout, field identity, and output position complicate it.
+  - BFCL is a realism check, not a direct test of prerequisite/dependent ordering.
+  - Some confidence-first choices are hardware-sensitive near ties. Each stage
+    used one GPU type, but GPU types differ across stages.
+Do not claim state of the art, a new trained architecture, universal CF superiority,
+or a clean dependency-by-position interaction. Our two-field rank design cannot
+identify the planned role x position interaction; longer values do not fix that.
+
+FIGURES AND VISUAL PRIORITIES
+
+Primary assets:
+  results/figures/task_example.pdf         (7.7 cm wide; 1.95 inches tall)
+  results/figures/pf_df_gap.pdf            (13.6 cm wide; 2.40 inches tall)
+Both also have .png previews. Use the current files, not earlier screenshots.
+
+Supporting assets:
+  results/figures/rank_role_position.pdf
+  results/figures/bfcl_errors.pdf
+  results/figures/bfcl_commit_heatmap.pdf
+
+Suggested selection: task diagram + main PF-DF gap plot + one compact BFCL
+comparison table/chart. Add a small RQ1 finding panel rather than squeezing every
+available figure onto the poster. The BFCL error figure contains BOTH original and
+reversed schemas, separately labeled; do not present it as original-only data.
+The commit heatmap is optional if space remains.
+
+The authors explicitly prefer the typography in the SAPER paper figures:
+**DejaVu Serif**, confirmed from the embedded PDF fonts. Use that family consistently
+for plot labels and headings. Use monospace only for literal JSON/code. The current
+task and PF-DF figures already follow this preference. Keep blue #365f7b for
+prerequisite/two-hop and rust #a45e47 for dependent/one-hop control when these
+semantics apply; preserve explicit legends so color alone never carries meaning.
+These are figure-role conventions, not a license to conflate dependency role with hop.
+
+Paper figures have 8-10 pt labels and must NOT become tiny thumbnails on the poster.
+Use their vector PDFs and scale to a genuinely readable size, or recreate poster-
+specific versions in a separate output directory using the verified data above and
+the supplied summary JSONs. Increase labels at their final physical size. Never
+stretch only one dimension of a PDF, alter data, hide intervals, or change y-scales
+to exaggerate effects. Do not alter the existing paper figures in place.
+
+If regenerating figures, experiments/figures.py is the editable style/data reference.
+Its full plotting functions require raw traces, which are NOT in the portable
+archive. For the poster, use the supplied reports/summary JSONs instead of running
+missing-trace commands or fetching model weights. The supplied task excerpt is
+sufficient to redraw an enlarged vector task diagram faithfully.
+
+POSTER COMPOSITION
+
+Use an academic conference poster with one clear reading path. For the default
+landscape size, a three-column layout is a sensible starting point:
+  Left: motivation, three research questions, and the two-hop/control task diagram.
+  Center: brief intervention setup and the main PF-DF results, with the largest
+          evidence figure and a labeled +54.5 pp LLaDA callout plus its uncertainty.
+  Right: compact RQ1 observations, BFCL strict/lenient comparison, conclusion,
+         limitations, and a small references/contact area.
+Adjust the layout to preserve legibility; this is not a requirement to create
+three equal text-heavy columns. Explain the task before expecting the reader to
+interpret the results. Use reader-facing headings such as "Generate prerequisites
+first" and "Real function calls: format and arguments matter", not internal stage IDs.
+
+Aim for about 450-650 words of main explanatory prose, excluding references,
+figure labels, and tables. Figures should carry much of the explanation. Use short
+paragraphs, brief captions, and a few quantitative callouts. Avoid copying the paper
+abstract into one block, decorating every section as a card, oversized empty title
+bands, clip art, gradients, or decorative AI-generated scientific diagrams.
+
+For the default 48 x 36 inch poster, reasonable starting font sizes are title
+72-90 pt, section headings 34-42 pt, body 24-30 pt, figure labels 22-26 pt, and
+references 16-18 pt. Adapt to the actual poster dimensions and ensure chart legends,
+captions, and caveats remain readable. Do not preserve 8 pt paper labels at poster
+size. Use measured alignment and compact gutters; balance whitespace against
+scientific content rather than making it look like a slide deck.
+
+REFERENCES AND METADATA
+
+Prefer the supplied paper's bibliography. If exact model/BFCL citations are not
+available in the handoff, use explicit citation placeholders to be resolved before
+submission. Do not invent bibliographic entries, author credentials, institutional
+branding, awards, a course number, a conference acceptance, or URLs.
+
+DELIVERABLES AND WORKFLOW
+
+1. Read the sources and inspect the available figure previews. Identify essential
+   missing metadata and state the default dimensions, then continue with the draft.
+2. Build the actual poster in poster_draft/ with an editable source. Prefer a
+   PowerPoint .pptx if your environment supports reliable slide generation and PDF
+   export. Otherwise use a self-contained LaTeX poster or editable SVG and explain
+   how to edit it. Use a single poster canvas, not a multi-slide presentation.
+3. Produce poster_draft/poster_draft.pdf and poster_draft/poster_draft.png, plus
+   the editable source, required assets, and a short README with reproduction steps.
+   If a format cannot actually be generated, say so; do not claim nonexistent files.
+4. Render and inspect the complete poster and close-ups. Check actual page size,
+   text overflow, clipping, overlaps, font embedding, contrast, figure label size,
+   correct units/denominators, and that strict and lenient scores are distinguished.
+   Revise the artifact after this visual check. Do not stop at an outline or source
+   file that has not been rendered when rendering tools are available.
+5. Provide a concise list of assumptions/placeholders and a claim-to-source list
+   mapping each headline number to its report path. Label any new illustration as
+   schematic; retain labels on examples that come from actual traces.
+
+No new model runs, training, new experimental claims, or external publishing are
+needed. Work locally on the poster; do not modify reports, traces, or paper figures.
+Use the evidence we already have to make a clear, accurate, editable first draft.
+
+=============================== END PROMPT ===============================

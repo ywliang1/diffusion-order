@@ -1,0 +1,199 @@
+{
+  "exp4_df_wrong_h_copy": {
+    "llada": {
+      "matches": 110,
+      "wrong_dependent": 260,
+      "share": 0.4230769230769231,
+      "total_two_hop_df": 400
+    },
+    "dream": {
+      "matches": 64,
+      "wrong_dependent": 147,
+      "share": 0.43537414965986393,
+      "total_two_hop_df": 800
+    }
+  },
+  "llada_exp4_cf_position_all": {
+    "n_traces": 400,
+    "n_fields": 800,
+    "n_sources": 100,
+    "raw_right_minus_left": {
+      "mean": 0.29,
+      "lo": 0.235,
+      "hi": 0.345,
+      "n_clusters": 100
+    },
+    "role_field_adjusted": {
+      "mean": 0.29,
+      "lo": 0.235,
+      "hi": 0.345,
+      "n_clusters": 100
+    }
+  },
+  "llada_exp4_cf_position_excluding_b_ab": {
+    "n_traces": 300,
+    "n_fields": 600,
+    "n_sources": 100,
+    "raw_right_minus_left": {
+      "mean": 0.3400000000000001,
+      "lo": 0.3,
+      "hi": 0.38000000000000006,
+      "n_clusters": 100
+    },
+    "role_field_adjusted": {
+      "mean": 0.05,
+      "lo": 0.01,
+      "hi": 0.1,
+      "n_clusters": 100
+    }
+  },
+  "dream_bfcl_argument_errors": {
+    "CF": {
+      "errors": 81,
+      "items": 400,
+      "rate": 0.2025,
+      "ci": {
+        "mean": 0.2025,
+        "lo": 0.1625,
+        "hi": 0.2425,
+        "n_clusters": 400
+      }
+    },
+    "L2R": {
+      "errors": 30,
+      "items": 400,
+      "rate": 0.075,
+      "ci": {
+        "mean": 0.075,
+        "lo": 0.05,
+        "hi": 0.1025,
+        "n_clusters": 400
+      }
+    }
+  },
+  "bootstrap": {
+    "resamples": 10000,
+    "seed": 7331,
+    "interval": "95% percentile",
+    "cluster": "source (BFCL: item)"
+  },
+  "provenance": {
+    "checkout_commit": "fee38d30cef8b3380afd3cfd826ed60450bb2dfa",
+    "checkout_branch": "phase2",
+    "analysis_files_sha256": {
+      "experiments/final_report.py": "0884086647f8c2f2f23612045fa15e662d82eeb729fe1bdda5b61aa6e13ceee2",
+      "experiments/figures.py": "ee7bbe0738a306353f8e582d6a59fa3cca504c295bcd654c04f4a2938f2e50d3"
+    },
+    "inputs": {
+      "results/exp4/traces/main-llada.jsonl": {
+        "sha256": "45a0e2ef6fff6a64e65cae8d742bf333d7ab95667362eaa78c6cb4fbf7daa916",
+        "rows": 6400,
+        "generation_commits": [
+          "e6dbb9ba49722736fb2e8fff94ad74a98b6ff091"
+        ],
+        "generation_git_dirty": [
+          false
+        ]
+      },
+      "results/exp4/traces/main-dream.jsonl": {
+        "sha256": "d2d4d4c5fd083d83e877c30fe05f946c2a94e25083ac3ad8dfa044522697582c",
+        "rows": 12800,
+        "generation_commits": [
+          "e6dbb9ba49722736fb2e8fff94ad74a98b6ff091"
+        ],
+        "generation_git_dirty": [
+          false
+        ]
+      },
+      "results/rq1/traces/main-llada.jsonl": {
+        "sha256": "2182f65a29bf18e339b5f166eccb02c1db5dbf3fb0dc52710da34133700ab355",
+        "rows": 1600,
+        "generation_commits": [
+          "450a96a2f15dafadd6b2e033d2f371f027aa48a0"
+        ],
+        "generation_git_dirty": [
+          false
+        ]
+      },
+      "results/rq1/traces/main-dream.jsonl": {
+        "sha256": "d8995a1f25587f3b3220fa26e439754692005eb33816812f94ed7a4e290b8333",
+        "rows": 1600,
+        "generation_commits": [
+          "450a96a2f15dafadd6b2e033d2f371f027aa48a0"
+        ],
+        "generation_git_dirty": [
+          false
+        ]
+      },
+      "results/stage3/traces/main-k2-llada.jsonl": {
+        "sha256": "b56bb39fe0aad8466916a34e0bf8b571bc3424682cd34112b5d6c3abfb5cd80a",
+        "rows": 2400,
+        "generation_commits": [
+          "58d28a6abea7feba53afb3b992f540b51838211b"
+        ],
+        "generation_git_dirty": [
+          false
+        ]
+      },
+      "results/stage3/traces/main-k2-dream.jsonl": {
+        "sha256": "47d196d81654ac1a52a8cfee1da03a9dfabc4d71830939ea06e0f715f4f5b55d",
+        "rows": 2400,
+        "generation_commits": [
+          "58d28a6abea7feba53afb3b992f540b51838211b"
+        ],
+        "generation_git_dirty": [
+          false
+        ]
+      },
+      "results/stage3/traces/main-k3-llada.jsonl": {
+        "sha256": "70b754f28aadc1a1aaf2c878095277fdc7c1ca86ad46908d6a0243ad65de3460",
+        "rows": 2400,
+        "generation_commits": [
+          "58d28a6abea7feba53afb3b992f540b51838211b"
+        ],
+        "generation_git_dirty": [
+          false
+        ]
+      },
+      "results/stage3/traces/main-k3-dream.jsonl": {
+        "sha256": "c27bffd82159bcf424bdb9d2988f70656ece5c0d91183b04c2dc0f6a221ec809",
+        "rows": 2400,
+        "generation_commits": [
+          "58d28a6abea7feba53afb3b992f540b51838211b"
+        ],
+        "generation_git_dirty": [
+          false
+        ]
+      },
+      "results/bfcl/traces/test-orig-llada.jsonl": {
+        "sha256": "e016d31d20871e63aec7abfcd8d123fe807b91d285b53b6ee42ce79016b3e7d4",
+        "rows": 2400,
+        "generation_commits": [
+          "976ebb8b1e421f3b16751a863f796404bb1a2c61"
+        ],
+        "generation_git_dirty": [
+          true
+        ]
+      },
+      "results/bfcl/traces/test-orig-dream.jsonl": {
+        "sha256": "b6b07614f5fff50843bb73f020d979df14545905f6d3cd603c737e56efe25b01",
+        "rows": 2400,
+        "generation_commits": [
+          "d9d8bfa90e90aa44e2c2e06baf87016ff88da02a"
+        ],
+        "generation_git_dirty": [
+          false
+        ]
+      },
+      "results/bfcl/scores/test-orig-dream.jsonl": {
+        "sha256": "c8e63629125ce548b25e76f7be7383af4bb96288c4b9cba203d4f3e4f2973337",
+        "rows": 2400,
+        "generation_commits": [],
+        "generation_git_dirty": []
+      },
+      "results/phase1_5/pool-llada.json": {
+        "sha256": "4c3d93b5ec357f0638fd83c3ef2d76b1c30d8de0a90a8278cdc81641fd979afa"
+      }
+    }
+  }
+}

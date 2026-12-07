@@ -1,0 +1,13 @@
+model,hop,policy,accuracy,source_count,decodes
+llada,1,PF,1.0,400,1600
+llada,1,DF,1.0,400,1600
+llada,1,CF,1.0,400,1600
+llada,2,PF,1.0,400,1600
+llada,2,DF,0.956875,400,1600
+llada,2,CF,1.0,400,1600
+dream,1,PF,0.999375,400,1600
+dream,1,DF,0.99875,400,1600
+dream,1,CF,0.998125,400,1600
+dream,2,PF,1.0,400,1600
+dream,2,DF,0.939375,400,1600
+dream,2,CF,0.999375,400,1600

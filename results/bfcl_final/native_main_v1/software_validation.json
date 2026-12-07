@@ -1,0 +1,55 @@
+{
+  "all_passed": true,
+  "tests": 50,
+  "test_command": ".venv/bin/python -m pytest -q tests/test_bfcl_native.py tests/test_bfcl_native_v2_execution.py tests/test_bfcl_native_main.py --junitxml=/tmp/bfcl_native_main_validation.xml",
+  "test_source_sha256": {
+    "tests/test_bfcl_native.py": "e1760e14a671fbeda5f1fdcf5ebb6d40145f5739df1aa7ebb54ad7def6c31502",
+    "tests/test_bfcl_native_v2_execution.py": "2b1332ccb398c6162a7682dfd3aea07c8e521c68a186f946eaf2f4c74830999d",
+    "tests/test_bfcl_native_main.py": "e70366c417ecb929f6d44c80225153bdb802effd5e399cb268e63271c8848de2"
+  },
+  "junit_sha256": "2252880aed3b1bd0f11ecfa78d629f7b4a63c807512c1827dd15f6942333e397",
+  "shell_syntax_and_help_passed": true,
+  "all_eight_preflight_routes": "passed with mocked CUDA; no real GPU generation",
+  "bfcl_environment": {
+    "version": "2026.3.23",
+    "package_source_hashes_verified": 110,
+    "category_data_hashes_verified": 6,
+    "test_answers_parsed": false
+  },
+  "unchanged_scorer_fixtures": 30,
+  "scorer_fixture_artifact_sha256": "e70146d641a97200666a614e08908aa73a3054e3ee3116e1272e559b099b762a",
+  "environment": {
+    "pytest": "9.2.0",
+    "numpy": "2.4.4",
+    "torch": "2.5.1+cu121"
+  },
+  "code_sha256": {
+    "dlm/models.py": "2ff3816c4c31e7a2d60afb44534376c7b25f04765146bac3c50f9fc11d34bce7",
+    "dlm/schedules.py": "e900f063046c888f48b751dc6c1ad2f3fb0f5772ad11910b226dabd06a7c5501",
+    "experiments/bfcl/final_stage/native_main/PREREG.md": "381fcc08b40eafdd67f1e2e72570791586c882f0de15557d366c69e50cb593e5",
+    "experiments/bfcl/final_stage/native_main/__init__.py": "eaa98bf7f9a9f76f9cc5da0aff211bf0ff014371ab148ac974fb859f372c34b0",
+    "experiments/bfcl/final_stage/native_main/analyze.py": "04ca1feabeea2e700ff5f63af316df405b0522ae5ebeb09f460111964d8bcadf",
+    "experiments/bfcl/final_stage/native_main/common.py": "d377428ef3e7e3024646417ee2746cad2d50619927f42775e69073262fc78504",
+    "experiments/bfcl/final_stage/native_main/decode.py": "5f5bbb38f3730a633a9cdc610b6559733c537ff6a6501c9a6ee402404367e588",
+    "experiments/bfcl/final_stage/native_main/evaluate.py": "85864776eeb3322e8bfdb70bec640764779aa43fc8a65e8f71ef360a9f5c5011",
+    "experiments/bfcl/final_stage/native_main/launch.py": "41e6c0443746c6030da1802d544592ef1be38846471564a7ffb69be9c60cbdc3",
+    "experiments/bfcl/final_stage/native_main/prepare.py": "48528ccf19a231e6559b154893838a108fca950aa7a4c3eb1f974ad60e3cf077",
+    "experiments/bfcl/final_stage/native_main/run.py": "1f14b70f2bde3d0164162f9773be8954f6d9a30d1512d3b53d0b388a91ce6ce2",
+    "experiments/bfcl/final_stage/native_main/run_main.sh": "7312e896c7211b5a358b308fbc094e7d763db11632e9c3bce33e9c53bead3e14",
+    "experiments/bfcl/final_stage/native_main/stats.py": "ed3d1a3409c21591cc8a0682705a9b5c11f06989d77ebe8ce8ba049a34551fc1",
+    "experiments/bfcl/final_stage/native_v2/DEV_PROTOCOL.md": "eb9c831a2bf3c3d8abc9c1861509037ca62f4cf7beea52210c01d6ab1178a93c",
+    "experiments/bfcl/final_stage/native_v2/EXECUTION_AMENDMENT.md": "070165a8fbf9499c45c6c47026ec9cfea7a8d3fda0cdd0b2ed3c3227a014b1c7",
+    "experiments/bfcl/final_stage/native_v2/common.py": "94f098f03979c386e6e316eb0a112e85458569d239de71d4399fcc10c6345884",
+    "experiments/bfcl/final_stage/native_v2/decode.py": "5f5bbb38f3730a633a9cdc610b6559733c537ff6a6501c9a6ee402404367e588",
+    "experiments/bfcl/final_stage/native_v2/evaluate.py": "bc9626f8d4cf449ed2d57d5ac8fe0660c481655f49ba29fda4d10597c5e8690c",
+    "experiments/bfcl/final_stage/native_v2/launch.py": "3656823871d8f6d5d442c211152c2b461bb84bdd915f26d0be5c1990ff5edf52",
+    "experiments/bfcl/final_stage/native_v2/prepare.py": "d6bd28660cc7dd48c44c564fe738067a9421d0ef86e7f36715fb4f1bd59508ef",
+    "experiments/bfcl/final_stage/native_v2/reference.py": "77b4323bf9ce369536124c6df5ea2a7bd43e20220ef74628255f7ae9be4da28a",
+    "experiments/bfcl/final_stage/native_v2/run.py": "0e74283c08fb158f53e471d8a5c1c6bdc3d7bdf837779f50bab0b60390be29e2",
+    "experiments/bfcl/final_stage/native_v2/run_dev.sh": "22ca0e403ed5ae78b1af470641580fdc1ba4d611da64c5b76f42aa9dd8bfcfcb",
+    "experiments/bfcl/final_stage/native_v2/score.py": "f221cd829de20d6bf567c45e177f210f0827f3ff05552597509840226246a4bd",
+    "experiments/bfcl/inventory.py": "c5d38f6f1eaec429706df8a7d5bf65ec16220782492ee98f6e30bbd8be75ff66",
+    "tests/test_bfcl_native_main.py": "e70366c417ecb929f6d44c80225153bdb802effd5e399cb268e63271c8848de2"
+  },
+  "scope": "Software validation, not model or held-out test results"
+}

@@ -1,0 +1,22 @@
+{
+  "code_sha256": {
+    "dlm/canvas.py": "c3992cd49487357448f393b83f74a02027e47a7796058ea11f468d9b9110953f",
+    "dlm/decoder.py": "9469559b891b3a9b88a80bed27993a164906910a44aa6a12a2937d363d6d2e1d",
+    "dlm/models.py": "2ff3816c4c31e7a2d60afb44534376c7b25f04765146bac3c50f9fc11d34bce7",
+    "dlm/schedules.py": "e900f063046c888f48b751dc6c1ad2f3fb0f5772ad11910b226dabd06a7c5501",
+    "experiments/bfcl/final_stage/STAGE1_PROTOCOL.md": "bb9e1cd360dd00dec6ca5dcaa63faab22db144e9426ce9e5fa0b25c3b967f09d",
+    "experiments/bfcl/final_stage/stage1.py": "3b10954808381ff69465aa8babb50f6635b0aec1e80138eb85e3d1619d08a016",
+    "experiments/bfcl/final_stage/stage1_run.py": "2d24a9f95feda812ec2d866045dd947b34c88a4191c2b8462619baf95f6148d0"
+  },
+  "data_sha256": {
+    "sources.jsonl": "563d7bcb274c75f9b3ee9634c43f0b805c783d8cd5596ff9d46c660c7b0162e5",
+    "items.jsonl": "05125853abe03a8ea522ab36e83d50090149be9a2da714706e53e73abf0226da",
+    "schemas.json": "9e8f8e39cac2f3a6f59dc2e2854eeb7404893af02bea085df05d6fa21cda89ca"
+  },
+  "protocol": "STAGE1_PROTOCOL.md",
+  "models": {
+    "llada": "08b83a6feb34df1a6011b80c3c00c7563e963b07",
+    "dream": "05334cb9faaf763692dcf9d8737c642be2b2a6ae"
+  },
+  "scope": "development only; not a held-out preregistration"
+}

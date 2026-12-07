@@ -1,0 +1,38 @@
+{
+  "study": "bfcl-derived-main-v1",
+  "split": "test",
+  "config": {
+    "study": "bfcl-derived-main-v1",
+    "split": "test",
+    "table_size": 32,
+    "source_count": 400,
+    "position_strata": 8,
+    "data_seed": 1299061,
+    "decode_seed": 1299061,
+    "bootstrap_seed": 1299077,
+    "bootstrap_replicates": 10000,
+    "models": [
+      "llada",
+      "dream"
+    ],
+    "schedules": [
+      "PF",
+      "DF",
+      "CF"
+    ],
+    "primary_outcome": "dependent_correct",
+    "primary_contrast": "(PF-DF)_two_hop - (PF-DF)_one_hop",
+    "primary_family_size": 2,
+    "context_limit": 4096
+  },
+  "source_count": 400,
+  "item_count": 3200,
+  "expected_decodes_per_model": 9600,
+  "data_sha256": {
+    "symbol_pool.json": "47007cf50444fac0a7f1bb61d0ec948e3b7e06cbfae4868a78d78307aec95000",
+    "sources.jsonl": "8cbc04447d2fa4761a93c7cb34906a0013b1c45e9b59823c968e56e1acda3547",
+    "items.jsonl": "957221f377a7d6c748486c107b40190fe7ed82147506efd837130e6510cad15e",
+    "schemas.json": "9e8f8e39cac2f3a6f59dc2e2854eeb7404893af02bea085df05d6fa21cda89ca",
+    "design_decision.json": "0d0a05881b54fa55f0773d0c01ca386990dd6c61fa7dff7c44eae30a68b45201"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "checked_at_utc": "2026-12-01T09:37:28.540069+00:00",
+  "scope": "completion and frozen trace identity audit only; no held-out answers opened or scores computed",
+  "freeze_sha256": "cbc1ebbfb0629769952f340732c259baa4c8d8f3c366936d64429aea19f0d161",
+  "models": {
+    "llada": {
+      "completed": 1000,
+      "questions": 200,
+      "category_counts": {
+        "live_multiple": 500,
+        "live_simple": 250,
+        "simple_python": 250
+      },
+      "arms": {
+        "json/CF": 200,
+        "json/L2R": 200,
+        "python/CF": 200,
+        "python/L2R": 200,
+        "python/NPF": 200
+      },
+      "gpu_names": [
+        "NVIDIA RTX A6000"
+      ],
+      "trace_sha256": {
+        "test-llada-shard00of03.jsonl": "19ac87c55674409d41ed908d353c06c206f55be9ecf18c0c6285eefbc380eee2",
+        "test-llada-shard01of03.jsonl": "809dc32029c02067060c496d2e346c0f8ed7511ab7a799f6fc439b22eec6eb80",
+        "test-llada-shard02of03.jsonl": "6da94425a2685c20d2f7d2212e855b0f342a71f991278bd230bccdae35be556c"
+      }
+    },
+    "dream": {
+      "completed": 1000,
+      "questions": 200,
+      "category_counts": {
+        "live_multiple": 500,
+        "live_simple": 250,
+        "simple_python": 250
+      },
+      "arms": {
+        "json/CF": 200,
+        "json/L2R": 200,
+        "python/CF": 200,
+        "python/L2R": 200,
+        "python/NPF": 200
+      },
+      "gpu_names": [
+        "NVIDIA RTX A6000"
+      ],
+      "trace_sha256": {
+        "test-dream-shard00of04.jsonl": "35d8e3ca6b970a6d969f645fb062d27d5b4415e304f163ca17b1acd70c764f15",
+        "test-dream-shard01of04.jsonl": "1f4fc1b9850b80f1885f6440d2a97f45a505bfd1be40a7f047caf787cbbfdb87",
+        "test-dream-shard02of04.jsonl": "d8aa763e410ac25004a035e44fce1afc01b696a8a0646554809b9271600e8877",
+        "test-dream-shard03of04.jsonl": "833f672af1bbbfec2ef54c68864fbd8bd2bd6348fb43f5a2cd5e2ac9fcd1e5af"
+      }
+    },
+    "qwen": {
+      "completed": 400,
+      "questions": 200,
+      "category_counts": {
+        "live_multiple": 200,
+        "live_simple": 100,
+        "simple_python": 100
+      },
+      "arms": {
+        "json/AR": 200,
+        "python/AR": 200
+      },
+      "gpu_names": [
+        "NVIDIA RTX A6000"
+      ],
+      "trace_sha256": {
+        "test-qwen-shard00of01.jsonl": "ad5d51f88d2de69ef6c291c3ad882c8d5886d47b60547244fdafc3b26c17346d"
+      }
+    }
+  },
+  "total_completions": 2400,
+  "final_scores_present": false,
+  "final_summary_present": false
+}

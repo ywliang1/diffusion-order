@@ -1,0 +1,10 @@
+/data/rbg/users/linrui/llada/.venv/lib/python3.12/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [01:40<05:01, 100.62s/it]Loading checkpoint shards:  50%|█████     | 2/4 [03:15<03:14, 97.38s/it] Loading checkpoint shards:  75%|███████▌  | 3/4 [04:42<01:32, 92.42s/it]Loading checkpoint shards: 100%|██████████| 4/4 [04:59<00:00, 62.66s/it]Loading checkpoint shards: 100%|██████████| 4/4 [04:59<00:00, 74.83s/it]
+/data/rbg/users/linrui/llada/.venv/lib/python3.12/site-packages/transformers/generation/configuration_utils.py:590: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.0` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`. This was detected when initializing the generation config instance, which means the corresponding file may hold incorrect parameterization and should be fixed.
+  warnings.warn(
+/data/rbg/users/linrui/llada/.venv/lib/python3.12/site-packages/transformers/generation/configuration_utils.py:590: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.0` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+MODEL LOADED dream cpu seconds 319.57
+CPU smoke time limit reached
+FINISHED time_limited_partial 0 / 6

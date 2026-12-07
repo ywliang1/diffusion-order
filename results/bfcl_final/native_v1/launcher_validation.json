@@ -1,0 +1,28 @@
+{
+  "unit_tests": 24,
+  "scorer_adapter_checks": 30,
+  "checks": [
+    {
+      "model": "llada",
+      "gpu": 0,
+      "passed": true,
+      "mocked_cuda": true
+    },
+    {
+      "model": "dream",
+      "gpu": 2,
+      "passed": true,
+      "mocked_cuda": true
+    },
+    {
+      "model": "qwen",
+      "gpu": 3,
+      "passed": true,
+      "mocked_cuda": true
+    }
+  ],
+  "actual_native_model_generation": false,
+  "control_token_validation": "literal mask/model EOS/chat-boundary checks passed for all three real tokenizers",
+  "original_questions_verified": 250,
+  "queue_validation": "fixed seven jobs tested on one and two stub GPU slots"
+}

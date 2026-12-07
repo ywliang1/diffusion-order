@@ -1,0 +1,111 @@
+PREFLIGHT qwen 7 NVIDIA RTX A6000
+/data/rbg/users/linrui/llada/.venv/lib/python3.12/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [01:23<04:11, 83.91s/it]Loading checkpoint shards:  50%|█████     | 2/4 [02:46<02:45, 82.87s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [04:07<01:22, 82.15s/it]Loading checkpoint shards: 100%|██████████| 4/4 [05:21<00:00, 79.03s/it]Loading checkpoint shards: 100%|██████████| 4/4 [05:21<00:00, 80.40s/it]
+/data/rbg/users/linrui/llada/.venv/lib/python3.12/site-packages/transformers/generation/configuration_utils.py:590: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/data/rbg/users/linrui/llada/.venv/lib/python3.12/site-packages/transformers/generation/configuration_utils.py:595: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.8` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/data/rbg/users/linrui/llada/.venv/lib/python3.12/site-packages/transformers/generation/configuration_utils.py:612: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+PROGRESS dev-qwen-shard00of01 1 / 100 live_multiple_1012-241-0 python AR seconds 42.61
+PROGRESS dev-qwen-shard00of01 2 / 100 live_multiple_1012-241-0 json AR seconds 1.29
+PROGRESS dev-qwen-shard00of01 3 / 100 live_multiple_1014-243-0 python AR seconds 0.65
+PROGRESS dev-qwen-shard00of01 4 / 100 live_multiple_1014-243-0 json AR seconds 0.83
+PROGRESS dev-qwen-shard00of01 5 / 100 live_multiple_1041-268-0 python AR seconds 1.76
+PROGRESS dev-qwen-shard00of01 6 / 100 live_multiple_1041-268-0 json AR seconds 1.82
+PROGRESS dev-qwen-shard00of01 7 / 100 live_multiple_1048-275-0 python AR seconds 0.72
+PROGRESS dev-qwen-shard00of01 8 / 100 live_multiple_1048-275-0 json AR seconds 0.89
+PROGRESS dev-qwen-shard00of01 9 / 100 live_multiple_127-49-0 python AR seconds 0.63
+PROGRESS dev-qwen-shard00of01 10 / 100 live_multiple_127-49-0 json AR seconds 0.82
+PROGRESS dev-qwen-shard00of01 11 / 100 live_multiple_140-54-0 python AR seconds 0.5
+PROGRESS dev-qwen-shard00of01 12 / 100 live_multiple_140-54-0 json AR seconds 0.69
+PROGRESS dev-qwen-shard00of01 13 / 100 live_multiple_157-60-0 python AR seconds 0.97
+PROGRESS dev-qwen-shard00of01 14 / 100 live_multiple_157-60-0 json AR seconds 1.15
+PROGRESS dev-qwen-shard00of01 15 / 100 live_multiple_170-70-0 python AR seconds 1.14
+PROGRESS dev-qwen-shard00of01 16 / 100 live_multiple_170-70-0 json AR seconds 1.19
+PROGRESS dev-qwen-shard00of01 17 / 100 live_multiple_182-77-0 python AR seconds 0.51
+PROGRESS dev-qwen-shard00of01 18 / 100 live_multiple_182-77-0 json AR seconds 0.69
+PROGRESS dev-qwen-shard00of01 19 / 100 live_multiple_185-80-0 python AR seconds 0.79
+PROGRESS dev-qwen-shard00of01 20 / 100 live_multiple_185-80-0 json AR seconds 0.99
+PROGRESS dev-qwen-shard00of01 21 / 100 live_multiple_191-85-0 python AR seconds 0.58
+PROGRESS dev-qwen-shard00of01 22 / 100 live_multiple_191-85-0 json AR seconds 0.77
+PROGRESS dev-qwen-shard00of01 23 / 100 live_multiple_216-92-0 python AR seconds 1.9
+PROGRESS dev-qwen-shard00of01 24 / 100 live_multiple_216-92-0 json AR seconds 1.25
+PROGRESS dev-qwen-shard00of01 25 / 100 live_multiple_23-5-0 python AR seconds 0.6
+PROGRESS dev-qwen-shard00of01 26 / 100 live_multiple_23-5-0 json AR seconds 0.8
+PROGRESS dev-qwen-shard00of01 27 / 100 live_multiple_243-107-4 python AR seconds 0.77
+PROGRESS dev-qwen-shard00of01 28 / 100 live_multiple_243-107-4 json AR seconds 0.96
+PROGRESS dev-qwen-shard00of01 29 / 100 live_multiple_244-108-0 python AR seconds 0.39
+PROGRESS dev-qwen-shard00of01 30 / 100 live_multiple_244-108-0 json AR seconds 0.61
+PROGRESS dev-qwen-shard00of01 31 / 100 live_multiple_247-111-0 python AR seconds 1.21
+PROGRESS dev-qwen-shard00of01 32 / 100 live_multiple_247-111-0 json AR seconds 1.48
+PROGRESS dev-qwen-shard00of01 33 / 100 live_multiple_256-120-0 python AR seconds 1.65
+PROGRESS dev-qwen-shard00of01 34 / 100 live_multiple_256-120-0 json AR seconds 1.79
+PROGRESS dev-qwen-shard00of01 35 / 100 live_multiple_29-9-0 python AR seconds 0.47
+PROGRESS dev-qwen-shard00of01 36 / 100 live_multiple_29-9-0 json AR seconds 0.64
+PROGRESS dev-qwen-shard00of01 37 / 100 live_multiple_376-135-0 python AR seconds 0.63
+PROGRESS dev-qwen-shard00of01 38 / 100 live_multiple_376-135-0 json AR seconds 0.82
+PROGRESS dev-qwen-shard00of01 39 / 100 live_multiple_46-18-1 python AR seconds 0.89
+PROGRESS dev-qwen-shard00of01 40 / 100 live_multiple_46-18-1 json AR seconds 1.1
+PROGRESS dev-qwen-shard00of01 41 / 100 live_multiple_485-147-0 python AR seconds 1.57
+PROGRESS dev-qwen-shard00of01 42 / 100 live_multiple_485-147-0 json AR seconds 1.79
+PROGRESS dev-qwen-shard00of01 43 / 100 live_multiple_567-155-7 python AR seconds 1.28
+PROGRESS dev-qwen-shard00of01 44 / 100 live_multiple_567-155-7 json AR seconds 1.45
+PROGRESS dev-qwen-shard00of01 45 / 100 live_multiple_584-157-5 python AR seconds 0.9
+PROGRESS dev-qwen-shard00of01 46 / 100 live_multiple_584-157-5 json AR seconds 0.98
+PROGRESS dev-qwen-shard00of01 47 / 100 live_multiple_61-23-0 python AR seconds 0.63
+PROGRESS dev-qwen-shard00of01 48 / 100 live_multiple_61-23-0 json AR seconds 0.65
+PROGRESS dev-qwen-shard00of01 49 / 100 live_multiple_64-26-0 python AR seconds 1.52
+PROGRESS dev-qwen-shard00of01 50 / 100 live_multiple_64-26-0 json AR seconds 1.46
+PROGRESS dev-qwen-shard00of01 51 / 100 live_multiple_69-30-0 python AR seconds 1.38
+PROGRESS dev-qwen-shard00of01 52 / 100 live_multiple_69-30-0 json AR seconds 1.54
+PROGRESS dev-qwen-shard00of01 53 / 100 live_multiple_78-35-2 python AR seconds 0.5
+PROGRESS dev-qwen-shard00of01 54 / 100 live_multiple_78-35-2 json AR seconds 0.69
+PROGRESS dev-qwen-shard00of01 55 / 100 live_multiple_910-189-0 python AR seconds 0.38
+PROGRESS dev-qwen-shard00of01 56 / 100 live_multiple_910-189-0 json AR seconds 0.59
+PROGRESS dev-qwen-shard00of01 57 / 100 live_multiple_973-213-0 python AR seconds 0.63
+PROGRESS dev-qwen-shard00of01 58 / 100 live_multiple_973-213-0 json AR seconds 0.83
+PROGRESS dev-qwen-shard00of01 59 / 100 live_multiple_997-228-0 python AR seconds 0.8
+PROGRESS dev-qwen-shard00of01 60 / 100 live_multiple_997-228-0 json AR seconds 1.0
+PROGRESS dev-qwen-shard00of01 61 / 100 live_simple_101-60-0 python AR seconds 1.03
+PROGRESS dev-qwen-shard00of01 62 / 100 live_simple_101-60-0 json AR seconds 1.25
+PROGRESS dev-qwen-shard00of01 63 / 100 live_simple_103-61-1 python AR seconds 0.54
+PROGRESS dev-qwen-shard00of01 64 / 100 live_simple_103-61-1 json AR seconds 0.65
+PROGRESS dev-qwen-shard00of01 65 / 100 live_simple_106-63-0 python AR seconds 7.04
+PROGRESS dev-qwen-shard00of01 66 / 100 live_simple_106-63-0 json AR seconds 7.12
+PROGRESS dev-qwen-shard00of01 67 / 100 live_simple_113-69-0 python AR seconds 2.72
+PROGRESS dev-qwen-shard00of01 68 / 100 live_simple_113-69-0 json AR seconds 3.01
+PROGRESS dev-qwen-shard00of01 69 / 100 live_simple_135-88-0 python AR seconds 0.68
+PROGRESS dev-qwen-shard00of01 70 / 100 live_simple_135-88-0 json AR seconds 0.81
+PROGRESS dev-qwen-shard00of01 71 / 100 live_simple_174-100-0 python AR seconds 0.42
+PROGRESS dev-qwen-shard00of01 72 / 100 live_simple_174-100-0 json AR seconds 0.61
+PROGRESS dev-qwen-shard00of01 73 / 100 live_simple_235-124-0 python AR seconds 0.5
+PROGRESS dev-qwen-shard00of01 74 / 100 live_simple_235-124-0 json AR seconds 0.68
+PROGRESS dev-qwen-shard00of01 75 / 100 live_simple_247-129-0 python AR seconds 0.26
+PROGRESS dev-qwen-shard00of01 76 / 100 live_simple_247-129-0 json AR seconds 0.46
+PROGRESS dev-qwen-shard00of01 77 / 100 live_simple_26-6-0 python AR seconds 0.93
+PROGRESS dev-qwen-shard00of01 78 / 100 live_simple_26-6-0 json AR seconds 1.12
+PROGRESS dev-qwen-shard00of01 79 / 100 live_simple_50-22-0 python AR seconds 0.34
+PROGRESS dev-qwen-shard00of01 80 / 100 live_simple_50-22-0 json AR seconds 0.54
+PROGRESS dev-qwen-shard00of01 81 / 100 simple_python_111 python AR seconds 0.39
+PROGRESS dev-qwen-shard00of01 82 / 100 simple_python_111 json AR seconds 0.59
+PROGRESS dev-qwen-shard00of01 83 / 100 simple_python_149 python AR seconds 0.39
+PROGRESS dev-qwen-shard00of01 84 / 100 simple_python_149 json AR seconds 0.55
+PROGRESS dev-qwen-shard00of01 85 / 100 simple_python_178 python AR seconds 0.81
+PROGRESS dev-qwen-shard00of01 86 / 100 simple_python_178 json AR seconds 0.98
+PROGRESS dev-qwen-shard00of01 87 / 100 simple_python_191 python AR seconds 0.62
+PROGRESS dev-qwen-shard00of01 88 / 100 simple_python_191 json AR seconds 0.8
+PROGRESS dev-qwen-shard00of01 89 / 100 simple_python_322 python AR seconds 0.49
+PROGRESS dev-qwen-shard00of01 90 / 100 simple_python_322 json AR seconds 0.67
+PROGRESS dev-qwen-shard00of01 91 / 100 simple_python_332 python AR seconds 0.49
+PROGRESS dev-qwen-shard00of01 92 / 100 simple_python_332 json AR seconds 0.69
+PROGRESS dev-qwen-shard00of01 93 / 100 simple_python_360 python AR seconds 0.57
+PROGRESS dev-qwen-shard00of01 94 / 100 simple_python_360 json AR seconds 0.75
+PROGRESS dev-qwen-shard00of01 95 / 100 simple_python_364 python AR seconds 0.59
+PROGRESS dev-qwen-shard00of01 96 / 100 simple_python_364 json AR seconds 0.77
+PROGRESS dev-qwen-shard00of01 97 / 100 simple_python_383 python AR seconds 0.62
+PROGRESS dev-qwen-shard00of01 98 / 100 simple_python_383 json AR seconds 0.77
+PROGRESS dev-qwen-shard00of01 99 / 100 simple_python_85 python AR seconds 0.7
+PROGRESS dev-qwen-shard00of01 100 / 100 simple_python_85 json AR seconds 0.88
+FINISHED dev-qwen-shard00of01 100 / 100

@@ -1,0 +1,3 @@
+attempt 1: exit codes [('llada', 0, 0), ('llada', 1, 0), ('dream', 0, 0), ('dream', 1, 0)]; incomplete []
+MERGED /data/rbg/users/linrui/llada/results/phase1_5/traces/dev-llada.jsonl rows 10800 gpu {'NVIDIA A100-PCIE-40GB'}
+MERGED /data/rbg/users/linrui/llada/results/phase1_5/traces/dev-dream.jsonl rows 10800 gpu {'NVIDIA A100-PCIE-40GB'}

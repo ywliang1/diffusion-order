@@ -1,0 +1,32 @@
+{
+  "scope": "calibration-v1 development only",
+  "code_sha256": {
+    "dlm/canvas.py": "c3992cd49487357448f393b83f74a02027e47a7796058ea11f468d9b9110953f",
+    "dlm/decoder.py": "9469559b891b3a9b88a80bed27993a164906910a44aa6a12a2937d363d6d2e1d",
+    "dlm/models.py": "2ff3816c4c31e7a2d60afb44534376c7b25f04765146bac3c50f9fc11d34bce7",
+    "dlm/schedules.py": "e900f063046c888f48b751dc6c1ad2f3fb0f5772ad11910b226dabd06a7c5501",
+    "experiments/bfcl/final_stage/calibration/PROTOCOL.md": "a638d470d039a36dd7021bd07723611f565e4d108af84f77f77e50b9c2d848f7",
+    "experiments/bfcl/final_stage/calibration/analyze.py": "6e6e9a833e9e8c5e16b45db05abc30d39b3e4d9894771956a75e063285fc4b23",
+    "experiments/bfcl/final_stage/calibration/prepare.py": "b725a0b7898064154403f6973b07511fbed485eed09d3a55842d7f4471d8e251",
+    "experiments/bfcl/final_stage/calibration/run.py": "3d4578e1be26a9ee31d2edd903698883c96f921a8f0ce1690419dd42291bc617",
+    "experiments/bfcl/final_stage/calibration/run_gpu.sh": "96dce44a358e831f1cae8576fac0709bc394cd1f9ed2781376e24d4439c261be",
+    "experiments/bfcl/final_stage/stage1.py": "3b10954808381ff69465aa8babb50f6635b0aec1e80138eb85e3d1619d08a016",
+    "experiments/bfcl/final_stage/stage1_run.py": "2d24a9f95feda812ec2d866045dd947b34c88a4191c2b8462619baf95f6148d0",
+    "experiments/bfcl/inventory.py": "c5d38f6f1eaec429706df8a7d5bf65ec16220782492ee98f6e30bbd8be75ff66"
+  },
+  "data_sha256": {
+    "symbol_pool.json": "47007cf50444fac0a7f1bb61d0ec948e3b7e06cbfae4868a78d78307aec95000",
+    "sources.jsonl": "fd45be90d26d72fc835a8075da466a7b00f64e870639c5a279be2686bec0b0e2",
+    "items.jsonl": "24ee6332e312f0063f1048e52efc637c0fa54337f5397295726f169e43ccb8c4",
+    "schemas.json": "9e8f8e39cac2f3a6f59dc2e2854eeb7404893af02bea085df05d6fa21cda89ca",
+    "manifest.json": "970b0b63f2318e54f812b58e62286f2c8ea97474c39f1f0899fc8488dfb4a61a",
+    "simulator_validation.json": "40de526c2cb48c6941a4c2dd8aa4be8802381e282592dbd09fbfa350943be20e",
+    "token_audit.json": "7c8608ff11a10996b54af38b22018e0de1118692e493374639e41f97f1af99bd",
+    "source_provenance.json": "6c5864a6fa34faa2f29ed316737d7e93aecbadc520c8110c68c379136318892b"
+  },
+  "models": {
+    "llada": "08b83a6feb34df1a6011b80c3c00c7563e963b07",
+    "dream": "05334cb9faaf763692dcf9d8737c642be2b2a6ae"
+  },
+  "parent_pilot_freeze_sha256": "bfce7bcc4ffd465699faa30d3407b34f7a36cbe57e24a61f080e1368c4203856"
+}

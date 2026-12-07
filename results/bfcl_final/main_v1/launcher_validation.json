@@ -1,0 +1,65 @@
+{
+  "preflight_checks": [
+    {
+      "worker": 0,
+      "model": "llada",
+      "shard": 0,
+      "mocked_cuda": true,
+      "passed": true
+    },
+    {
+      "worker": 1,
+      "model": "llada",
+      "shard": 1,
+      "mocked_cuda": true,
+      "passed": true
+    },
+    {
+      "worker": 2,
+      "model": "llada",
+      "shard": 2,
+      "mocked_cuda": true,
+      "passed": true
+    },
+    {
+      "worker": 3,
+      "model": "llada",
+      "shard": 3,
+      "mocked_cuda": true,
+      "passed": true
+    },
+    {
+      "worker": 4,
+      "model": "dream",
+      "shard": 0,
+      "mocked_cuda": true,
+      "passed": true
+    },
+    {
+      "worker": 5,
+      "model": "dream",
+      "shard": 1,
+      "mocked_cuda": true,
+      "passed": true
+    },
+    {
+      "worker": 6,
+      "model": "dream",
+      "shard": 2,
+      "mocked_cuda": true,
+      "passed": true
+    },
+    {
+      "worker": 7,
+      "model": "dream",
+      "shard": 3,
+      "mocked_cuda": true,
+      "passed": true
+    }
+  ],
+  "real_gpu_execution": false,
+  "unit_tests": "18 targeted tests passed",
+  "source_partition": "100 sources / 2400 decodes per shard; every shard covers all 8 position strata",
+  "shell_syntax": "bash -n passed",
+  "worker_routing": "8-worker orchestration tested with stub interpreter in temporary directory"
+}

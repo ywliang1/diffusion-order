@@ -1,0 +1,33 @@
+{
+  "script_sha256": "8a822cedb80f0f0d54dff6762196a61a77de8b274582ae25bc0f7bd4cc1fdded",
+  "checks": [
+    {
+      "name": "success_on_selected_device",
+      "passed": true,
+      "mocked_cuda": true
+    },
+    {
+      "name": "unavailable_device",
+      "passed": true,
+      "mocked_cuda": true
+    },
+    {
+      "name": "wrong_gpu_family",
+      "passed": true,
+      "mocked_cuda": true
+    },
+    {
+      "name": "no_native_bf16",
+      "passed": true,
+      "mocked_cuda": true
+    },
+    {
+      "name": "changed_fixture_rejected",
+      "passed": true,
+      "mocked_cuda": true
+    }
+  ],
+  "real_gpu_execution": false,
+  "actual_host_preflight": "correctly rejected: CUDA unavailable",
+  "shell_syntax": "bash -n passed"
+}

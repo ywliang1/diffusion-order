@@ -1,0 +1,18 @@
+
+LAUNCH attempt 1 Tue Nov 17 22:13:59 2026 host rosetta15.csail.mit.edu
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:36<03:03, 36.65s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [01:27<03:00, 45.03s/it]Loading checkpoint shards:  50%|█████     | 3/6 [02:19<02:25, 48.39s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [03:11<01:39, 49.76s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [04:02<00:50, 50.25s/it]Loading checkpoint shards: 100%|██████████| 6/6 [04:29<00:00, 42.34s/it]Loading checkpoint shards: 100%|██████████| 6/6 [04:29<00:00, 44.98s/it]
+START shard 0/1 groups 900 todo 900 gpu 1 NVIDIA A100-PCIE-40GB
+PROGRESS 201 rows 22.6s
+PROGRESS 402 rows 42.9s
+PROGRESS 600 rows 62.9s
+PROGRESS 801 rows 83.2s
+PROGRESS 1002 rows 103.4s
+PROGRESS 1200 rows 124.4s
+PROGRESS 1401 rows 144.6s
+PROGRESS 1602 rows 164.7s
+PROGRESS 1800 rows 184.6s
+PROGRESS 2001 rows 208.9s
+PROGRESS 2202 rows 233.4s
+PROGRESS 2400 rows 257.4s
+PROGRESS 2601 rows 281.9s
+DONE shard 0 new 2700 seconds 293.9 peak_GB 16.28

@@ -1,0 +1,21 @@
+{
+  "parent_freeze_sha256": "e19a095d3c2e86df09a2417869311da23424969b4df8ba292de5be48c070657c",
+  "reserved_packet_sha256": "9834791887842326e5fe71960d87f87f972a66504987812185b1525641e0ab3b",
+  "packet_byte_identical_to_reservation": true,
+  "source_groups": 200,
+  "dev_overlap": 0,
+  "category_counts": {
+    "simple_python": 50,
+    "live_simple": 50,
+    "live_multiple": 100
+  },
+  "decoder_byte_identical": true,
+  "runner_helpers_ast_identical": {
+    "ar_decode": true,
+    "load_bundle": true,
+    "preflight": true,
+    "atomic_state": true
+  },
+  "scoring": "unchanged native_v2.score.score_text",
+  "test_answers_inspected_for_design": false
+}

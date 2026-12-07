@@ -1,0 +1,1280 @@
+{
+  "seed": 1299201,
+  "quotas": {
+    "dev": [
+      10,
+      10,
+      30
+    ],
+    "test": [
+      50,
+      50,
+      100
+    ]
+  },
+  "selection": "one uniformly chosen native question per selected source component; all component variants reserved from other splits",
+  "ids": {
+    "dev": [
+      {
+        "id": "live_multiple_1012-241-0",
+        "category": "live_multiple",
+        "source_group": "source-fe37a180ede7bf8a7c6b"
+      },
+      {
+        "id": "live_multiple_1014-243-0",
+        "category": "live_multiple",
+        "source_group": "source-c2964aa5b4828592da46"
+      },
+      {
+        "id": "live_multiple_1041-268-0",
+        "category": "live_multiple",
+        "source_group": "source-54afabe5fedb55669766"
+      },
+      {
+        "id": "live_multiple_1048-275-0",
+        "category": "live_multiple",
+        "source_group": "source-f76a87de75458b090d36"
+      },
+      {
+        "id": "live_multiple_127-49-0",
+        "category": "live_multiple",
+        "source_group": "source-17d127d17535d4d52f6b"
+      },
+      {
+        "id": "live_multiple_140-54-0",
+        "category": "live_multiple",
+        "source_group": "source-5cb3791650118f3d0943"
+      },
+      {
+        "id": "live_multiple_157-60-0",
+        "category": "live_multiple",
+        "source_group": "source-ec3e3d46e21f7f7f92c1"
+      },
+      {
+        "id": "live_multiple_170-70-0",
+        "category": "live_multiple",
+        "source_group": "source-bbd0f87f1b810774a20f"
+      },
+      {
+        "id": "live_multiple_182-77-0",
+        "category": "live_multiple",
+        "source_group": "source-6508436e3835ccb4b95b"
+      },
+      {
+        "id": "live_multiple_185-80-0",
+        "category": "live_multiple",
+        "source_group": "source-c877b9eb01dfb0dd1bb9"
+      },
+      {
+        "id": "live_multiple_191-85-0",
+        "category": "live_multiple",
+        "source_group": "source-98e6a90857c9c6d3e8c0"
+      },
+      {
+        "id": "live_multiple_216-92-0",
+        "category": "live_multiple",
+        "source_group": "source-37006dada854262e7b6f"
+      },
+      {
+        "id": "live_multiple_23-5-0",
+        "category": "live_multiple",
+        "source_group": "source-4393927ec9f7a80a1434"
+      },
+      {
+        "id": "live_multiple_243-107-4",
+        "category": "live_multiple",
+        "source_group": "source-699093b3672460533c37"
+      },
+      {
+        "id": "live_multiple_244-108-0",
+        "category": "live_multiple",
+        "source_group": "source-efe059173d1f719394e3"
+      },
+      {
+        "id": "live_multiple_247-111-0",
+        "category": "live_multiple",
+        "source_group": "source-fce88bb12dc82a9939c6"
+      },
+      {
+        "id": "live_multiple_256-120-0",
+        "category": "live_multiple",
+        "source_group": "source-84f604918631aa3ec78b"
+      },
+      {
+        "id": "live_multiple_29-9-0",
+        "category": "live_multiple",
+        "source_group": "source-beba336666e8f079002f"
+      },
+      {
+        "id": "live_multiple_376-135-0",
+        "category": "live_multiple",
+        "source_group": "source-bc58f2710d72beb3e82c"
+      },
+      {
+        "id": "live_multiple_46-18-1",
+        "category": "live_multiple",
+        "source_group": "source-75ac9f5dac150253b118"
+      },
+      {
+        "id": "live_multiple_485-147-0",
+        "category": "live_multiple",
+        "source_group": "source-4799c7e3ae3124c9ad16"
+      },
+      {
+        "id": "live_multiple_567-155-7",
+        "category": "live_multiple",
+        "source_group": "source-13e4d84e48e9909e572c"
+      },
+      {
+        "id": "live_multiple_584-157-5",
+        "category": "live_multiple",
+        "source_group": "source-6818e471f537a7c5a51f"
+      },
+      {
+        "id": "live_multiple_61-23-0",
+        "category": "live_multiple",
+        "source_group": "source-ddb715c2eb6f8a3247de"
+      },
+      {
+        "id": "live_multiple_64-26-0",
+        "category": "live_multiple",
+        "source_group": "source-bb4f7da26371d68fc5ef"
+      },
+      {
+        "id": "live_multiple_69-30-0",
+        "category": "live_multiple",
+        "source_group": "source-9104ed25554fec984534"
+      },
+      {
+        "id": "live_multiple_78-35-2",
+        "category": "live_multiple",
+        "source_group": "source-ac37f61aa84e9aa88e47"
+      },
+      {
+        "id": "live_multiple_910-189-0",
+        "category": "live_multiple",
+        "source_group": "source-cecf1a04953a2086b5bb"
+      },
+      {
+        "id": "live_multiple_973-213-0",
+        "category": "live_multiple",
+        "source_group": "source-d05227e80cd8f5cd7a01"
+      },
+      {
+        "id": "live_multiple_997-228-0",
+        "category": "live_multiple",
+        "source_group": "source-934b3274c6dc8a061fa2"
+      },
+      {
+        "id": "live_simple_101-60-0",
+        "category": "live_simple",
+        "source_group": "source-dfc27988ef5d56930883"
+      },
+      {
+        "id": "live_simple_103-61-1",
+        "category": "live_simple",
+        "source_group": "source-c1432ba66c18cc37d163"
+      },
+      {
+        "id": "live_simple_106-63-0",
+        "category": "live_simple",
+        "source_group": "source-e9bc4e8f5ebc3e69b762"
+      },
+      {
+        "id": "live_simple_113-69-0",
+        "category": "live_simple",
+        "source_group": "source-5b4a3beedb906ee2fe6d"
+      },
+      {
+        "id": "live_simple_135-88-0",
+        "category": "live_simple",
+        "source_group": "source-a7e4eb3c51854d6039a8"
+      },
+      {
+        "id": "live_simple_174-100-0",
+        "category": "live_simple",
+        "source_group": "source-0ad5cb6bca3e518d5669"
+      },
+      {
+        "id": "live_simple_235-124-0",
+        "category": "live_simple",
+        "source_group": "source-b4583e6bb4401d320620"
+      },
+      {
+        "id": "live_simple_247-129-0",
+        "category": "live_simple",
+        "source_group": "source-ece5ca8fa82337d7f3b9"
+      },
+      {
+        "id": "live_simple_26-6-0",
+        "category": "live_simple",
+        "source_group": "source-b15b984429f3cade936f"
+      },
+      {
+        "id": "live_simple_50-22-0",
+        "category": "live_simple",
+        "source_group": "source-d08ffc632024a576b838"
+      },
+      {
+        "id": "simple_python_111",
+        "category": "simple_python",
+        "source_group": "source-bd777e2169e152989870"
+      },
+      {
+        "id": "simple_python_149",
+        "category": "simple_python",
+        "source_group": "source-1d33efe650652e3dbf01"
+      },
+      {
+        "id": "simple_python_178",
+        "category": "simple_python",
+        "source_group": "source-63576dc069da93b998f3"
+      },
+      {
+        "id": "simple_python_191",
+        "category": "simple_python",
+        "source_group": "source-5eaf4bdd82d926cf3945"
+      },
+      {
+        "id": "simple_python_322",
+        "category": "simple_python",
+        "source_group": "source-e5e8041925e268bc2524"
+      },
+      {
+        "id": "simple_python_332",
+        "category": "simple_python",
+        "source_group": "source-7378364e3c28d7d5dbf4"
+      },
+      {
+        "id": "simple_python_360",
+        "category": "simple_python",
+        "source_group": "source-ce560107fd996995b509"
+      },
+      {
+        "id": "simple_python_364",
+        "category": "simple_python",
+        "source_group": "source-a4ae43e2a070cb324dc8"
+      },
+      {
+        "id": "simple_python_383",
+        "category": "simple_python",
+        "source_group": "source-49313a94a8c35a326d49"
+      },
+      {
+        "id": "simple_python_85",
+        "category": "simple_python",
+        "source_group": "source-bf872e2029aa51f490d3"
+      }
+    ],
+    "test": [
+      {
+        "id": "live_multiple_0-0-0",
+        "category": "live_multiple",
+        "source_group": "source-602283a753d647ca60fe"
+      },
+      {
+        "id": "live_multiple_1000-231-0",
+        "category": "live_multiple",
+        "source_group": "source-15ab2c7e3c33c97bd359"
+      },
+      {
+        "id": "live_multiple_1001-232-0",
+        "category": "live_multiple",
+        "source_group": "source-51da05ab32afddf7699b"
+      },
+      {
+        "id": "live_multiple_1004-233-0",
+        "category": "live_multiple",
+        "source_group": "source-5b82dd08f408fb04cc2e"
+      },
+      {
+        "id": "live_multiple_1008-237-0",
+        "category": "live_multiple",
+        "source_group": "source-b0f4b38e6d2cb2434b7d"
+      },
+      {
+        "id": "live_multiple_1009-238-0",
+        "category": "live_multiple",
+        "source_group": "source-20f5beafab11ad726f72"
+      },
+      {
+        "id": "live_multiple_1010-239-0",
+        "category": "live_multiple",
+        "source_group": "source-d14780f1ac9cb1d71fb8"
+      },
+      {
+        "id": "live_multiple_1015-244-0",
+        "category": "live_multiple",
+        "source_group": "source-38350019edbfb200ed4e"
+      },
+      {
+        "id": "live_multiple_1017-246-0",
+        "category": "live_multiple",
+        "source_group": "source-a86c33f25639f07229d9"
+      },
+      {
+        "id": "live_multiple_1022-251-0",
+        "category": "live_multiple",
+        "source_group": "source-63455aaa5464b930fda0"
+      },
+      {
+        "id": "live_multiple_1023-252-0",
+        "category": "live_multiple",
+        "source_group": "source-eb0167621c5ece75d30d"
+      },
+      {
+        "id": "live_multiple_1024-253-0",
+        "category": "live_multiple",
+        "source_group": "source-06293832badb01cc3d42"
+      },
+      {
+        "id": "live_multiple_1029-257-0",
+        "category": "live_multiple",
+        "source_group": "source-050183dac34ba04a0e41"
+      },
+      {
+        "id": "live_multiple_1032-260-0",
+        "category": "live_multiple",
+        "source_group": "source-009e2f11fa8a57ebaeef"
+      },
+      {
+        "id": "live_multiple_1033-261-0",
+        "category": "live_multiple",
+        "source_group": "source-00dbe2d35938936d3f33"
+      },
+      {
+        "id": "live_multiple_1037-264-0",
+        "category": "live_multiple",
+        "source_group": "source-471e57993d19893945ce"
+      },
+      {
+        "id": "live_multiple_1039-266-0",
+        "category": "live_multiple",
+        "source_group": "source-af03ed0194bef2c43d44"
+      },
+      {
+        "id": "live_multiple_104-43-2",
+        "category": "live_multiple",
+        "source_group": "source-e98415a25cca4fed0543"
+      },
+      {
+        "id": "live_multiple_1049-276-0",
+        "category": "live_multiple",
+        "source_group": "source-e132f2e94bc2bab06815"
+      },
+      {
+        "id": "live_multiple_1050-277-0",
+        "category": "live_multiple",
+        "source_group": "source-09ca485485c01fdc351b"
+      },
+      {
+        "id": "live_multiple_1051-278-0",
+        "category": "live_multiple",
+        "source_group": "source-ea9a580cead3830290e5"
+      },
+      {
+        "id": "live_multiple_122-46-1",
+        "category": "live_multiple",
+        "source_group": "source-fd15b935de68c6ed74ed"
+      },
+      {
+        "id": "live_multiple_135-51-1",
+        "category": "live_multiple",
+        "source_group": "source-e294909ca126f8c4fc99"
+      },
+      {
+        "id": "live_multiple_136-52-0",
+        "category": "live_multiple",
+        "source_group": "source-ae1c580e54d8fce8ef2e"
+      },
+      {
+        "id": "live_multiple_139-53-1",
+        "category": "live_multiple",
+        "source_group": "source-1b922cf46f88d8b994ba"
+      },
+      {
+        "id": "live_multiple_143-55-1",
+        "category": "live_multiple",
+        "source_group": "source-095f985acf5f379bbd93"
+      },
+      {
+        "id": "live_multiple_144-56-0",
+        "category": "live_multiple",
+        "source_group": "source-701b1df9a70d2ab0b7fa"
+      },
+      {
+        "id": "live_multiple_145-57-0",
+        "category": "live_multiple",
+        "source_group": "source-9da0bdccceea2541cc0d"
+      },
+      {
+        "id": "live_multiple_158-61-0",
+        "category": "live_multiple",
+        "source_group": "source-05fbecebe2f8e7333aca"
+      },
+      {
+        "id": "live_multiple_161-63-0",
+        "category": "live_multiple",
+        "source_group": "source-269b1d6fc4176e6d5dab"
+      },
+      {
+        "id": "live_multiple_163-64-0",
+        "category": "live_multiple",
+        "source_group": "source-f343959cc904a056ead9"
+      },
+      {
+        "id": "live_multiple_164-65-0",
+        "category": "live_multiple",
+        "source_group": "source-9a182201151a7df01249"
+      },
+      {
+        "id": "live_multiple_166-66-0",
+        "category": "live_multiple",
+        "source_group": "source-b7d009406b6b94926eff"
+      },
+      {
+        "id": "live_multiple_167-67-0",
+        "category": "live_multiple",
+        "source_group": "source-6cef680272d755a4104f"
+      },
+      {
+        "id": "live_multiple_172-71-1",
+        "category": "live_multiple",
+        "source_group": "source-9641da8da796ab28621a"
+      },
+      {
+        "id": "live_multiple_183-78-0",
+        "category": "live_multiple",
+        "source_group": "source-4ecf53b4b4b9f659d6f9"
+      },
+      {
+        "id": "live_multiple_186-81-0",
+        "category": "live_multiple",
+        "source_group": "source-72b1d81c81858175d2ea"
+      },
+      {
+        "id": "live_multiple_187-82-0",
+        "category": "live_multiple",
+        "source_group": "source-81eea71bbe742ff66bfb"
+      },
+      {
+        "id": "live_multiple_194-87-1",
+        "category": "live_multiple",
+        "source_group": "source-e63c55a2608a5feb19a6"
+      },
+      {
+        "id": "live_multiple_197-89-0",
+        "category": "live_multiple",
+        "source_group": "source-01ccbe8c9abae1c82093"
+      },
+      {
+        "id": "live_multiple_2-1-0",
+        "category": "live_multiple",
+        "source_group": "source-dcff9b210d9dcee6ca57"
+      },
+      {
+        "id": "live_multiple_225-99-0",
+        "category": "live_multiple",
+        "source_group": "source-2d50a2135cbe784947d4"
+      },
+      {
+        "id": "live_multiple_227-101-0",
+        "category": "live_multiple",
+        "source_group": "source-b551e1d2af73870c075c"
+      },
+      {
+        "id": "live_multiple_228-102-0",
+        "category": "live_multiple",
+        "source_group": "source-7440d1e002290b2e2ad8"
+      },
+      {
+        "id": "live_multiple_229-103-0",
+        "category": "live_multiple",
+        "source_group": "source-8ca06d40bf09a05a9255"
+      },
+      {
+        "id": "live_multiple_231-104-0",
+        "category": "live_multiple",
+        "source_group": "source-147256700515d8c477ba"
+      },
+      {
+        "id": "live_multiple_246-110-0",
+        "category": "live_multiple",
+        "source_group": "source-a4eb6ae8c2c4dca7d231"
+      },
+      {
+        "id": "live_multiple_249-113-0",
+        "category": "live_multiple",
+        "source_group": "source-bc0e6543a9d77246390e"
+      },
+      {
+        "id": "live_multiple_252-116-0",
+        "category": "live_multiple",
+        "source_group": "source-d33545ee62cb3acf0367"
+      },
+      {
+        "id": "live_multiple_257-121-0",
+        "category": "live_multiple",
+        "source_group": "source-ab42a0cc1b4c65138aed"
+      },
+      {
+        "id": "live_multiple_259-123-0",
+        "category": "live_multiple",
+        "source_group": "source-e990ee957fb42bb505fa"
+      },
+      {
+        "id": "live_multiple_27-7-0",
+        "category": "live_multiple",
+        "source_group": "source-d6d912bd287562bf7da2"
+      },
+      {
+        "id": "live_multiple_278-128-1",
+        "category": "live_multiple",
+        "source_group": "source-feb7b16bf965de00e2af"
+      },
+      {
+        "id": "live_multiple_28-8-0",
+        "category": "live_multiple",
+        "source_group": "source-b7abf3de0b658145de60"
+      },
+      {
+        "id": "live_multiple_286-129-1",
+        "category": "live_multiple",
+        "source_group": "source-19f49f34294de0fdafab"
+      },
+      {
+        "id": "live_multiple_292-130-1",
+        "category": "live_multiple",
+        "source_group": "source-0b9d4a1962375b644992"
+      },
+      {
+        "id": "live_multiple_34-11-0",
+        "category": "live_multiple",
+        "source_group": "source-143a063806ee801e2625"
+      },
+      {
+        "id": "live_multiple_37-13-0",
+        "category": "live_multiple",
+        "source_group": "source-6877d782c6ecddb5439b"
+      },
+      {
+        "id": "live_multiple_394-138-2",
+        "category": "live_multiple",
+        "source_group": "source-e365ffd7753f31decc99"
+      },
+      {
+        "id": "live_multiple_409-140-5",
+        "category": "live_multiple",
+        "source_group": "source-1c27c60254078481f733"
+      },
+      {
+        "id": "live_multiple_49-19-0",
+        "category": "live_multiple",
+        "source_group": "source-0a5a940929379d3b61d2"
+      },
+      {
+        "id": "live_multiple_50-20-0",
+        "category": "live_multiple",
+        "source_group": "source-a8c01f88f6839fb26a34"
+      },
+      {
+        "id": "live_multiple_559-154-5",
+        "category": "live_multiple",
+        "source_group": "source-165e084424d045f82836"
+      },
+      {
+        "id": "live_multiple_574-156-0",
+        "category": "live_multiple",
+        "source_group": "source-3e200e2887db5f41c397"
+      },
+      {
+        "id": "live_multiple_616-159-9",
+        "category": "live_multiple",
+        "source_group": "source-42103829ea43a52dd3ad"
+      },
+      {
+        "id": "live_multiple_631-160-11",
+        "category": "live_multiple",
+        "source_group": "source-edb734cd0e2101938798"
+      },
+      {
+        "id": "live_multiple_648-161-16",
+        "category": "live_multiple",
+        "source_group": "source-156867ae2a0f1fbc54d2"
+      },
+      {
+        "id": "live_multiple_66-27-0",
+        "category": "live_multiple",
+        "source_group": "source-d9dcd5e48bf3e33609ea"
+      },
+      {
+        "id": "live_multiple_7-3-2",
+        "category": "live_multiple",
+        "source_group": "source-b137f5879162105b5dbc"
+      },
+      {
+        "id": "live_multiple_71-31-0",
+        "category": "live_multiple",
+        "source_group": "source-9149f8a2d0128372cee6"
+      },
+      {
+        "id": "live_multiple_710-164-26",
+        "category": "live_multiple",
+        "source_group": "source-84cbdcd3dad913aaa2e9"
+      },
+      {
+        "id": "live_multiple_719-165-6",
+        "category": "live_multiple",
+        "source_group": "source-da4ce58951e42e1be142"
+      },
+      {
+        "id": "live_multiple_72-32-0",
+        "category": "live_multiple",
+        "source_group": "source-5f5a9ddb7c0ed32668b3"
+      },
+      {
+        "id": "live_multiple_73-33-0",
+        "category": "live_multiple",
+        "source_group": "source-1c4286328632534d9a56"
+      },
+      {
+        "id": "live_multiple_735-167-6",
+        "category": "live_multiple",
+        "source_group": "source-5f2960e5d0d00e3302a8"
+      },
+      {
+        "id": "live_multiple_766-170-4",
+        "category": "live_multiple",
+        "source_group": "source-2bd9e1c4cab51faac6b7"
+      },
+      {
+        "id": "live_multiple_771-171-4",
+        "category": "live_multiple",
+        "source_group": "source-f813425ddfdf3cbca693"
+      },
+      {
+        "id": "live_multiple_784-173-6",
+        "category": "live_multiple",
+        "source_group": "source-5c0d0be137956d01b02a"
+      },
+      {
+        "id": "live_multiple_788-174-2",
+        "category": "live_multiple",
+        "source_group": "source-9ad6a25da86559aae608"
+      },
+      {
+        "id": "live_multiple_803-175-9",
+        "category": "live_multiple",
+        "source_group": "source-bed135c6530224faa024"
+      },
+      {
+        "id": "live_multiple_81-36-2",
+        "category": "live_multiple",
+        "source_group": "source-655ad5f1b0a6bf9fa475"
+      },
+      {
+        "id": "live_multiple_820-177-3",
+        "category": "live_multiple",
+        "source_group": "source-b304413ed7886a9e65f9"
+      },
+      {
+        "id": "live_multiple_908-187-0",
+        "category": "live_multiple",
+        "source_group": "source-ba0a180fc5852ee36e4d"
+      },
+      {
+        "id": "live_multiple_909-188-0",
+        "category": "live_multiple",
+        "source_group": "source-f369c78326b8d7cedc40"
+      },
+      {
+        "id": "live_multiple_935-192-0",
+        "category": "live_multiple",
+        "source_group": "source-48c2c8333b3abce871c7"
+      },
+      {
+        "id": "live_multiple_937-193-0",
+        "category": "live_multiple",
+        "source_group": "source-eb503df0bdee9e5960c1"
+      },
+      {
+        "id": "live_multiple_940-194-2",
+        "category": "live_multiple",
+        "source_group": "source-e45c454766e94385c47d"
+      },
+      {
+        "id": "live_multiple_948-198-0",
+        "category": "live_multiple",
+        "source_group": "source-1d74dbd34912fdcbb701"
+      },
+      {
+        "id": "live_multiple_951-200-0",
+        "category": "live_multiple",
+        "source_group": "source-e7edf81ada8fdc510d75"
+      },
+      {
+        "id": "live_multiple_953-201-1",
+        "category": "live_multiple",
+        "source_group": "source-99c9450cce010b66cff8"
+      },
+      {
+        "id": "live_multiple_963-206-0",
+        "category": "live_multiple",
+        "source_group": "source-fd206c55bc0f4538aff1"
+      },
+      {
+        "id": "live_multiple_966-208-0",
+        "category": "live_multiple",
+        "source_group": "source-81b64d2ba6776036e6e1"
+      },
+      {
+        "id": "live_multiple_969-210-1",
+        "category": "live_multiple",
+        "source_group": "source-b170ddb846f5bc90f478"
+      },
+      {
+        "id": "live_multiple_970-211-0",
+        "category": "live_multiple",
+        "source_group": "source-017b7657951606a81571"
+      },
+      {
+        "id": "live_multiple_971-212-0",
+        "category": "live_multiple",
+        "source_group": "source-8e508c6c28c51fbc34e5"
+      },
+      {
+        "id": "live_multiple_974-214-0",
+        "category": "live_multiple",
+        "source_group": "source-373c2507591297029db5"
+      },
+      {
+        "id": "live_multiple_987-218-0",
+        "category": "live_multiple",
+        "source_group": "source-4ba3611e384f8bcd4a2d"
+      },
+      {
+        "id": "live_multiple_989-220-0",
+        "category": "live_multiple",
+        "source_group": "source-69216d357659e703004e"
+      },
+      {
+        "id": "live_multiple_994-225-0",
+        "category": "live_multiple",
+        "source_group": "source-b67dbed986924551311c"
+      },
+      {
+        "id": "live_multiple_998-229-0",
+        "category": "live_multiple",
+        "source_group": "source-7d528e678a2a548e8f63"
+      },
+      {
+        "id": "live_simple_0-0-0",
+        "category": "live_simple",
+        "source_group": "source-6a6d6f6d6de0499919c2"
+      },
+      {
+        "id": "live_simple_1-1-0",
+        "category": "live_simple",
+        "source_group": "source-c97bbb89b1d88342cbca"
+      },
+      {
+        "id": "live_simple_105-62-0",
+        "category": "live_simple",
+        "source_group": "source-9c1922b8922d36706394"
+      },
+      {
+        "id": "live_simple_108-65-0",
+        "category": "live_simple",
+        "source_group": "source-af2f5ab3e0ccbed5d8d1"
+      },
+      {
+        "id": "live_simple_112-68-0",
+        "category": "live_simple",
+        "source_group": "source-23d19fc1e92d24e2c60f"
+      },
+      {
+        "id": "live_simple_117-73-0",
+        "category": "live_simple",
+        "source_group": "source-e27b5efeb60548e09119"
+      },
+      {
+        "id": "live_simple_118-74-0",
+        "category": "live_simple",
+        "source_group": "source-b9ebba3325aa17237f5a"
+      },
+      {
+        "id": "live_simple_120-76-0",
+        "category": "live_simple",
+        "source_group": "source-45386f9a78f81ac40157"
+      },
+      {
+        "id": "live_simple_122-78-0",
+        "category": "live_simple",
+        "source_group": "source-59644a52742e22bc34e7"
+      },
+      {
+        "id": "live_simple_124-80-0",
+        "category": "live_simple",
+        "source_group": "source-623be9827ab874ec903e"
+      },
+      {
+        "id": "live_simple_126-82-0",
+        "category": "live_simple",
+        "source_group": "source-065e057c279034f26d1f"
+      },
+      {
+        "id": "live_simple_133-86-0",
+        "category": "live_simple",
+        "source_group": "source-f7c1523dcc1fb04589ba"
+      },
+      {
+        "id": "live_simple_136-89-0",
+        "category": "live_simple",
+        "source_group": "source-1fcb25241df21768c759"
+      },
+      {
+        "id": "live_simple_137-90-0",
+        "category": "live_simple",
+        "source_group": "source-f68d1088946c11a94797"
+      },
+      {
+        "id": "live_simple_140-93-0",
+        "category": "live_simple",
+        "source_group": "source-a0e2bf9785ef0938ee42"
+      },
+      {
+        "id": "live_simple_165-98-0",
+        "category": "live_simple",
+        "source_group": "source-48ef29c12a0f7dbed0d1"
+      },
+      {
+        "id": "live_simple_175-101-0",
+        "category": "live_simple",
+        "source_group": "source-1683d4df0791bb84c375"
+      },
+      {
+        "id": "live_simple_178-103-1",
+        "category": "live_simple",
+        "source_group": "source-a5cc9cf5bb8cef2d5413"
+      },
+      {
+        "id": "live_simple_179-104-0",
+        "category": "live_simple",
+        "source_group": "source-3d7efaa00b2b4354099d"
+      },
+      {
+        "id": "live_simple_182-107-0",
+        "category": "live_simple",
+        "source_group": "source-d2d1ab73a4262cfe6876"
+      },
+      {
+        "id": "live_simple_184-109-0",
+        "category": "live_simple",
+        "source_group": "source-348e043dd82e5553bbb9"
+      },
+      {
+        "id": "live_simple_185-110-0",
+        "category": "live_simple",
+        "source_group": "source-144c3902895b0b7adf87"
+      },
+      {
+        "id": "live_simple_186-111-0",
+        "category": "live_simple",
+        "source_group": "source-a4c76af827258e44ab10"
+      },
+      {
+        "id": "live_simple_189-114-0",
+        "category": "live_simple",
+        "source_group": "source-0649f810af7c3026b854"
+      },
+      {
+        "id": "live_simple_190-115-0",
+        "category": "live_simple",
+        "source_group": "source-d4063a22c474ed2096dc"
+      },
+      {
+        "id": "live_simple_230-121-0",
+        "category": "live_simple",
+        "source_group": "source-5f073200a44ce2e105ef"
+      },
+      {
+        "id": "live_simple_244-126-2",
+        "category": "live_simple",
+        "source_group": "source-fe00ee9e8e13802010b1"
+      },
+      {
+        "id": "live_simple_248-130-0",
+        "category": "live_simple",
+        "source_group": "source-d07ac027f7ee300689fe"
+      },
+      {
+        "id": "live_simple_250-132-0",
+        "category": "live_simple",
+        "source_group": "source-d79f899e561b6785ff0f"
+      },
+      {
+        "id": "live_simple_252-134-0",
+        "category": "live_simple",
+        "source_group": "source-6aad4e00910804521986"
+      },
+      {
+        "id": "live_simple_256-137-0",
+        "category": "live_simple",
+        "source_group": "source-1ae7da80d0bc0cbccb40"
+      },
+      {
+        "id": "live_simple_3-2-1",
+        "category": "live_simple",
+        "source_group": "source-ca71f75d890d2474f42f"
+      },
+      {
+        "id": "live_simple_31-8-1",
+        "category": "live_simple",
+        "source_group": "source-4cd9c5ef633ed7eca6cb"
+      },
+      {
+        "id": "live_simple_32-9-0",
+        "category": "live_simple",
+        "source_group": "source-8f58fdf2a6c2ca5e0281"
+      },
+      {
+        "id": "live_simple_34-11-0",
+        "category": "live_simple",
+        "source_group": "source-b7dba2fc602d9e2da0dc"
+      },
+      {
+        "id": "live_simple_38-15-0",
+        "category": "live_simple",
+        "source_group": "source-4f5aacba0f702f42a7b4"
+      },
+      {
+        "id": "live_simple_46-19-0",
+        "category": "live_simple",
+        "source_group": "source-9fb4bd13bbcf5160f018"
+      },
+      {
+        "id": "live_simple_53-24-0",
+        "category": "live_simple",
+        "source_group": "source-2bece8b98b9f74f9f891"
+      },
+      {
+        "id": "live_simple_58-27-0",
+        "category": "live_simple",
+        "source_group": "source-77636db2dd0abf417c2b"
+      },
+      {
+        "id": "live_simple_59-28-0",
+        "category": "live_simple",
+        "source_group": "source-da08fe460994854ecd2f"
+      },
+      {
+        "id": "live_simple_68-32-0",
+        "category": "live_simple",
+        "source_group": "source-1381464aefd0871cb1d9"
+      },
+      {
+        "id": "live_simple_71-35-0",
+        "category": "live_simple",
+        "source_group": "source-040567eeae0d70095fe3"
+      },
+      {
+        "id": "live_simple_83-44-0",
+        "category": "live_simple",
+        "source_group": "source-3b2533dbc52e868c028a"
+      },
+      {
+        "id": "live_simple_85-46-0",
+        "category": "live_simple",
+        "source_group": "source-36d62e63f2aeadcf3380"
+      },
+      {
+        "id": "live_simple_87-48-0",
+        "category": "live_simple",
+        "source_group": "source-9183746fe9822a11ce8f"
+      },
+      {
+        "id": "live_simple_89-50-0",
+        "category": "live_simple",
+        "source_group": "source-036cec913157db5c0438"
+      },
+      {
+        "id": "live_simple_90-51-0",
+        "category": "live_simple",
+        "source_group": "source-575a342b0ecdd0097034"
+      },
+      {
+        "id": "live_simple_93-54-0",
+        "category": "live_simple",
+        "source_group": "source-7be5967a0fd1c4c174a0"
+      },
+      {
+        "id": "live_simple_94-55-0",
+        "category": "live_simple",
+        "source_group": "source-7f6cd16f77eed993b609"
+      },
+      {
+        "id": "live_simple_95-56-0",
+        "category": "live_simple",
+        "source_group": "source-005c167d3ca95c5a6c45"
+      },
+      {
+        "id": "simple_python_103",
+        "category": "simple_python",
+        "source_group": "source-e1462c817666e0f5997d"
+      },
+      {
+        "id": "simple_python_127",
+        "category": "simple_python",
+        "source_group": "source-459dfdfcd6b8e1a04d74"
+      },
+      {
+        "id": "simple_python_13",
+        "category": "simple_python",
+        "source_group": "source-06707b3a1b5b02ae2859"
+      },
+      {
+        "id": "simple_python_135",
+        "category": "simple_python",
+        "source_group": "source-8138959d254b93a27b9d"
+      },
+      {
+        "id": "simple_python_142",
+        "category": "simple_python",
+        "source_group": "source-73da246636aac0032c05"
+      },
+      {
+        "id": "simple_python_151",
+        "category": "simple_python",
+        "source_group": "source-6d50b3cd723c553bbf6d"
+      },
+      {
+        "id": "simple_python_173",
+        "category": "simple_python",
+        "source_group": "source-f2cf3da4b17407532d04"
+      },
+      {
+        "id": "simple_python_18",
+        "category": "simple_python",
+        "source_group": "source-517280ab0de41446e8f2"
+      },
+      {
+        "id": "simple_python_185",
+        "category": "simple_python",
+        "source_group": "source-1a3702e7f4344f1f99b6"
+      },
+      {
+        "id": "simple_python_201",
+        "category": "simple_python",
+        "source_group": "source-486cb05dc767caf03a4f"
+      },
+      {
+        "id": "simple_python_202",
+        "category": "simple_python",
+        "source_group": "source-663b4ecf933e0b885951"
+      },
+      {
+        "id": "simple_python_205",
+        "category": "simple_python",
+        "source_group": "source-3c85275a8088c13fa4b7"
+      },
+      {
+        "id": "simple_python_219",
+        "category": "simple_python",
+        "source_group": "source-2d28259446889111896e"
+      },
+      {
+        "id": "simple_python_23",
+        "category": "simple_python",
+        "source_group": "source-79fafaa9d9190e47f362"
+      },
+      {
+        "id": "simple_python_232",
+        "category": "simple_python",
+        "source_group": "source-ba423f5664e51ef77bec"
+      },
+      {
+        "id": "simple_python_233",
+        "category": "simple_python",
+        "source_group": "source-f0bfb4e12753601c97f8"
+      },
+      {
+        "id": "simple_python_253",
+        "category": "simple_python",
+        "source_group": "source-fb19b710509208a2f5dc"
+      },
+      {
+        "id": "simple_python_258",
+        "category": "simple_python",
+        "source_group": "source-c9e69be8961f5ae770d5"
+      },
+      {
+        "id": "simple_python_26",
+        "category": "simple_python",
+        "source_group": "source-34322e8536b005928421"
+      },
+      {
+        "id": "simple_python_274",
+        "category": "simple_python",
+        "source_group": "source-d02300094750f0281511"
+      },
+      {
+        "id": "simple_python_277",
+        "category": "simple_python",
+        "source_group": "source-6d37c9058aa21476e1ee"
+      },
+      {
+        "id": "simple_python_284",
+        "category": "simple_python",
+        "source_group": "source-8d459369eb2bc074d5eb"
+      },
+      {
+        "id": "simple_python_294",
+        "category": "simple_python",
+        "source_group": "source-10bf17c2c91b8299bf0e"
+      },
+      {
+        "id": "simple_python_298",
+        "category": "simple_python",
+        "source_group": "source-1ba45628761a207a93f9"
+      },
+      {
+        "id": "simple_python_30",
+        "category": "simple_python",
+        "source_group": "source-2e438465ab54fc4cfb55"
+      },
+      {
+        "id": "simple_python_300",
+        "category": "simple_python",
+        "source_group": "source-a51a4c1cde23c069f5e5"
+      },
+      {
+        "id": "simple_python_301",
+        "category": "simple_python",
+        "source_group": "source-4e276703e32c0647c184"
+      },
+      {
+        "id": "simple_python_305",
+        "category": "simple_python",
+        "source_group": "source-172ad9aa68564e8291a5"
+      },
+      {
+        "id": "simple_python_309",
+        "category": "simple_python",
+        "source_group": "source-bc266749034038d65f30"
+      },
+      {
+        "id": "simple_python_31",
+        "category": "simple_python",
+        "source_group": "source-b7dcd5900908212784d5"
+      },
+      {
+        "id": "simple_python_314",
+        "category": "simple_python",
+        "source_group": "source-0bdf9b0873c9c69682a1"
+      },
+      {
+        "id": "simple_python_330",
+        "category": "simple_python",
+        "source_group": "source-b10ee3e625e87241495a"
+      },
+      {
+        "id": "simple_python_357",
+        "category": "simple_python",
+        "source_group": "source-ed478aa57e360c09d489"
+      },
+      {
+        "id": "simple_python_368",
+        "category": "simple_python",
+        "source_group": "source-94a4ef10419516a7af59"
+      },
+      {
+        "id": "simple_python_37",
+        "category": "simple_python",
+        "source_group": "source-8be68613a9c19f1a0382"
+      },
+      {
+        "id": "simple_python_372",
+        "category": "simple_python",
+        "source_group": "source-2e022e529e00c7726850"
+      },
+      {
+        "id": "simple_python_374",
+        "category": "simple_python",
+        "source_group": "source-3721616441fcdb6b63f0"
+      },
+      {
+        "id": "simple_python_375",
+        "category": "simple_python",
+        "source_group": "source-8366e4f4b3853eae3a9e"
+      },
+      {
+        "id": "simple_python_385",
+        "category": "simple_python",
+        "source_group": "source-3b0f10792e3b5fc63adf"
+      },
+      {
+        "id": "simple_python_39",
+        "category": "simple_python",
+        "source_group": "source-34f6dc74e756776a175e"
+      },
+      {
+        "id": "simple_python_392",
+        "category": "simple_python",
+        "source_group": "source-60f9f3f0514c2652a6f7"
+      },
+      {
+        "id": "simple_python_46",
+        "category": "simple_python",
+        "source_group": "source-529a41de70c487152276"
+      },
+      {
+        "id": "simple_python_49",
+        "category": "simple_python",
+        "source_group": "source-83e58d6382ee9a94e2e0"
+      },
+      {
+        "id": "simple_python_5",
+        "category": "simple_python",
+        "source_group": "source-2fbef87814b8dc5d6133"
+      },
+      {
+        "id": "simple_python_51",
+        "category": "simple_python",
+        "source_group": "source-c359fac7af0231dac7d5"
+      },
+      {
+        "id": "simple_python_62",
+        "category": "simple_python",
+        "source_group": "source-27d32cad82c75a6e4f6f"
+      },
+      {
+        "id": "simple_python_73",
+        "category": "simple_python",
+        "source_group": "source-28291fc8b222c1fd3212"
+      },
+      {
+        "id": "simple_python_77",
+        "category": "simple_python",
+        "source_group": "source-cb72478bc671b0a5826e"
+      },
+      {
+        "id": "simple_python_87",
+        "category": "simple_python",
+        "source_group": "source-17a12aea295ecccdf834"
+      },
+      {
+        "id": "simple_python_9",
+        "category": "simple_python",
+        "source_group": "source-0ff90ee893e7bfd2394f"
+      }
+    ]
+  },
+  "data_sha256": {
+    "catalog.jsonl": "ed60886ad607bbbb8f8d5dec30f0797cdc0e4652d19ac2162596a57b6c1b8295",
+    "context_audit.json": "ed9ec15dcce88151c0fd45ba1d3dfd0488c976783b1921979e2a79838326640c",
+    "dev.jsonl": "dd3cf857d46a5d926682e83952a70f27397bb86117489c3ef38494229c9712bc",
+    "test.jsonl": "9834791887842326e5fe71960d87f87f972a66504987812185b1525641e0ab3b",
+    "dev_answers.jsonl": "7276c97142fe17eb45cab60906f926ba55c2d29caa62b954deea2bd5734fd26a",
+    "source_provenance.json": "96cf1f743e23d590b453fd9591f569db8d215a1689e117fd52cb78e334ac3b4c"
+  }
+}

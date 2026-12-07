@@ -1,0 +1,90 @@
+PREFLIGHT llada 0 NVIDIA RTX A6000
+/data/rbg/users/linrui/llada/.venv/lib/python3.12/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [01:16<06:24, 76.93s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [03:01<06:12, 93.14s/it]Loading checkpoint shards:  50%|█████     | 3/6 [04:54<05:06, 102.28s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [06:09<03:02, 91.40s/it] Loading checkpoint shards:  83%|████████▎ | 5/6 [07:01<01:17, 77.41s/it]Loading checkpoint shards: 100%|██████████| 6/6 [07:24<00:00, 58.91s/it]Loading checkpoint shards: 100%|██████████| 6/6 [07:24<00:00, 74.15s/it]
+PROGRESS dev-llada-shard00of03 1 / 85 live_multiple_1014-243-0 python CF seconds 106.44
+PROGRESS dev-llada-shard00of03 2 / 85 live_multiple_1014-243-0 python L2R seconds 107.09
+PROGRESS dev-llada-shard00of03 3 / 85 live_multiple_1014-243-0 python NPF seconds 107.33
+PROGRESS dev-llada-shard00of03 4 / 85 live_multiple_1014-243-0 json CF seconds 107.82
+PROGRESS dev-llada-shard00of03 5 / 85 live_multiple_1014-243-0 json L2R seconds 107.8
+PROGRESS dev-llada-shard00of03 6 / 85 live_multiple_127-49-0 python CF seconds 120.52
+PROGRESS dev-llada-shard00of03 7 / 85 live_multiple_127-49-0 python L2R seconds 120.49
+PROGRESS dev-llada-shard00of03 8 / 85 live_multiple_127-49-0 python NPF seconds 120.54
+PROGRESS dev-llada-shard00of03 9 / 85 live_multiple_127-49-0 json CF seconds 120.81
+PROGRESS dev-llada-shard00of03 10 / 85 live_multiple_127-49-0 json L2R seconds 120.78
+PROGRESS dev-llada-shard00of03 11 / 85 live_multiple_170-70-0 python CF seconds 136.66
+PROGRESS dev-llada-shard00of03 12 / 85 live_multiple_170-70-0 python L2R seconds 136.66
+PROGRESS dev-llada-shard00of03 13 / 85 live_multiple_170-70-0 python NPF seconds 136.65
+PROGRESS dev-llada-shard00of03 14 / 85 live_multiple_170-70-0 json CF seconds 137.08
+PROGRESS dev-llada-shard00of03 15 / 85 live_multiple_170-70-0 json L2R seconds 137.1
+PROGRESS dev-llada-shard00of03 16 / 85 live_multiple_191-85-0 python CF seconds 103.94
+PROGRESS dev-llada-shard00of03 17 / 85 live_multiple_191-85-0 python L2R seconds 103.92
+PROGRESS dev-llada-shard00of03 18 / 85 live_multiple_191-85-0 python NPF seconds 103.93
+PROGRESS dev-llada-shard00of03 19 / 85 live_multiple_191-85-0 json CF seconds 104.35
+PROGRESS dev-llada-shard00of03 20 / 85 live_multiple_191-85-0 json L2R seconds 104.31
+PROGRESS dev-llada-shard00of03 21 / 85 live_multiple_243-107-4 python CF seconds 154.54
+PROGRESS dev-llada-shard00of03 22 / 85 live_multiple_243-107-4 python L2R seconds 154.51
+PROGRESS dev-llada-shard00of03 23 / 85 live_multiple_243-107-4 python NPF seconds 154.49
+PROGRESS dev-llada-shard00of03 24 / 85 live_multiple_243-107-4 json CF seconds 154.75
+PROGRESS dev-llada-shard00of03 25 / 85 live_multiple_243-107-4 json L2R seconds 154.69
+PROGRESS dev-llada-shard00of03 26 / 85 live_multiple_256-120-0 python CF seconds 107.59
+PROGRESS dev-llada-shard00of03 27 / 85 live_multiple_256-120-0 python L2R seconds 107.6
+PROGRESS dev-llada-shard00of03 28 / 85 live_multiple_256-120-0 python NPF seconds 107.61
+PROGRESS dev-llada-shard00of03 29 / 85 live_multiple_256-120-0 json CF seconds 108.05
+PROGRESS dev-llada-shard00of03 30 / 85 live_multiple_256-120-0 json L2R seconds 108.06
+PROGRESS dev-llada-shard00of03 31 / 85 live_multiple_46-18-1 python CF seconds 106.68
+PROGRESS dev-llada-shard00of03 32 / 85 live_multiple_46-18-1 python L2R seconds 106.71
+PROGRESS dev-llada-shard00of03 33 / 85 live_multiple_46-18-1 python NPF seconds 106.7
+PROGRESS dev-llada-shard00of03 34 / 85 live_multiple_46-18-1 json CF seconds 107.14
+PROGRESS dev-llada-shard00of03 35 / 85 live_multiple_46-18-1 json L2R seconds 107.14
+PROGRESS dev-llada-shard00of03 36 / 85 live_multiple_584-157-5 python CF seconds 104.58
+PROGRESS dev-llada-shard00of03 37 / 85 live_multiple_584-157-5 python L2R seconds 104.53
+PROGRESS dev-llada-shard00of03 38 / 85 live_multiple_584-157-5 python NPF seconds 104.54
+PROGRESS dev-llada-shard00of03 39 / 85 live_multiple_584-157-5 json CF seconds 104.94
+PROGRESS dev-llada-shard00of03 40 / 85 live_multiple_584-157-5 json L2R seconds 104.93
+PROGRESS dev-llada-shard00of03 41 / 85 live_multiple_69-30-0 python CF seconds 127.53
+PROGRESS dev-llada-shard00of03 42 / 85 live_multiple_69-30-0 python L2R seconds 127.56
+PROGRESS dev-llada-shard00of03 43 / 85 live_multiple_69-30-0 python NPF seconds 127.51
+PROGRESS dev-llada-shard00of03 44 / 85 live_multiple_69-30-0 json CF seconds 127.97
+PROGRESS dev-llada-shard00of03 45 / 85 live_multiple_69-30-0 json L2R seconds 128.0
+PROGRESS dev-llada-shard00of03 46 / 85 live_multiple_973-213-0 python CF seconds 136.76
+PROGRESS dev-llada-shard00of03 47 / 85 live_multiple_973-213-0 python L2R seconds 136.82
+PROGRESS dev-llada-shard00of03 48 / 85 live_multiple_973-213-0 python NPF seconds 136.77
+PROGRESS dev-llada-shard00of03 49 / 85 live_multiple_973-213-0 json CF seconds 137.36
+PROGRESS dev-llada-shard00of03 50 / 85 live_multiple_973-213-0 json L2R seconds 137.25
+PROGRESS dev-llada-shard00of03 51 / 85 live_simple_106-63-0 python CF seconds 114.4
+PROGRESS dev-llada-shard00of03 52 / 85 live_simple_106-63-0 python L2R seconds 114.36
+PROGRESS dev-llada-shard00of03 53 / 85 live_simple_106-63-0 python NPF seconds 114.33
+PROGRESS dev-llada-shard00of03 54 / 85 live_simple_106-63-0 json CF seconds 114.74
+PROGRESS dev-llada-shard00of03 55 / 85 live_simple_106-63-0 json L2R seconds 114.7
+PROGRESS dev-llada-shard00of03 56 / 85 live_simple_174-100-0 python CF seconds 74.61
+PROGRESS dev-llada-shard00of03 57 / 85 live_simple_174-100-0 python L2R seconds 74.55
+PROGRESS dev-llada-shard00of03 58 / 85 live_simple_174-100-0 python NPF seconds 74.47
+PROGRESS dev-llada-shard00of03 59 / 85 live_simple_174-100-0 json CF seconds 72.57
+PROGRESS dev-llada-shard00of03 60 / 85 live_simple_174-100-0 json L2R seconds 72.49
+PROGRESS dev-llada-shard00of03 61 / 85 live_simple_26-6-0 python CF seconds 81.08
+PROGRESS dev-llada-shard00of03 62 / 85 live_simple_26-6-0 python L2R seconds 81.02
+PROGRESS dev-llada-shard00of03 63 / 85 live_simple_26-6-0 python NPF seconds 81.02
+PROGRESS dev-llada-shard00of03 64 / 85 live_simple_26-6-0 json CF seconds 81.26
+PROGRESS dev-llada-shard00of03 65 / 85 live_simple_26-6-0 json L2R seconds 81.23
+PROGRESS dev-llada-shard00of03 66 / 85 simple_python_111 python CF seconds 63.25
+PROGRESS dev-llada-shard00of03 67 / 85 simple_python_111 python L2R seconds 63.24
+PROGRESS dev-llada-shard00of03 68 / 85 simple_python_111 python NPF seconds 63.26
+PROGRESS dev-llada-shard00of03 69 / 85 simple_python_111 json CF seconds 63.63
+PROGRESS dev-llada-shard00of03 70 / 85 simple_python_111 json L2R seconds 63.63
+PROGRESS dev-llada-shard00of03 71 / 85 simple_python_191 python CF seconds 64.29
+PROGRESS dev-llada-shard00of03 72 / 85 simple_python_191 python L2R seconds 64.28
+PROGRESS dev-llada-shard00of03 73 / 85 simple_python_191 python NPF seconds 64.29
+PROGRESS dev-llada-shard00of03 74 / 85 simple_python_191 json CF seconds 64.66
+PROGRESS dev-llada-shard00of03 75 / 85 simple_python_191 json L2R seconds 64.65
+PROGRESS dev-llada-shard00of03 76 / 85 simple_python_360 python CF seconds 63.38
+PROGRESS dev-llada-shard00of03 77 / 85 simple_python_360 python L2R seconds 63.39
+PROGRESS dev-llada-shard00of03 78 / 85 simple_python_360 python NPF seconds 63.41
+PROGRESS dev-llada-shard00of03 79 / 85 simple_python_360 json CF seconds 63.8
+PROGRESS dev-llada-shard00of03 80 / 85 simple_python_360 json L2R seconds 63.77
+PROGRESS dev-llada-shard00of03 81 / 85 simple_python_85 python CF seconds 64.98
+PROGRESS dev-llada-shard00of03 82 / 85 simple_python_85 python L2R seconds 65.0
+PROGRESS dev-llada-shard00of03 83 / 85 simple_python_85 python NPF seconds 65.05
+PROGRESS dev-llada-shard00of03 84 / 85 simple_python_85 json CF seconds 72.7
+PROGRESS dev-llada-shard00of03 85 / 85 simple_python_85 json L2R seconds 72.7
+FINISHED dev-llada-shard00of03 85 / 85

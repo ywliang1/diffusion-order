@@ -1,0 +1,615 @@
+[
+  {
+    "id": "live_multiple_1012-241-0",
+    "gold_texts": {
+      "python": "[get_synthetic_locations(sort='created_at', offset=0, limit=50, filter='details:alpha,beta,gamma')]",
+      "json": "[{\"function\": \"get_synthetic_locations\", \"parameters\": {\"sort\": \"created_at\", \"offset\": 0, \"limit\": 50, \"filter\": \"details:alpha,beta,gamma\"}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_multiple_1014-243-0",
+    "gold_texts": {
+      "python": "[get_identity_provider_patch(tenant_id='12345-tenant-id')]",
+      "json": "[{\"function\": \"get_identity_provider_patch\", \"parameters\": {\"tenant_id\": \"12345-tenant-id\"}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_multiple_1041-268-0",
+    "gold_texts": {
+      "python": "[get_sensor_readings_history_by_interval(perPage=10, timespan=36000, metrics=['temperature'], t0=None, t1=None, interval=86400)]",
+      "json": "[{\"function\": \"get_sensor_readings_history_by_interval\", \"parameters\": {\"perPage\": 10, \"timespan\": 36000, \"metrics\": [\"temperature\"], \"t0\": null, \"t1\": null, \"interval\": 86400}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_multiple_1048-275-0",
+    "gold_texts": {
+      "python": "[Hotels_2_SearchHouse(where_to='Paris', number_of_adults=2)]",
+      "json": "[{\"function\": \"Hotels_2_SearchHouse\", \"parameters\": {\"where_to\": \"Paris\", \"number_of_adults\": 2}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_multiple_127-49-0",
+    "gold_texts": {
+      "python": "[search_engine.query(prompt=\"history of kites and how they're made\")]",
+      "json": "[{\"function\": \"search_engine.query\", \"parameters\": {\"prompt\": \"history of kites and how they're made\"}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_multiple_140-54-0",
+    "gold_texts": {
+      "python": "[weather.get(city='London', country='GB')]",
+      "json": "[{\"function\": \"weather.get\", \"parameters\": {\"city\": \"London\", \"country\": \"GB\"}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_multiple_157-60-0",
+    "gold_texts": {
+      "python": "[get_adriel_projects(start_date='2021-01-01', end_date='2021-12-31')]",
+      "json": "[{\"function\": \"get_adriel_projects\", \"parameters\": {\"start_date\": \"2021-01-01\", \"end_date\": \"2021-12-31\"}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_multiple_170-70-0",
+    "gold_texts": {
+      "python": "[get_adriel_detail_experience_and_education(experience_or_education_name='Internship at Sebelas Maret University')]",
+      "json": "[{\"function\": \"get_adriel_detail_experience_and_education\", \"parameters\": {\"experience_or_education_name\": \"Internship at Sebelas Maret University\"}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_multiple_182-77-0",
+    "gold_texts": {
+      "python": "[math_gcd(a=100, b=120)]",
+      "json": "[{\"function\": \"math_gcd\", \"parameters\": {\"a\": 100, \"b\": 120}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_multiple_185-80-0",
+    "gold_texts": {
+      "python": "[get_activity_by_participants(participant_count=5, activity_type='education')]",
+      "json": "[{\"function\": \"get_activity_by_participants\", \"parameters\": {\"participant_count\": 5, \"activity_type\": \"education\"}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_multiple_191-85-0",
+    "gold_texts": {
+      "python": "[sort_list(elements=['Sam', 'Alice', 'Jack'])]",
+      "json": "[{\"function\": \"sort_list\", \"parameters\": {\"elements\": [\"Sam\", \"Alice\", \"Jack\"]}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_multiple_216-92-0",
+    "gold_texts": {
+      "python": "[find_flights(origin='BER', destination='JFK', date='2021-10-10', passengers=2)]",
+      "json": "[{\"function\": \"find_flights\", \"parameters\": {\"origin\": \"BER\", \"destination\": \"JFK\", \"date\": \"2021-10-10\", \"passengers\": 2}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_multiple_23-5-0",
+    "gold_texts": {
+      "python": "[search_products(color='red', size='8', category='shoes')]",
+      "json": "[{\"function\": \"search_products\", \"parameters\": {\"color\": \"red\", \"size\": \"8\", \"category\": \"shoes\"}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_multiple_243-107-4",
+    "gold_texts": {
+      "python": "[search_web_tool(query='Find a recent news article about corona virus', source='news')]",
+      "json": "[{\"function\": \"search_web_tool\", \"parameters\": {\"query\": \"Find a recent news article about corona virus\", \"source\": \"news\"}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_multiple_244-108-0",
+    "gold_texts": {
+      "python": "[version_api.VersionApi.get_version()]",
+      "json": "[{\"function\": \"version_api.VersionApi.get_version\", \"parameters\": {}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_multiple_247-111-0",
+    "gold_texts": {
+      "python": "[analysis_api.AnalysisApi.retrieve_analysis(project='SUPERFANCY', component='AB1010CD', vulnerability='ef903ac-893-f00')]",
+      "json": "[{\"function\": \"analysis_api.AnalysisApi.retrieve_analysis\", \"parameters\": {\"project\": \"SUPERFANCY\", \"component\": \"AB1010CD\", \"vulnerability\": \"ef903ac-893-f00\"}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_multiple_256-120-0",
+    "gold_texts": {
+      "python": "[vex_api.VexApi.export_project_as_cyclone_dx1(uuid='123e4567-e89b-12d3-a456-426614174000')]",
+      "json": "[{\"function\": \"vex_api.VexApi.export_project_as_cyclone_dx1\", \"parameters\": {\"uuid\": \"123e4567-e89b-12d3-a456-426614174000\"}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_multiple_29-9-0",
+    "gold_texts": {
+      "python": "[multiply(a=3, b=10)]",
+      "json": "[{\"function\": \"multiply\", \"parameters\": {\"a\": 3, \"b\": 10}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_multiple_376-135-0",
+    "gold_texts": {
+      "python": "[Services_4_FindProvider(city='Santa Rosa, CA', type='Psychologist')]",
+      "json": "[{\"function\": \"Services_4_FindProvider\", \"parameters\": {\"city\": \"Santa Rosa, CA\", \"type\": \"Psychologist\"}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_multiple_46-18-1",
+    "gold_texts": {
+      "python": "[inventory_management(product_id='12345-67890', sizes=['40'])]",
+      "json": "[{\"function\": \"inventory_management\", \"parameters\": {\"product_id\": \"12345-67890\", \"sizes\": [\"40\"]}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_multiple_485-147-0",
+    "gold_texts": {
+      "python": "[Trains_1_FindTrains(_from='New York, NY', to='Los Angeles, CA', date_of_journey='04/25/2023')]",
+      "json": "[{\"function\": \"Trains_1_FindTrains\", \"parameters\": {\"_from\": \"New York, NY\", \"to\": \"Los Angeles, CA\", \"date_of_journey\": \"04/25/2023\"}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_multiple_567-155-7",
+    "gold_texts": {
+      "python": "[Events_3_FindEvents(event_type='Theater', city='Los Angeles', date='2023-03-04')]",
+      "json": "[{\"function\": \"Events_3_FindEvents\", \"parameters\": {\"event_type\": \"Theater\", \"city\": \"Los Angeles\", \"date\": \"2023-03-04\"}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_multiple_584-157-5",
+    "gold_texts": {
+      "python": "[Media_3_FindMovies(genre='Sci-fi', starring='Chris Hemsworth, Zoe Saldana')]",
+      "json": "[{\"function\": \"Media_3_FindMovies\", \"parameters\": {\"genre\": \"Sci-fi\", \"starring\": \"Chris Hemsworth, Zoe Saldana\"}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_multiple_61-23-0",
+    "gold_texts": {
+      "python": "[get_movies(city='Noida')]",
+      "json": "[{\"function\": \"get_movies\", \"parameters\": {\"city\": \"Noida\"}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_multiple_64-26-0",
+    "gold_texts": {
+      "python": "[uber.eat.order(restaurant_id=\"McDonald's\", items=[{'item_id': 'burger123', 'quantity': 5}, {'item_id': 'wing456', 'quantity': 6}])]",
+      "json": "[{\"function\": \"uber.eat.order\", \"parameters\": {\"restaurant_id\": \"McDonald's\", \"items\": [{\"item_id\": \"burger123\", \"quantity\": 5}, {\"item_id\": \"wing456\", \"quantity\": 6}]}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_multiple_69-30-0",
+    "gold_texts": {
+      "python": "[add_postgres_server(nickname='PrimaryDB', host='db.example.com', port=5432, database='inventory', username='admin', password='1234567890')]",
+      "json": "[{\"function\": \"add_postgres_server\", \"parameters\": {\"nickname\": \"PrimaryDB\", \"host\": \"db.example.com\", \"port\": 5432, \"database\": \"inventory\", \"username\": \"admin\", \"password\": \"1234567890\"}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_multiple_78-35-2",
+    "gold_texts": {
+      "python": "[dartfx_help(topic='charts', language='Spanish')]",
+      "json": "[{\"function\": \"dartfx_help\", \"parameters\": {\"topic\": \"charts\", \"language\": \"Spanish\"}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_multiple_910-189-0",
+    "gold_texts": {
+      "python": "[version_api.VersionApi.get_version()]",
+      "json": "[{\"function\": \"version_api.VersionApi.get_version\", \"parameters\": {}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_multiple_973-213-0",
+    "gold_texts": {
+      "python": "[get_service_providers(province_id=1, service_ids=[2])]",
+      "json": "[{\"function\": \"get_service_providers\", \"parameters\": {\"province_id\": 1, \"service_ids\": [2]}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_multiple_997-228-0",
+    "gold_texts": {
+      "python": "[usage_api.UsageApi.get_hosts_per_day(day=15, month=2, year=2022)]",
+      "json": "[{\"function\": \"usage_api.UsageApi.get_hosts_per_day\", \"parameters\": {\"day\": 15, \"month\": 2, \"year\": 2022}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_simple_101-60-0",
+    "gold_texts": {
+      "python": "[askForSSID(prompt_message='Please enter the Wi-Fi network name you wish to connect to:')]",
+      "json": "[{\"function\": \"askForSSID\", \"parameters\": {\"prompt_message\": \"Please enter the Wi-Fi network name you wish to connect to:\"}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_simple_103-61-1",
+    "gold_texts": {
+      "python": "[calculate_tax(purchase_amount=999.0, state='CA')]",
+      "json": "[{\"function\": \"calculate_tax\", \"parameters\": {\"purchase_amount\": 999.0, \"state\": \"CA\"}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_simple_106-63-0",
+    "gold_texts": {
+      "python": "[record(acc_routing_start=['Please provide the routing number for my account.', 'Which account number should I use for setting up eStatements?', 'Please give me the account number for my business checking account.'], activate_card_start=['Activate my new card for loyalty program enrollment', 'Can you walk me through the activation process for my new bank card?'], atm_finder_start=['Looking for the closest ATM for cash withdrawal, can you assist me in finding one?', 'Locate ATM for immediate cash needs', 'I urgently need to find an ATM for cash withdrawal, can you help me locate the nearest one?', 'Searching for ATM for money withdrawal', 'Find ATM for urgent cash needs', 'Need to find ATM for quick cash emergency'], auto_loan_payment_start=[], bank_hours_start=[], cancel_card_start=['I want to cancel my card and ensure the safety of my account.'], card_rewards_start=['What rewards are offered for my card?', 'What rewards are available on my card?', 'What are the benefits of using my rewards points for entertainment?'], cashier_check_start=[\"Can I purchase a cashier's check through this chat service?\", \"I need a cashier's check, how can I get one?\"], clean_goodbye_start=[\"I'm done here. Goodbye!\", 'Thanks for your assistance. Goodbye!', \"You're amazing. Goodbye!\"])]",
+      "json": "[{\"function\": \"record\", \"parameters\": {\"acc_routing_start\": [\"Please provide the routing number for my account.\", \"Which account number should I use for setting up eStatements?\", \"Please give me the account number for my business checking account.\"], \"activate_card_start\": [\"Activate my new card for loyalty program enrollment\", \"Can you walk me through the activation process for my new bank card?\"], \"atm_finder_start\": [\"Looking for the closest ATM for cash withdrawal, can you assist me in finding one?\", \"Locate ATM for immediate cash needs\", \"I urgently need to find an ATM for cash withdrawal, can you help me locate the nearest one?\", \"Searching for ATM for money withdrawal\", \"Find ATM for urgent cash needs\", \"Need to find ATM for quick cash emergency\"], \"auto_loan_payment_start\": [], \"bank_hours_start\": [], \"cancel_card_start\": [\"I want to cancel my card and ensure the safety of my account.\"], \"card_rewards_start\": [\"What rewards are offered for my card?\", \"What rewards are available on my card?\", \"What are the benefits of using my rewards points for entertainment?\"], \"cashier_check_start\": [\"Can I purchase a cashier's check through this chat service?\", \"I need a cashier's check, how can I get one?\"], \"clean_goodbye_start\": [\"I'm done here. Goodbye!\", \"Thanks for your assistance. Goodbye!\", \"You're amazing. Goodbye!\"]}}]"
+    },
+    "checker_valid": {
+      "python": false,
+      "json": false
+    },
+    "annotation_defects": [
+      {
+        "function": "record",
+        "parameter": "auto_loan_payment_start",
+        "required": true,
+        "defect": "empty set of accepted values in the original answer key"
+      },
+      {
+        "function": "record",
+        "parameter": "bank_hours_start",
+        "required": true,
+        "defect": "empty set of accepted values in the original answer key"
+      }
+    ]
+  },
+  {
+    "id": "live_simple_113-69-0",
+    "gold_texts": {
+      "python": "[calculate_dynamic_pricing(geolocation='34.0522, -118.2437', base_price=100.0, minimum_price=90.0)]",
+      "json": "[{\"function\": \"calculate_dynamic_pricing\", \"parameters\": {\"geolocation\": \"34.0522, -118.2437\", \"base_price\": 100.0, \"minimum_price\": 90.0}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_simple_135-88-0",
+    "gold_texts": {
+      "python": "[requests.get(url='https://api.example.com/v1/data', params={'limit': 50})]",
+      "json": "[{\"function\": \"requests.get\", \"parameters\": {\"url\": \"https://api.example.com/v1/data\", \"params\": {\"limit\": 50}}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_simple_174-100-0",
+    "gold_texts": {
+      "python": "[get_service_id(service_id=2)]",
+      "json": "[{\"function\": \"get_service_id\", \"parameters\": {\"service_id\": 2}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_simple_235-124-0",
+    "gold_texts": {
+      "python": "[play_spotify_song(query='track:Friends artist:Marshmello')]",
+      "json": "[{\"function\": \"play_spotify_song\", \"parameters\": {\"query\": \"track:Friends artist:Marshmello\"}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_simple_247-129-0",
+    "gold_texts": {
+      "python": "[version_api.VersionApi.get_version()]",
+      "json": "[{\"function\": \"version_api.VersionApi.get_version\", \"parameters\": {}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_simple_26-6-0",
+    "gold_texts": {
+      "python": "[uber.ride(loc='123 Đường Đại học, Berkeley, CA', type='plus', time=10)]",
+      "json": "[{\"function\": \"uber.ride\", \"parameters\": {\"loc\": \"123 \\u0110\\u01b0\\u1eddng \\u0110\\u1ea1i h\\u1ecdc, Berkeley, CA\", \"type\": \"plus\", \"time\": 10}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "live_simple_50-22-0",
+    "gold_texts": {
+      "python": "[get_latest_carbon_intensity(zone='Great Britain')]",
+      "json": "[{\"function\": \"get_latest_carbon_intensity\", \"parameters\": {\"zone\": \"Great Britain\"}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "simple_python_111",
+    "gold_texts": {
+      "python": "[random.normalvariate(mu=0, sigma=1)]",
+      "json": "[{\"function\": \"random.normalvariate\", \"parameters\": {\"mu\": 0, \"sigma\": 1}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "simple_python_149",
+    "gold_texts": {
+      "python": "[get_stock_price(company_names=['Apple', 'Microsoft'])]",
+      "json": "[{\"function\": \"get_stock_price\", \"parameters\": {\"company_names\": [\"Apple\", \"Microsoft\"]}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "simple_python_178",
+    "gold_texts": {
+      "python": "[get_lawsuit_details(case_number='LAX2019080202', court_location='Los Angeles')]",
+      "json": "[{\"function\": \"get_lawsuit_details\", \"parameters\": {\"case_number\": \"LAX2019080202\", \"court_location\": \"Los Angeles\"}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "simple_python_191",
+    "gold_texts": {
+      "python": "[locate_tallest_mountains(location='Denver, Colorado', radius=50, amount=5)]",
+      "json": "[{\"function\": \"locate_tallest_mountains\", \"parameters\": {\"location\": \"Denver, Colorado\", \"radius\": 50, \"amount\": 5}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "simple_python_322",
+    "gold_texts": {
+      "python": "[sports_ranking.get_current(team='Liverpool Football Club', league='Premier League')]",
+      "json": "[{\"function\": \"sports_ranking.get_current\", \"parameters\": {\"team\": \"Liverpool Football Club\", \"league\": \"Premier League\"}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "simple_python_332",
+    "gold_texts": {
+      "python": "[chess.rating(player_name='Magnus Carlsen', variant='classical')]",
+      "json": "[{\"function\": \"chess.rating\", \"parameters\": {\"player_name\": \"Magnus Carlsen\", \"variant\": \"classical\"}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "simple_python_360",
+    "gold_texts": {
+      "python": "[find_recipe(recipeName='pasta carbonara', maxCalories=500)]",
+      "json": "[{\"function\": \"find_recipe\", \"parameters\": {\"recipeName\": \"pasta carbonara\", \"maxCalories\": 500}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "simple_python_364",
+    "gold_texts": {
+      "python": "[find_restaurant(location='Brooklyn', type='Italian', diet_option='Gluten-free')]",
+      "json": "[{\"function\": \"find_restaurant\", \"parameters\": {\"location\": \"Brooklyn\", \"type\": \"Italian\", \"diet_option\": \"Gluten-free\"}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "simple_python_383",
+    "gold_texts": {
+      "python": "[book_room(hotel_name='The Plaza', room_type='Single', num_nights=2)]",
+      "json": "[{\"function\": \"book_room\", \"parameters\": {\"hotel_name\": \"The Plaza\", \"room_type\": \"Single\", \"num_nights\": 2}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  },
+  {
+    "id": "simple_python_85",
+    "gold_texts": {
+      "python": "[geo_distance.calculate(start_location='Boston, MA', end_location='Washington, D.C.', units='miles')]",
+      "json": "[{\"function\": \"geo_distance.calculate\", \"parameters\": {\"start_location\": \"Boston, MA\", \"end_location\": \"Washington, D.C.\", \"units\": \"miles\"}}]"
+    },
+    "checker_valid": {
+      "python": true,
+      "json": true
+    },
+    "annotation_defects": []
+  }
+]

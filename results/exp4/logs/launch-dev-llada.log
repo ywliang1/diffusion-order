@@ -1,0 +1,2 @@
+attempt 1: exit codes [('llada', 0, 0)]; incomplete []
+MERGED /data/rbg/users/linrui/llada/results/exp4/traces/dev-llada.jsonl rows 1600 gpu {'NVIDIA RTX A6000'}

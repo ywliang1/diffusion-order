@@ -1,0 +1,122 @@
+[
+  {
+    "model": "llada",
+    "format": "python",
+    "policy": "CF",
+    "count": 50,
+    "correct": 34,
+    "parse_valid": 44,
+    "official_pipeline_correct": 34,
+    "eos_found": 50
+  },
+  {
+    "model": "llada",
+    "format": "python",
+    "policy": "L2R",
+    "count": 50,
+    "correct": 23,
+    "parse_valid": 46,
+    "official_pipeline_correct": 23,
+    "eos_found": 50
+  },
+  {
+    "model": "llada",
+    "format": "python",
+    "policy": "NPF",
+    "count": 50,
+    "correct": 37,
+    "parse_valid": 48,
+    "official_pipeline_correct": 37,
+    "eos_found": 50
+  },
+  {
+    "model": "llada",
+    "format": "json",
+    "policy": "CF",
+    "count": 50,
+    "correct": 38,
+    "parse_valid": 48,
+    "official_pipeline_correct": 37,
+    "eos_found": 50
+  },
+  {
+    "model": "llada",
+    "format": "json",
+    "policy": "L2R",
+    "count": 50,
+    "correct": 36,
+    "parse_valid": 47,
+    "official_pipeline_correct": 35,
+    "eos_found": 50
+  },
+  {
+    "model": "dream",
+    "format": "python",
+    "policy": "CF",
+    "count": 50,
+    "correct": 26,
+    "parse_valid": 43,
+    "official_pipeline_correct": 26,
+    "eos_found": 50
+  },
+  {
+    "model": "dream",
+    "format": "python",
+    "policy": "L2R",
+    "count": 50,
+    "correct": 30,
+    "parse_valid": 43,
+    "official_pipeline_correct": 30,
+    "eos_found": 50
+  },
+  {
+    "model": "dream",
+    "format": "python",
+    "policy": "NPF",
+    "count": 50,
+    "correct": 35,
+    "parse_valid": 42,
+    "official_pipeline_correct": 35,
+    "eos_found": 50
+  },
+  {
+    "model": "dream",
+    "format": "json",
+    "policy": "CF",
+    "count": 50,
+    "correct": 33,
+    "parse_valid": 45,
+    "official_pipeline_correct": 33,
+    "eos_found": 50
+  },
+  {
+    "model": "dream",
+    "format": "json",
+    "policy": "L2R",
+    "count": 50,
+    "correct": 35,
+    "parse_valid": 48,
+    "official_pipeline_correct": 35,
+    "eos_found": 50
+  },
+  {
+    "model": "qwen",
+    "format": "python",
+    "policy": "AR",
+    "count": 50,
+    "correct": 38,
+    "parse_valid": 50,
+    "official_pipeline_correct": 38,
+    "eos_found": 50
+  },
+  {
+    "model": "qwen",
+    "format": "json",
+    "policy": "AR",
+    "count": 50,
+    "correct": 37,
+    "parse_valid": 49,
+    "official_pipeline_correct": 37,
+    "eos_found": 50
+  }
+]

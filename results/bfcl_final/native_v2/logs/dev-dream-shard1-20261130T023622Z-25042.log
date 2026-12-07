@@ -1,0 +1,74 @@
+PREFLIGHT dream 4 NVIDIA RTX A6000
+/data/rbg/users/linrui/llada/.venv/lib/python3.12/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [02:40<08:00, 160.22s/it]Loading checkpoint shards:  50%|█████     | 2/4 [05:20<05:20, 160.28s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [06:39<02:02, 122.92s/it]Loading checkpoint shards: 100%|██████████| 4/4 [06:56<00:00, 81.41s/it] Loading checkpoint shards: 100%|██████████| 4/4 [06:56<00:00, 104.20s/it]
+/data/rbg/users/linrui/llada/.venv/lib/python3.12/site-packages/transformers/generation/configuration_utils.py:590: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.0` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`. This was detected when initializing the generation config instance, which means the corresponding file may hold incorrect parameterization and should be fixed.
+  warnings.warn(
+/data/rbg/users/linrui/llada/.venv/lib/python3.12/site-packages/transformers/generation/configuration_utils.py:590: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.0` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+PROGRESS dev-dream-shard01of04 1 / 65 live_multiple_1014-243-0 python CF seconds 134.34
+PROGRESS dev-dream-shard01of04 2 / 65 live_multiple_1014-243-0 python L2R seconds 134.22
+PROGRESS dev-dream-shard01of04 3 / 65 live_multiple_1014-243-0 python NPF seconds 134.22
+PROGRESS dev-dream-shard01of04 4 / 65 live_multiple_1014-243-0 json CF seconds 140.62
+PROGRESS dev-dream-shard01of04 5 / 65 live_multiple_1014-243-0 json L2R seconds 140.56
+PROGRESS dev-dream-shard01of04 6 / 65 live_multiple_140-54-0 python CF seconds 104.77
+PROGRESS dev-dream-shard01of04 7 / 65 live_multiple_140-54-0 python L2R seconds 104.76
+PROGRESS dev-dream-shard01of04 8 / 65 live_multiple_140-54-0 python NPF seconds 104.76
+PROGRESS dev-dream-shard01of04 9 / 65 live_multiple_140-54-0 json CF seconds 105.81
+PROGRESS dev-dream-shard01of04 10 / 65 live_multiple_140-54-0 json L2R seconds 105.76
+PROGRESS dev-dream-shard01of04 11 / 65 live_multiple_185-80-0 python CF seconds 319.94
+PROGRESS dev-dream-shard01of04 12 / 65 live_multiple_185-80-0 python L2R seconds 319.75
+PROGRESS dev-dream-shard01of04 13 / 65 live_multiple_185-80-0 python NPF seconds 319.82
+PROGRESS dev-dream-shard01of04 14 / 65 live_multiple_185-80-0 json CF seconds 332.27
+PROGRESS dev-dream-shard01of04 15 / 65 live_multiple_185-80-0 json L2R seconds 332.28
+PROGRESS dev-dream-shard01of04 16 / 65 live_multiple_243-107-4 python CF seconds 211.82
+PROGRESS dev-dream-shard01of04 17 / 65 live_multiple_243-107-4 python L2R seconds 211.84
+PROGRESS dev-dream-shard01of04 18 / 65 live_multiple_243-107-4 python NPF seconds 212.11
+PROGRESS dev-dream-shard01of04 19 / 65 live_multiple_243-107-4 json CF seconds 204.8
+PROGRESS dev-dream-shard01of04 20 / 65 live_multiple_243-107-4 json L2R seconds 204.77
+PROGRESS dev-dream-shard01of04 21 / 65 live_multiple_29-9-0 python CF seconds 113.52
+PROGRESS dev-dream-shard01of04 22 / 65 live_multiple_29-9-0 python L2R seconds 113.49
+PROGRESS dev-dream-shard01of04 23 / 65 live_multiple_29-9-0 python NPF seconds 113.55
+PROGRESS dev-dream-shard01of04 24 / 65 live_multiple_29-9-0 json CF seconds 119.56
+PROGRESS dev-dream-shard01of04 25 / 65 live_multiple_29-9-0 json L2R seconds 119.54
+PROGRESS dev-dream-shard01of04 26 / 65 live_multiple_567-155-7 python CF seconds 295.62
+PROGRESS dev-dream-shard01of04 27 / 65 live_multiple_567-155-7 python L2R seconds 295.59
+PROGRESS dev-dream-shard01of04 28 / 65 live_multiple_567-155-7 python NPF seconds 295.65
+PROGRESS dev-dream-shard01of04 29 / 65 live_multiple_567-155-7 json CF seconds 297.37
+PROGRESS dev-dream-shard01of04 30 / 65 live_multiple_567-155-7 json L2R seconds 297.4
+PROGRESS dev-dream-shard01of04 31 / 65 live_multiple_69-30-0 python CF seconds 162.56
+PROGRESS dev-dream-shard01of04 32 / 65 live_multiple_69-30-0 python L2R seconds 162.54
+PROGRESS dev-dream-shard01of04 33 / 65 live_multiple_69-30-0 python NPF seconds 162.5
+PROGRESS dev-dream-shard01of04 34 / 65 live_multiple_69-30-0 json CF seconds 163.85
+PROGRESS dev-dream-shard01of04 35 / 65 live_multiple_69-30-0 json L2R seconds 163.86
+PROGRESS dev-dream-shard01of04 36 / 65 live_multiple_997-228-0 python CF seconds 120.47
+PROGRESS dev-dream-shard01of04 37 / 65 live_multiple_997-228-0 python L2R seconds 120.5
+PROGRESS dev-dream-shard01of04 38 / 65 live_multiple_997-228-0 python NPF seconds 120.74
+PROGRESS dev-dream-shard01of04 39 / 65 live_multiple_997-228-0 json CF seconds 126.7
+PROGRESS dev-dream-shard01of04 40 / 65 live_multiple_997-228-0 json L2R seconds 126.67
+PROGRESS dev-dream-shard01of04 41 / 65 live_simple_113-69-0 python CF seconds 85.27
+PROGRESS dev-dream-shard01of04 42 / 65 live_simple_113-69-0 python L2R seconds 85.24
+PROGRESS dev-dream-shard01of04 43 / 65 live_simple_113-69-0 python NPF seconds 85.25
+PROGRESS dev-dream-shard01of04 44 / 65 live_simple_113-69-0 json CF seconds 98.54
+PROGRESS dev-dream-shard01of04 45 / 65 live_simple_113-69-0 json L2R seconds 98.51
+PROGRESS dev-dream-shard01of04 46 / 65 live_simple_247-129-0 python CF seconds 56.78
+PROGRESS dev-dream-shard01of04 47 / 65 live_simple_247-129-0 python L2R seconds 56.77
+PROGRESS dev-dream-shard01of04 48 / 65 live_simple_247-129-0 python NPF seconds 56.77
+PROGRESS dev-dream-shard01of04 49 / 65 live_simple_247-129-0 json CF seconds 57.48
+PROGRESS dev-dream-shard01of04 50 / 65 live_simple_247-129-0 json L2R seconds 57.48
+PROGRESS dev-dream-shard01of04 51 / 65 simple_python_149 python CF seconds 58.89
+PROGRESS dev-dream-shard01of04 52 / 65 simple_python_149 python L2R seconds 58.88
+PROGRESS dev-dream-shard01of04 53 / 65 simple_python_149 python NPF seconds 58.88
+PROGRESS dev-dream-shard01of04 54 / 65 simple_python_149 json CF seconds 59.58
+PROGRESS dev-dream-shard01of04 55 / 65 simple_python_149 json L2R seconds 59.58
+PROGRESS dev-dream-shard01of04 56 / 65 simple_python_332 python CF seconds 69.05
+PROGRESS dev-dream-shard01of04 57 / 65 simple_python_332 python L2R seconds 69.06
+PROGRESS dev-dream-shard01of04 58 / 65 simple_python_332 python NPF seconds 69.27
+PROGRESS dev-dream-shard01of04 59 / 65 simple_python_332 json CF seconds 69.89
+PROGRESS dev-dream-shard01of04 60 / 65 simple_python_332 json L2R seconds 69.88
+PROGRESS dev-dream-shard01of04 61 / 65 simple_python_85 python CF seconds 71.81
+PROGRESS dev-dream-shard01of04 62 / 65 simple_python_85 python L2R seconds 71.91
+PROGRESS dev-dream-shard01of04 63 / 65 simple_python_85 python NPF seconds 72.01
+PROGRESS dev-dream-shard01of04 64 / 65 simple_python_85 json CF seconds 73.66
+PROGRESS dev-dream-shard01of04 65 / 65 simple_python_85 json L2R seconds 73.87
+FINISHED dev-dream-shard01of04 65 / 65

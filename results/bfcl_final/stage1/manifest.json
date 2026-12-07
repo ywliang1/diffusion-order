@@ -1,0 +1,27 @@
+{
+  "stage": "stage1-development-only",
+  "split": "dev",
+  "seed": 1299011,
+  "source_count": 8,
+  "item_count": 64,
+  "orders": [
+    "PF",
+    "DF",
+    "CF"
+  ],
+  "models": [
+    "llada",
+    "dream"
+  ],
+  "expected_decodes_per_model": 192,
+  "no_heldout_generation": true,
+  "no_historical_outputs_or_scores": true,
+  "data_sha256": {
+    "sources.jsonl": "563d7bcb274c75f9b3ee9634c43f0b805c783d8cd5596ff9d46c660c7b0162e5",
+    "items.jsonl": "05125853abe03a8ea522ab36e83d50090149be9a2da714706e53e73abf0226da",
+    "schemas.json": "9e8f8e39cac2f3a6f59dc2e2854eeb7404893af02bea085df05d6fa21cda89ca"
+  },
+  "code_sha256": {
+    "experiments/bfcl/final_stage/stage1.py": "3b10954808381ff69465aa8babb50f6635b0aec1e80138eb85e3d1619d08a016"
+  }
+}

@@ -1,0 +1,13 @@
+model,comparison,policy,format,metric,difference_pp,ci95_lo_pp,ci95_hi_pp
+llada,CF-L2R,,json,correct,-5.5,-11.5,0.5
+llada,json-python,CF,,correct,-3.0,-8.0,1.5
+llada,json-python,L2R,,correct,25.0,18.5,31.5
+llada,CF-L2R,,json,official_pipeline_correct,-5.0,-11.0,1.0
+llada,json-python,CF,,official_pipeline_correct,-3.0,-8.0,1.5
+llada,json-python,L2R,,official_pipeline_correct,24.5,18.0,31.0
+dream,CF-L2R,,json,correct,-7.000000000000001,-13.0,-1.5
+dream,json-python,CF,,correct,33.0,24.5,41.5
+dream,json-python,L2R,,correct,11.0,4.0,18.0
+dream,CF-L2R,,json,official_pipeline_correct,-4.5,-10.0,1.0
+dream,json-python,CF,,official_pipeline_correct,36.0,27.500000000000004,44.0
+dream,json-python,L2R,,official_pipeline_correct,11.5,4.5,18.5

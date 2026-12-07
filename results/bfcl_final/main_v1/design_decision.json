@@ -1,0 +1,18 @@
+{
+  "selected_size": 32,
+  "source_count": 400,
+  "selection": "smallest qualifying size under the rule fixed before calibration",
+  "calibration_summary_sha256": "66ad500b87c4380fe0c983bd227090b84f5d2ce0a231870bc383976fa12afd04",
+  "calibration_freeze_sha256": "2d89c9e0aeb9f3716f14012b2c045e751099ba71f8d75062cc3c77b7a63ae131",
+  "candidate_sizes": [
+    32,
+    64
+  ],
+  "excluded_source_count": 32,
+  "excluded_source_file_sha256": {
+    "results/bfcl_final/stage1/sources.jsonl": "563d7bcb274c75f9b3ee9634c43f0b805c783d8cd5596ff9d46c660c7b0162e5",
+    "results/bfcl_final/calibration_v1/sources.jsonl": "fd45be90d26d72fc835a8075da466a7b00f64e870639c5a279be2686bec0b0e2"
+  },
+  "exact_source_and_gold_overlap_with_development": 0,
+  "symbol_vocabulary": "same pinned pool as development; unseen states, not unseen symbols"
+}

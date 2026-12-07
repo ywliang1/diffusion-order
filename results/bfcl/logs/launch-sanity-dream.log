@@ -1,0 +1,2 @@
+attempt 1: exit codes [('dream', 0, 0)]; incomplete []
+MERGED /data/rbg/users/linrui/llada/results/bfcl/traces/sanity-dream.jsonl rows 100 gpu {'NVIDIA RTX A6000'}

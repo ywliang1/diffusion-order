@@ -1,0 +1,36 @@
+
+LAUNCH attempt 1 Tue Nov 17 21:55:35 2026 host rosetta15.csail.mit.edu
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:05,  1.83s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:03<00:03,  1.77s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:05<00:01,  1.64s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:05<00:00,  1.16s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:05<00:00,  1.36s/it]
+/data/rbg/users/linrui/llada/.venv/lib/python3.12/site-packages/transformers/generation/configuration_utils.py:590: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.0` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`. This was detected when initializing the generation config instance, which means the corresponding file may hold incorrect parameterization and should be fixed.
+  warnings.warn(
+/data/rbg/users/linrui/llada/.venv/lib/python3.12/site-packages/transformers/generation/configuration_utils.py:590: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.0` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+START shard 1/2 groups 1800 todo 1800 gpu 6 NVIDIA A100-PCIE-40GB
+PROGRESS 201 rows 20.2s
+PROGRESS 402 rows 42.6s
+PROGRESS 600 rows 68.3s
+PROGRESS 801 rows 94.9s
+PROGRESS 1002 rows 124.2s
+PROGRESS 1200 rows 154.0s
+PROGRESS 1401 rows 183.7s
+PROGRESS 1602 rows 211.3s
+PROGRESS 1800 rows 238.2s
+PROGRESS 2001 rows 270.4s
+PROGRESS 2202 rows 289.6s
+PROGRESS 2400 rows 314.4s
+PROGRESS 2601 rows 341.5s
+PROGRESS 2802 rows 361.9s
+PROGRESS 3000 rows 375.5s
+PROGRESS 3201 rows 391.0s
+PROGRESS 3402 rows 413.3s
+PROGRESS 3600 rows 459.3s
+PROGRESS 3801 rows 524.2s
+PROGRESS 4002 rows 553.6s
+PROGRESS 4200 rows 570.1s
+PROGRESS 4401 rows 583.6s
+PROGRESS 4602 rows 597.2s
+PROGRESS 4800 rows 611.5s
+PROGRESS 5001 rows 631.2s
+PROGRESS 5202 rows 660.0s
+PROGRESS 5400 rows 690.6s
+DONE shard 1 new 5400 seconds 690.6 peak_GB 15.71

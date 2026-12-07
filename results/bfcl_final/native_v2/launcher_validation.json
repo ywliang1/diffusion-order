@@ -1,0 +1,65 @@
+{
+  "execution_tests": 4,
+  "inherited_scientific_tests": 24,
+  "inherited_scorer_adapter_checks": 30,
+  "checks": [
+    {
+      "model": "llada",
+      "shard": 0,
+      "gpu": 0,
+      "passed": true,
+      "mocked_cuda": true
+    },
+    {
+      "model": "llada",
+      "shard": 1,
+      "gpu": 1,
+      "passed": true,
+      "mocked_cuda": true
+    },
+    {
+      "model": "llada",
+      "shard": 2,
+      "gpu": 2,
+      "passed": true,
+      "mocked_cuda": true
+    },
+    {
+      "model": "dream",
+      "shard": 0,
+      "gpu": 3,
+      "passed": true,
+      "mocked_cuda": true
+    },
+    {
+      "model": "dream",
+      "shard": 1,
+      "gpu": 4,
+      "passed": true,
+      "mocked_cuda": true
+    },
+    {
+      "model": "dream",
+      "shard": 2,
+      "gpu": 5,
+      "passed": true,
+      "mocked_cuda": true
+    },
+    {
+      "model": "dream",
+      "shard": 3,
+      "gpu": 6,
+      "passed": true,
+      "mocked_cuda": true
+    },
+    {
+      "model": "qwen",
+      "shard": 0,
+      "gpu": 7,
+      "passed": true,
+      "mocked_cuda": true
+    }
+  ],
+  "real_gpu_generation": false,
+  "partition_and_queue": "validated all 600 completions across eight jobs on 1/2/8 available slots"
+}

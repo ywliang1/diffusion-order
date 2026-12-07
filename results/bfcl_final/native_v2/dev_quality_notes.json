@@ -1,0 +1,22 @@
+{
+  "all_native_questions_retained": true,
+  "original_answers_unmodified": true,
+  "annotation_defects": {
+    "live_simple_106-63-0": [
+      {
+        "function": "record",
+        "parameter": "auto_loan_payment_start",
+        "required": true,
+        "defect": "empty set of accepted values in the original answer key"
+      },
+      {
+        "function": "record",
+        "parameter": "bank_hours_start",
+        "required": true,
+        "defect": "empty set of accepted values in the original answer key"
+      }
+    ]
+  },
+  "json_scoring": "strict complete JSON reader + unchanged official AST; official pipeline score also retained",
+  "interpretation": "Official benchmark label defects are distinct from model mistakes; dev metrics are descriptive."
+}

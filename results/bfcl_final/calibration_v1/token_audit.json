@@ -1,0 +1,2712 @@
+{
+  "models": {
+    "llada": {
+      "revision": "08b83a6feb34df1a6011b80c3c00c7563e963b07",
+      "checks": [
+        {
+          "item_id": "cal1-dev-n16-s0-h2-symbol_first-orders_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 823,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s0-h2-symbol_first-quotes_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 823,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s0-h2-price_first-orders_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 823,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s0-h2-price_first-quotes_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 823,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s0-h1-symbol_first-orders_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 813,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s0-h1-symbol_first-quotes_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 813,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s0-h1-price_first-orders_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 813,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s0-h1-price_first-quotes_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 813,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s1-h2-symbol_first-orders_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 823,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s1-h2-symbol_first-quotes_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 823,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s1-h2-price_first-orders_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 823,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s1-h2-price_first-quotes_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 823,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s1-h1-symbol_first-orders_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 813,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s1-h1-symbol_first-quotes_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 813,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s1-h1-price_first-orders_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 813,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s1-h1-price_first-quotes_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 813,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s2-h2-symbol_first-orders_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 823,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s2-h2-symbol_first-quotes_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 823,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s2-h2-price_first-orders_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 823,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s2-h2-price_first-quotes_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 823,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s2-h1-symbol_first-orders_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 813,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s2-h1-symbol_first-quotes_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 813,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s2-h1-price_first-orders_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 813,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s2-h1-price_first-quotes_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 813,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s3-h2-symbol_first-orders_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 823,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s3-h2-symbol_first-quotes_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 823,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s3-h2-price_first-orders_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 823,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s3-h2-price_first-quotes_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 823,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s3-h1-symbol_first-orders_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 813,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s3-h1-symbol_first-quotes_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 813,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s3-h1-price_first-orders_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 813,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s3-h1-price_first-quotes_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 813,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s4-h2-symbol_first-orders_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 823,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s4-h2-symbol_first-quotes_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 823,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s4-h2-price_first-orders_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 823,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s4-h2-price_first-quotes_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 823,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s4-h1-symbol_first-orders_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 813,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s4-h1-symbol_first-quotes_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 813,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s4-h1-price_first-orders_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 813,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s4-h1-price_first-quotes_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 813,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s5-h2-symbol_first-orders_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 823,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s5-h2-symbol_first-quotes_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 823,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s5-h2-price_first-orders_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 823,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s5-h2-price_first-quotes_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 823,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s5-h1-symbol_first-orders_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 813,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s5-h1-symbol_first-quotes_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 813,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s5-h1-price_first-orders_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 813,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s5-h1-price_first-quotes_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 813,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s6-h2-symbol_first-orders_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 823,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s6-h2-symbol_first-quotes_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 823,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s6-h2-price_first-orders_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 823,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s6-h2-price_first-quotes_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 823,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s6-h1-symbol_first-orders_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 813,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s6-h1-symbol_first-quotes_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 813,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s6-h1-price_first-orders_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 813,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s6-h1-price_first-quotes_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 813,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s7-h2-symbol_first-orders_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 823,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s7-h2-symbol_first-quotes_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 823,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s7-h2-price_first-orders_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 823,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s7-h2-price_first-quotes_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 823,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s7-h1-symbol_first-orders_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 813,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s7-h1-symbol_first-quotes_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 813,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s7-h1-price_first-orders_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 813,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s7-h1-price_first-quotes_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 813,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s0-h2-symbol_first-orders_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1511,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s0-h2-symbol_first-quotes_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1511,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s0-h2-price_first-orders_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1511,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s0-h2-price_first-quotes_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1511,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s0-h1-symbol_first-orders_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1485,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s0-h1-symbol_first-quotes_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1485,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s0-h1-price_first-orders_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1485,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s0-h1-price_first-quotes_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1485,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s1-h2-symbol_first-orders_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1511,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s1-h2-symbol_first-quotes_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1511,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s1-h2-price_first-orders_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1511,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s1-h2-price_first-quotes_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1511,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s1-h1-symbol_first-orders_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1485,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s1-h1-symbol_first-quotes_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1485,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s1-h1-price_first-orders_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1485,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s1-h1-price_first-quotes_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1485,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s2-h2-symbol_first-orders_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1511,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s2-h2-symbol_first-quotes_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1511,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s2-h2-price_first-orders_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1511,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s2-h2-price_first-quotes_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1511,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s2-h1-symbol_first-orders_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1485,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s2-h1-symbol_first-quotes_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1485,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s2-h1-price_first-orders_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1485,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s2-h1-price_first-quotes_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1485,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s3-h2-symbol_first-orders_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1511,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s3-h2-symbol_first-quotes_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1511,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s3-h2-price_first-orders_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1511,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s3-h2-price_first-quotes_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1511,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s3-h1-symbol_first-orders_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1485,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s3-h1-symbol_first-quotes_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1485,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s3-h1-price_first-orders_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1485,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s3-h1-price_first-quotes_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1485,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s4-h2-symbol_first-orders_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1511,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s4-h2-symbol_first-quotes_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1511,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s4-h2-price_first-orders_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1511,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s4-h2-price_first-quotes_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1511,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s4-h1-symbol_first-orders_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1485,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s4-h1-symbol_first-quotes_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1485,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s4-h1-price_first-orders_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1485,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s4-h1-price_first-quotes_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1485,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s5-h2-symbol_first-orders_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1511,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s5-h2-symbol_first-quotes_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1511,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s5-h2-price_first-orders_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1511,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s5-h2-price_first-quotes_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1511,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s5-h1-symbol_first-orders_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1485,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s5-h1-symbol_first-quotes_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1485,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s5-h1-price_first-orders_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1485,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s5-h1-price_first-quotes_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1485,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s6-h2-symbol_first-orders_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1511,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s6-h2-symbol_first-quotes_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1511,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s6-h2-price_first-orders_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1511,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s6-h2-price_first-quotes_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1511,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s6-h1-symbol_first-orders_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1485,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s6-h1-symbol_first-quotes_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1485,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s6-h1-price_first-orders_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1485,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s6-h1-price_first-quotes_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1485,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s7-h2-symbol_first-orders_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1511,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s7-h2-symbol_first-quotes_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1511,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s7-h2-price_first-orders_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1511,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s7-h2-price_first-quotes_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1511,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s7-h1-symbol_first-orders_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1485,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s7-h1-symbol_first-quotes_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1485,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s7-h1-price_first-orders_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1485,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s7-h1-price_first-quotes_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1485,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s0-h2-symbol_first-orders_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2887,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s0-h2-symbol_first-quotes_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2887,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s0-h2-price_first-orders_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2887,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s0-h2-price_first-quotes_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2887,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s0-h1-symbol_first-orders_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2829,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s0-h1-symbol_first-quotes_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2829,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s0-h1-price_first-orders_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2829,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s0-h1-price_first-quotes_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2829,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s1-h2-symbol_first-orders_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2887,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s1-h2-symbol_first-quotes_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2887,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s1-h2-price_first-orders_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2887,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s1-h2-price_first-quotes_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2887,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s1-h1-symbol_first-orders_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2829,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s1-h1-symbol_first-quotes_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2829,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s1-h1-price_first-orders_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2829,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s1-h1-price_first-quotes_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2829,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s2-h2-symbol_first-orders_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2887,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s2-h2-symbol_first-quotes_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2887,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s2-h2-price_first-orders_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2887,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s2-h2-price_first-quotes_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2887,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s2-h1-symbol_first-orders_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2829,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s2-h1-symbol_first-quotes_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2829,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s2-h1-price_first-orders_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2829,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s2-h1-price_first-quotes_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2829,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s3-h2-symbol_first-orders_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2887,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s3-h2-symbol_first-quotes_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2887,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s3-h2-price_first-orders_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2887,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s3-h2-price_first-quotes_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2887,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s3-h1-symbol_first-orders_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2829,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s3-h1-symbol_first-quotes_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2829,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s3-h1-price_first-orders_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2829,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s3-h1-price_first-quotes_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2829,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s4-h2-symbol_first-orders_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2887,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s4-h2-symbol_first-quotes_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2887,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s4-h2-price_first-orders_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2887,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s4-h2-price_first-quotes_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2887,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s4-h1-symbol_first-orders_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2829,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s4-h1-symbol_first-quotes_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2829,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s4-h1-price_first-orders_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2829,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s4-h1-price_first-quotes_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2829,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s5-h2-symbol_first-orders_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2887,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s5-h2-symbol_first-quotes_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2887,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s5-h2-price_first-orders_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2887,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s5-h2-price_first-quotes_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2887,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s5-h1-symbol_first-orders_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2829,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s5-h1-symbol_first-quotes_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2829,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s5-h1-price_first-orders_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2829,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s5-h1-price_first-quotes_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2829,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s6-h2-symbol_first-orders_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2887,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s6-h2-symbol_first-quotes_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2887,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s6-h2-price_first-orders_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2887,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s6-h2-price_first-quotes_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2887,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s6-h1-symbol_first-orders_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2829,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s6-h1-symbol_first-quotes_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2829,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s6-h1-price_first-orders_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2829,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s6-h1-price_first-quotes_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2829,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s7-h2-symbol_first-orders_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2887,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s7-h2-symbol_first-quotes_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2887,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s7-h2-price_first-orders_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2887,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s7-h2-price_first-quotes_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2887,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s7-h1-symbol_first-orders_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2829,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s7-h1-symbol_first-quotes_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2829,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s7-h1-price_first-orders_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2829,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s7-h1-price_first-quotes_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2829,
+          "aligned": true
+        }
+      ],
+      "min_context": 813,
+      "max_context": 2887
+    },
+    "dream": {
+      "revision": "05334cb9faaf763692dcf9d8737c642be2b2a6ae",
+      "checks": [
+        {
+          "item_id": "cal1-dev-n16-s0-h2-symbol_first-orders_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 795,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s0-h2-symbol_first-quotes_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 795,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s0-h2-price_first-orders_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 795,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s0-h2-price_first-quotes_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 795,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s0-h1-symbol_first-orders_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 782,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s0-h1-symbol_first-quotes_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 782,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s0-h1-price_first-orders_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 782,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s0-h1-price_first-quotes_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 782,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s1-h2-symbol_first-orders_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 795,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s1-h2-symbol_first-quotes_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 795,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s1-h2-price_first-orders_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 795,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s1-h2-price_first-quotes_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 795,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s1-h1-symbol_first-orders_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 782,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s1-h1-symbol_first-quotes_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 782,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s1-h1-price_first-orders_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 782,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s1-h1-price_first-quotes_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 782,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s2-h2-symbol_first-orders_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 795,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s2-h2-symbol_first-quotes_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 795,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s2-h2-price_first-orders_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 795,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s2-h2-price_first-quotes_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 795,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s2-h1-symbol_first-orders_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 782,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s2-h1-symbol_first-quotes_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 782,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s2-h1-price_first-orders_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 782,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s2-h1-price_first-quotes_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 782,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s3-h2-symbol_first-orders_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 795,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s3-h2-symbol_first-quotes_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 795,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s3-h2-price_first-orders_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 795,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s3-h2-price_first-quotes_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 795,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s3-h1-symbol_first-orders_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 782,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s3-h1-symbol_first-quotes_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 782,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s3-h1-price_first-orders_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 782,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s3-h1-price_first-quotes_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 782,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s4-h2-symbol_first-orders_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 795,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s4-h2-symbol_first-quotes_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 795,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s4-h2-price_first-orders_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 795,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s4-h2-price_first-quotes_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 795,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s4-h1-symbol_first-orders_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 782,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s4-h1-symbol_first-quotes_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 782,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s4-h1-price_first-orders_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 782,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s4-h1-price_first-quotes_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 782,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s5-h2-symbol_first-orders_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 795,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s5-h2-symbol_first-quotes_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 795,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s5-h2-price_first-orders_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 795,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s5-h2-price_first-quotes_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 795,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s5-h1-symbol_first-orders_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 782,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s5-h1-symbol_first-quotes_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 782,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s5-h1-price_first-orders_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 782,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s5-h1-price_first-quotes_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 782,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s6-h2-symbol_first-orders_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 795,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s6-h2-symbol_first-quotes_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 795,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s6-h2-price_first-orders_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 795,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s6-h2-price_first-quotes_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 795,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s6-h1-symbol_first-orders_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 782,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s6-h1-symbol_first-quotes_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 782,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s6-h1-price_first-orders_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 782,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s6-h1-price_first-quotes_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 782,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s7-h2-symbol_first-orders_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 795,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s7-h2-symbol_first-quotes_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 795,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s7-h2-price_first-orders_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 795,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s7-h2-price_first-quotes_first",
+          "table_size": 16,
+          "hop": 2,
+          "tokens": 795,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s7-h1-symbol_first-orders_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 782,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s7-h1-symbol_first-quotes_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 782,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s7-h1-price_first-orders_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 782,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n16-s7-h1-price_first-quotes_first",
+          "table_size": 16,
+          "hop": 1,
+          "tokens": 782,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s0-h2-symbol_first-orders_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1451,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s0-h2-symbol_first-quotes_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1451,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s0-h2-price_first-orders_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1451,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s0-h2-price_first-quotes_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1451,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s0-h1-symbol_first-orders_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1422,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s0-h1-symbol_first-quotes_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1422,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s0-h1-price_first-orders_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1422,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s0-h1-price_first-quotes_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1422,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s1-h2-symbol_first-orders_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1451,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s1-h2-symbol_first-quotes_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1451,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s1-h2-price_first-orders_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1451,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s1-h2-price_first-quotes_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1451,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s1-h1-symbol_first-orders_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1422,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s1-h1-symbol_first-quotes_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1422,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s1-h1-price_first-orders_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1422,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s1-h1-price_first-quotes_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1422,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s2-h2-symbol_first-orders_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1451,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s2-h2-symbol_first-quotes_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1451,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s2-h2-price_first-orders_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1451,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s2-h2-price_first-quotes_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1451,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s2-h1-symbol_first-orders_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1422,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s2-h1-symbol_first-quotes_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1422,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s2-h1-price_first-orders_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1422,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s2-h1-price_first-quotes_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1422,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s3-h2-symbol_first-orders_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1451,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s3-h2-symbol_first-quotes_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1451,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s3-h2-price_first-orders_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1451,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s3-h2-price_first-quotes_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1451,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s3-h1-symbol_first-orders_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1422,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s3-h1-symbol_first-quotes_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1422,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s3-h1-price_first-orders_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1422,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s3-h1-price_first-quotes_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1422,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s4-h2-symbol_first-orders_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1451,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s4-h2-symbol_first-quotes_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1451,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s4-h2-price_first-orders_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1451,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s4-h2-price_first-quotes_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1451,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s4-h1-symbol_first-orders_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1422,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s4-h1-symbol_first-quotes_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1422,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s4-h1-price_first-orders_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1422,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s4-h1-price_first-quotes_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1422,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s5-h2-symbol_first-orders_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1451,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s5-h2-symbol_first-quotes_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1451,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s5-h2-price_first-orders_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1451,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s5-h2-price_first-quotes_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1451,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s5-h1-symbol_first-orders_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1422,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s5-h1-symbol_first-quotes_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1422,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s5-h1-price_first-orders_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1422,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s5-h1-price_first-quotes_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1422,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s6-h2-symbol_first-orders_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1451,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s6-h2-symbol_first-quotes_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1451,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s6-h2-price_first-orders_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1451,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s6-h2-price_first-quotes_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1451,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s6-h1-symbol_first-orders_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1422,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s6-h1-symbol_first-quotes_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1422,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s6-h1-price_first-orders_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1422,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s6-h1-price_first-quotes_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1422,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s7-h2-symbol_first-orders_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1451,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s7-h2-symbol_first-quotes_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1451,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s7-h2-price_first-orders_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1451,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s7-h2-price_first-quotes_first",
+          "table_size": 32,
+          "hop": 2,
+          "tokens": 1451,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s7-h1-symbol_first-orders_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1422,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s7-h1-symbol_first-quotes_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1422,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s7-h1-price_first-orders_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1422,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n32-s7-h1-price_first-quotes_first",
+          "table_size": 32,
+          "hop": 1,
+          "tokens": 1422,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s0-h2-symbol_first-orders_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2763,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s0-h2-symbol_first-quotes_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2763,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s0-h2-price_first-orders_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2763,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s0-h2-price_first-quotes_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2763,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s0-h1-symbol_first-orders_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2702,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s0-h1-symbol_first-quotes_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2702,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s0-h1-price_first-orders_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2702,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s0-h1-price_first-quotes_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2702,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s1-h2-symbol_first-orders_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2763,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s1-h2-symbol_first-quotes_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2763,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s1-h2-price_first-orders_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2763,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s1-h2-price_first-quotes_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2763,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s1-h1-symbol_first-orders_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2702,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s1-h1-symbol_first-quotes_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2702,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s1-h1-price_first-orders_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2702,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s1-h1-price_first-quotes_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2702,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s2-h2-symbol_first-orders_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2763,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s2-h2-symbol_first-quotes_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2763,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s2-h2-price_first-orders_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2763,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s2-h2-price_first-quotes_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2763,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s2-h1-symbol_first-orders_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2702,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s2-h1-symbol_first-quotes_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2702,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s2-h1-price_first-orders_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2702,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s2-h1-price_first-quotes_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2702,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s3-h2-symbol_first-orders_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2763,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s3-h2-symbol_first-quotes_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2763,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s3-h2-price_first-orders_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2763,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s3-h2-price_first-quotes_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2763,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s3-h1-symbol_first-orders_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2702,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s3-h1-symbol_first-quotes_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2702,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s3-h1-price_first-orders_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2702,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s3-h1-price_first-quotes_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2702,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s4-h2-symbol_first-orders_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2763,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s4-h2-symbol_first-quotes_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2763,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s4-h2-price_first-orders_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2763,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s4-h2-price_first-quotes_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2763,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s4-h1-symbol_first-orders_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2702,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s4-h1-symbol_first-quotes_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2702,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s4-h1-price_first-orders_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2702,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s4-h1-price_first-quotes_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2702,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s5-h2-symbol_first-orders_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2763,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s5-h2-symbol_first-quotes_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2763,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s5-h2-price_first-orders_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2763,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s5-h2-price_first-quotes_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2763,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s5-h1-symbol_first-orders_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2702,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s5-h1-symbol_first-quotes_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2702,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s5-h1-price_first-orders_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2702,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s5-h1-price_first-quotes_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2702,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s6-h2-symbol_first-orders_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2763,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s6-h2-symbol_first-quotes_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2763,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s6-h2-price_first-orders_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2763,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s6-h2-price_first-quotes_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2763,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s6-h1-symbol_first-orders_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2702,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s6-h1-symbol_first-quotes_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2702,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s6-h1-price_first-orders_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2702,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s6-h1-price_first-quotes_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2702,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s7-h2-symbol_first-orders_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2763,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s7-h2-symbol_first-quotes_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2763,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s7-h2-price_first-orders_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2763,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s7-h2-price_first-quotes_first",
+          "table_size": 64,
+          "hop": 2,
+          "tokens": 2763,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s7-h1-symbol_first-orders_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2702,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s7-h1-symbol_first-quotes_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2702,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s7-h1-price_first-orders_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2702,
+          "aligned": true
+        },
+        {
+          "item_id": "cal1-dev-n64-s7-h1-price_first-quotes_first",
+          "table_size": 64,
+          "hop": 1,
+          "tokens": 2702,
+          "aligned": true
+        }
+      ],
+      "min_context": 782,
+      "max_context": 2763
+    }
+  },
+  "data_sha256": {
+    "symbol_pool.json": "47007cf50444fac0a7f1bb61d0ec948e3b7e06cbfae4868a78d78307aec95000",
+    "sources.jsonl": "fd45be90d26d72fc835a8075da466a7b00f64e870639c5a279be2686bec0b0e2",
+    "items.jsonl": "24ee6332e312f0063f1048e52efc637c0fa54337f5397295726f169e43ccb8c4",
+    "schemas.json": "9e8f8e39cac2f3a6f59dc2e2854eeb7404893af02bea085df05d6fa21cda89ca"
+  }
+}

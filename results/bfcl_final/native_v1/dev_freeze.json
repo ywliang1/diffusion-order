@@ -1,0 +1,63 @@
+{
+  "scope": "original native BFCL questions; development only",
+  "frozen_at_utc": "2026-11-30T02:16:51.052724+00:00",
+  "code_sha256": {
+    "dlm/models.py": "2ff3816c4c31e7a2d60afb44534376c7b25f04765146bac3c50f9fc11d34bce7",
+    "dlm/schedules.py": "e900f063046c888f48b751dc6c1ad2f3fb0f5772ad11910b226dabd06a7c5501",
+    "experiments/bfcl/final_stage/native/DEV_PROTOCOL.md": "cefae633ed222d8dcab3d8f78cd0bc38994b943c6883720e4661d3bcb13728d3",
+    "experiments/bfcl/final_stage/native/common.py": "71c7da908b5aead22f822f2206761e4eff4443a9fff42814b18ca02630fb59c3",
+    "experiments/bfcl/final_stage/native/decode.py": "5f5bbb38f3730a633a9cdc610b6559733c537ff6a6501c9a6ee402404367e588",
+    "experiments/bfcl/final_stage/native/evaluate.py": "bc9626f8d4cf449ed2d57d5ac8fe0660c481655f49ba29fda4d10597c5e8690c",
+    "experiments/bfcl/final_stage/native/launch.py": "6d583f661d9cf20ec366c22978ebc0d1ef97ba52ab775c0b1df4da7d62f9208f",
+    "experiments/bfcl/final_stage/native/prepare.py": "d6bd28660cc7dd48c44c564fe738067a9421d0ef86e7f36715fb4f1bd59508ef",
+    "experiments/bfcl/final_stage/native/reference.py": "77b4323bf9ce369536124c6df5ea2a7bd43e20220ef74628255f7ae9be4da28a",
+    "experiments/bfcl/final_stage/native/run.py": "051e74b6f4e28555dd8c02c270de6264eec53a404a64824f4817ab69b559ef8a",
+    "experiments/bfcl/final_stage/native/run_dev.sh": "8e3d6eac6557cc097d3ba2be574e5236c2ea9f5992555574511690de9278140c",
+    "experiments/bfcl/final_stage/native/score.py": "f221cd829de20d6bf567c45e177f210f0827f3ff05552597509840226246a4bd",
+    "experiments/bfcl/inventory.py": "c5d38f6f1eaec429706df8a7d5bf65ec16220782492ee98f6e30bbd8be75ff66"
+  },
+  "data_sha256": {
+    "catalog.jsonl": "ed60886ad607bbbb8f8d5dec30f0797cdc0e4652d19ac2162596a57b6c1b8295",
+    "context_audit.json": "ed9ec15dcce88151c0fd45ba1d3dfd0488c976783b1921979e2a79838326640c",
+    "dev.jsonl": "dd3cf857d46a5d926682e83952a70f27397bb86117489c3ef38494229c9712bc",
+    "test.jsonl": "9834791887842326e5fe71960d87f87f972a66504987812185b1525641e0ab3b",
+    "dev_answers.jsonl": "7276c97142fe17eb45cab60906f926ba55c2d29caa62b954deea2bd5734fd26a",
+    "source_provenance.json": "96cf1f743e23d590b453fd9591f569db8d215a1689e117fd52cb78e334ac3b4c",
+    "split_manifest.json": "2448e8f83d27664158c21a6379699dc3bab990214e70a11c8adda55ad3296be9",
+    "dev_config.json": "0ee6362a440de0bab40ac3b19a878bb8a709362a4909e83d238a6bba1f677e2a",
+    "dev_gold_checks.json": "6d48a820a251690e52486912c149b05d1c1246a0040fca28e7d46fb514c795fa",
+    "scorer_validation_final.json": "e70146d641a97200666a614e08908aa73a3054e3ee3116e1272e559b099b762a",
+    "stop_token_audit.json": "880dacc7bb27a12e2c52f19c396d9d2a2da1e51101e00636183b45289b69e3f4",
+    "native_question_audit.json": "eff5442f9a62b6060d20691e47553435f72639b4186da49baab64e5d0b27a61c"
+  },
+  "models": {
+    "llada": "08b83a6feb34df1a6011b80c3c00c7563e963b07",
+    "dream": "05334cb9faaf763692dcf9d8737c642be2b2a6ae",
+    "qwen": "a09a35458c702b33eeacc393d103063234e8bc28"
+  },
+  "config": {
+    "stage": "native-bfcl-development-only",
+    "seed": 1299201,
+    "output_tokens": 384,
+    "output_rule": "round up (longest validated dev reference + EOS + 32-token margin) to a multiple of 64",
+    "dev_reference_max_tokens": {
+      "llada": {
+        "python": 285,
+        "json": 306
+      },
+      "dream": {
+        "python": 274,
+        "json": 303
+      },
+      "qwen": {
+        "python": 274,
+        "json": 303
+      }
+    },
+    "context_limit": 4096,
+    "masked_tokens_committed_per_pass": 1,
+    "diffusion_passes": 384,
+    "eos_rule": "fill the entire canvas, then crop at the earliest final EOS by output position",
+    "main_generation_enabled": false
+  }
+}

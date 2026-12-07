@@ -1,0 +1,6 @@
+model,policy,questions,both_correct,strict_reader_only,official_pipeline_only,both_wrong,strict_correct,official_correct
+llada,CF,200,149,0,0,51,149,149
+llada,L2R,200,159,1,0,40,160,159
+dream,CF,200,140,0,6,54,140,146
+dream,L2R,200,154,0,1,45,154,155
+qwen,AR,200,162,1,0,37,163,162

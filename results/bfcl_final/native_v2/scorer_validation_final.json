@@ -1,0 +1,159 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "format": "python",
+      "case": "gold_optional_omitted",
+      "passed": true
+    },
+    {
+      "format": "python",
+      "case": "alternative_ground_truth",
+      "passed": true
+    },
+    {
+      "format": "python",
+      "case": "optional_supplied",
+      "passed": true
+    },
+    {
+      "format": "python",
+      "case": "wrong_name_no_dot_repair",
+      "passed": true
+    },
+    {
+      "format": "python",
+      "case": "wrong_value",
+      "passed": true
+    },
+    {
+      "format": "python",
+      "case": "missing_required",
+      "passed": true
+    },
+    {
+      "format": "python",
+      "case": "unexpected_argument",
+      "passed": true
+    },
+    {
+      "format": "python",
+      "case": "wrong_boolean_type",
+      "passed": true
+    },
+    {
+      "format": "python",
+      "case": "wrong_count",
+      "passed": true
+    },
+    {
+      "format": "python",
+      "case": "empty_list",
+      "passed": true
+    },
+    {
+      "format": "python",
+      "case": "empty_response",
+      "passed": true
+    },
+    {
+      "format": "python",
+      "case": "malformed_response",
+      "passed": true
+    },
+    {
+      "format": "python",
+      "case": "multiple_function_selection",
+      "passed": true
+    },
+    {
+      "format": "python",
+      "case": "checker_exception_propagates",
+      "passed": true
+    },
+    {
+      "format": "json",
+      "case": "gold_optional_omitted",
+      "passed": true
+    },
+    {
+      "format": "json",
+      "case": "alternative_ground_truth",
+      "passed": true
+    },
+    {
+      "format": "json",
+      "case": "optional_supplied",
+      "passed": true
+    },
+    {
+      "format": "json",
+      "case": "wrong_name_no_dot_repair",
+      "passed": true
+    },
+    {
+      "format": "json",
+      "case": "wrong_value",
+      "passed": true
+    },
+    {
+      "format": "json",
+      "case": "missing_required",
+      "passed": true
+    },
+    {
+      "format": "json",
+      "case": "unexpected_argument",
+      "passed": true
+    },
+    {
+      "format": "json",
+      "case": "wrong_boolean_type",
+      "passed": true
+    },
+    {
+      "format": "json",
+      "case": "wrong_count",
+      "passed": true
+    },
+    {
+      "format": "json",
+      "case": "empty_list",
+      "passed": true
+    },
+    {
+      "format": "json",
+      "case": "empty_response",
+      "passed": true
+    },
+    {
+      "format": "json",
+      "case": "malformed_response",
+      "passed": true
+    },
+    {
+      "format": "json",
+      "case": "multiple_function_selection",
+      "passed": true
+    },
+    {
+      "format": "json",
+      "case": "checker_exception_propagates",
+      "passed": true
+    },
+    {
+      "format": "python",
+      "case": "nested_array_of_dicts",
+      "passed": true,
+      "official_pipeline_correct": true
+    },
+    {
+      "format": "json",
+      "case": "nested_array_of_dicts",
+      "passed": true,
+      "official_pipeline_correct": false
+    }
+  ],
+  "scope": "software fixtures only; not BFCL model results",
+  "score_source_sha256": "f221cd829de20d6bf567c45e177f210f0827f3ff05552597509840226246a4bd"
+}

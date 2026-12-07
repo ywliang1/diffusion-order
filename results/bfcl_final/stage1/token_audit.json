@@ -1,0 +1,1168 @@
+{
+  "llada": {
+    "revision": "08b83a6feb34df1a6011b80c3c00c7563e963b07",
+    "checks": [
+      {
+        "item_id": "dev-n4-s0-h2-symbol_first-orders_first",
+        "tokens": 307,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n4-s0-h2-symbol_first-quotes_first",
+        "tokens": 307,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n4-s0-h2-price_first-orders_first",
+        "tokens": 307,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n4-s0-h2-price_first-quotes_first",
+        "tokens": 307,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n4-s0-h1-symbol_first-orders_first",
+        "tokens": 309,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n4-s0-h1-symbol_first-quotes_first",
+        "tokens": 309,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n4-s0-h1-price_first-orders_first",
+        "tokens": 309,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n4-s0-h1-price_first-quotes_first",
+        "tokens": 309,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n4-s1-h2-symbol_first-orders_first",
+        "tokens": 307,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n4-s1-h2-symbol_first-quotes_first",
+        "tokens": 307,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n4-s1-h2-price_first-orders_first",
+        "tokens": 307,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n4-s1-h2-price_first-quotes_first",
+        "tokens": 307,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n4-s1-h1-symbol_first-orders_first",
+        "tokens": 309,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n4-s1-h1-symbol_first-quotes_first",
+        "tokens": 309,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n4-s1-h1-price_first-orders_first",
+        "tokens": 309,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n4-s1-h1-price_first-quotes_first",
+        "tokens": 309,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n4-s2-h2-symbol_first-orders_first",
+        "tokens": 307,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n4-s2-h2-symbol_first-quotes_first",
+        "tokens": 307,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n4-s2-h2-price_first-orders_first",
+        "tokens": 307,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n4-s2-h2-price_first-quotes_first",
+        "tokens": 307,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n4-s2-h1-symbol_first-orders_first",
+        "tokens": 309,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n4-s2-h1-symbol_first-quotes_first",
+        "tokens": 309,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n4-s2-h1-price_first-orders_first",
+        "tokens": 309,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n4-s2-h1-price_first-quotes_first",
+        "tokens": 309,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n4-s3-h2-symbol_first-orders_first",
+        "tokens": 307,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n4-s3-h2-symbol_first-quotes_first",
+        "tokens": 307,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n4-s3-h2-price_first-orders_first",
+        "tokens": 307,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n4-s3-h2-price_first-quotes_first",
+        "tokens": 307,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n4-s3-h1-symbol_first-orders_first",
+        "tokens": 309,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n4-s3-h1-symbol_first-quotes_first",
+        "tokens": 309,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n4-s3-h1-price_first-orders_first",
+        "tokens": 309,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n4-s3-h1-price_first-quotes_first",
+        "tokens": 309,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n8-s0-h2-symbol_first-orders_first",
+        "tokens": 479,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n8-s0-h2-symbol_first-quotes_first",
+        "tokens": 479,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n8-s0-h2-price_first-orders_first",
+        "tokens": 479,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n8-s0-h2-price_first-quotes_first",
+        "tokens": 479,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n8-s0-h1-symbol_first-orders_first",
+        "tokens": 477,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n8-s0-h1-symbol_first-quotes_first",
+        "tokens": 477,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n8-s0-h1-price_first-orders_first",
+        "tokens": 477,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n8-s0-h1-price_first-quotes_first",
+        "tokens": 477,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n8-s1-h2-symbol_first-orders_first",
+        "tokens": 479,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n8-s1-h2-symbol_first-quotes_first",
+        "tokens": 479,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n8-s1-h2-price_first-orders_first",
+        "tokens": 479,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n8-s1-h2-price_first-quotes_first",
+        "tokens": 479,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n8-s1-h1-symbol_first-orders_first",
+        "tokens": 477,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n8-s1-h1-symbol_first-quotes_first",
+        "tokens": 477,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n8-s1-h1-price_first-orders_first",
+        "tokens": 477,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n8-s1-h1-price_first-quotes_first",
+        "tokens": 477,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n8-s2-h2-symbol_first-orders_first",
+        "tokens": 479,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n8-s2-h2-symbol_first-quotes_first",
+        "tokens": 479,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n8-s2-h2-price_first-orders_first",
+        "tokens": 479,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n8-s2-h2-price_first-quotes_first",
+        "tokens": 479,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n8-s2-h1-symbol_first-orders_first",
+        "tokens": 477,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n8-s2-h1-symbol_first-quotes_first",
+        "tokens": 477,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n8-s2-h1-price_first-orders_first",
+        "tokens": 477,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n8-s2-h1-price_first-quotes_first",
+        "tokens": 477,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n8-s3-h2-symbol_first-orders_first",
+        "tokens": 479,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n8-s3-h2-symbol_first-quotes_first",
+        "tokens": 479,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n8-s3-h2-price_first-orders_first",
+        "tokens": 479,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n8-s3-h2-price_first-quotes_first",
+        "tokens": 479,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n8-s3-h1-symbol_first-orders_first",
+        "tokens": 477,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n8-s3-h1-symbol_first-quotes_first",
+        "tokens": 477,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n8-s3-h1-price_first-orders_first",
+        "tokens": 477,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n8-s3-h1-price_first-quotes_first",
+        "tokens": 477,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      }
+    ],
+    "min_context": 307,
+    "max_context": 479
+  },
+  "dream": {
+    "revision": "05334cb9faaf763692dcf9d8737c642be2b2a6ae",
+    "checks": [
+      {
+        "item_id": "dev-n4-s0-h2-symbol_first-orders_first",
+        "tokens": 303,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n4-s0-h2-symbol_first-quotes_first",
+        "tokens": 303,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n4-s0-h2-price_first-orders_first",
+        "tokens": 303,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n4-s0-h2-price_first-quotes_first",
+        "tokens": 303,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n4-s0-h1-symbol_first-orders_first",
+        "tokens": 302,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n4-s0-h1-symbol_first-quotes_first",
+        "tokens": 302,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n4-s0-h1-price_first-orders_first",
+        "tokens": 302,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n4-s0-h1-price_first-quotes_first",
+        "tokens": 302,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n4-s1-h2-symbol_first-orders_first",
+        "tokens": 303,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n4-s1-h2-symbol_first-quotes_first",
+        "tokens": 303,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n4-s1-h2-price_first-orders_first",
+        "tokens": 303,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n4-s1-h2-price_first-quotes_first",
+        "tokens": 303,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n4-s1-h1-symbol_first-orders_first",
+        "tokens": 302,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n4-s1-h1-symbol_first-quotes_first",
+        "tokens": 302,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n4-s1-h1-price_first-orders_first",
+        "tokens": 302,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n4-s1-h1-price_first-quotes_first",
+        "tokens": 302,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n4-s2-h2-symbol_first-orders_first",
+        "tokens": 303,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n4-s2-h2-symbol_first-quotes_first",
+        "tokens": 303,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n4-s2-h2-price_first-orders_first",
+        "tokens": 303,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n4-s2-h2-price_first-quotes_first",
+        "tokens": 303,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n4-s2-h1-symbol_first-orders_first",
+        "tokens": 302,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n4-s2-h1-symbol_first-quotes_first",
+        "tokens": 302,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n4-s2-h1-price_first-orders_first",
+        "tokens": 302,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n4-s2-h1-price_first-quotes_first",
+        "tokens": 302,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n4-s3-h2-symbol_first-orders_first",
+        "tokens": 303,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n4-s3-h2-symbol_first-quotes_first",
+        "tokens": 303,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n4-s3-h2-price_first-orders_first",
+        "tokens": 303,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n4-s3-h2-price_first-quotes_first",
+        "tokens": 303,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n4-s3-h1-symbol_first-orders_first",
+        "tokens": 302,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n4-s3-h1-symbol_first-quotes_first",
+        "tokens": 302,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n4-s3-h1-price_first-orders_first",
+        "tokens": 302,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n4-s3-h1-price_first-quotes_first",
+        "tokens": 302,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n8-s0-h2-symbol_first-orders_first",
+        "tokens": 467,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n8-s0-h2-symbol_first-quotes_first",
+        "tokens": 467,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n8-s0-h2-price_first-orders_first",
+        "tokens": 467,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n8-s0-h2-price_first-quotes_first",
+        "tokens": 467,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n8-s0-h1-symbol_first-orders_first",
+        "tokens": 462,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n8-s0-h1-symbol_first-quotes_first",
+        "tokens": 462,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n8-s0-h1-price_first-orders_first",
+        "tokens": 462,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n8-s0-h1-price_first-quotes_first",
+        "tokens": 462,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n8-s1-h2-symbol_first-orders_first",
+        "tokens": 467,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n8-s1-h2-symbol_first-quotes_first",
+        "tokens": 467,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n8-s1-h2-price_first-orders_first",
+        "tokens": 467,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n8-s1-h2-price_first-quotes_first",
+        "tokens": 467,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n8-s1-h1-symbol_first-orders_first",
+        "tokens": 462,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n8-s1-h1-symbol_first-quotes_first",
+        "tokens": 462,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n8-s1-h1-price_first-orders_first",
+        "tokens": 462,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n8-s1-h1-price_first-quotes_first",
+        "tokens": 462,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n8-s2-h2-symbol_first-orders_first",
+        "tokens": 467,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n8-s2-h2-symbol_first-quotes_first",
+        "tokens": 467,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n8-s2-h2-price_first-orders_first",
+        "tokens": 467,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n8-s2-h2-price_first-quotes_first",
+        "tokens": 467,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n8-s2-h1-symbol_first-orders_first",
+        "tokens": 462,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n8-s2-h1-symbol_first-quotes_first",
+        "tokens": 462,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n8-s2-h1-price_first-orders_first",
+        "tokens": 462,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n8-s2-h1-price_first-quotes_first",
+        "tokens": 462,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n8-s3-h2-symbol_first-orders_first",
+        "tokens": 467,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n8-s3-h2-symbol_first-quotes_first",
+        "tokens": 467,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n8-s3-h2-price_first-orders_first",
+        "tokens": 467,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n8-s3-h2-price_first-quotes_first",
+        "tokens": 467,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n8-s3-h1-symbol_first-orders_first",
+        "tokens": 462,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n8-s3-h1-symbol_first-quotes_first",
+        "tokens": 462,
+        "aligned": true,
+        "field_tokens": {
+          "symbol": 2,
+          "price": 6
+        }
+      },
+      {
+        "item_id": "dev-n8-s3-h1-price_first-orders_first",
+        "tokens": 462,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      },
+      {
+        "item_id": "dev-n8-s3-h1-price_first-quotes_first",
+        "tokens": 462,
+        "aligned": true,
+        "field_tokens": {
+          "price": 6,
+          "symbol": 2
+        }
+      }
+    ],
+    "min_context": 302,
+    "max_context": 467
+  }
+}

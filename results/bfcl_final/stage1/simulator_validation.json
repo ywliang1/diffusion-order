@@ -1,0 +1,61 @@
+{
+  "checks": [
+    {
+      "source_id": "dev-n4-s0",
+      "simulator_chain": true,
+      "simulator_order": true,
+      "official_checker_gold": true,
+      "official_checker_wrong_price_rejected": true
+    },
+    {
+      "source_id": "dev-n4-s1",
+      "simulator_chain": true,
+      "simulator_order": true,
+      "official_checker_gold": true,
+      "official_checker_wrong_price_rejected": true
+    },
+    {
+      "source_id": "dev-n4-s2",
+      "simulator_chain": true,
+      "simulator_order": true,
+      "official_checker_gold": true,
+      "official_checker_wrong_price_rejected": true
+    },
+    {
+      "source_id": "dev-n4-s3",
+      "simulator_chain": true,
+      "simulator_order": true,
+      "official_checker_gold": true,
+      "official_checker_wrong_price_rejected": true
+    },
+    {
+      "source_id": "dev-n8-s0",
+      "simulator_chain": true,
+      "simulator_order": true,
+      "official_checker_gold": true,
+      "official_checker_wrong_price_rejected": true
+    },
+    {
+      "source_id": "dev-n8-s1",
+      "simulator_chain": true,
+      "simulator_order": true,
+      "official_checker_gold": true,
+      "official_checker_wrong_price_rejected": true
+    },
+    {
+      "source_id": "dev-n8-s2",
+      "simulator_chain": true,
+      "simulator_order": true,
+      "official_checker_gold": true,
+      "official_checker_wrong_price_rejected": true
+    },
+    {
+      "source_id": "dev-n8-s3",
+      "simulator_chain": true,
+      "simulator_order": true,
+      "official_checker_gold": true,
+      "official_checker_wrong_price_rejected": true
+    }
+  ],
+  "all_passed": true
+}

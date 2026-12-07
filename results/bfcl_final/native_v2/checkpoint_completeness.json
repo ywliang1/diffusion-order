@@ -1,0 +1,34 @@
+{
+  "llada": {
+    "files": [
+      "model-00001-of-00006.safetensors",
+      "model-00002-of-00006.safetensors",
+      "model-00003-of-00006.safetensors",
+      "model-00004-of-00006.safetensors",
+      "model-00005-of-00006.safetensors",
+      "model-00006-of-00006.safetensors"
+    ],
+    "total_bytes": 16031197112,
+    "all_files_present": true
+  },
+  "dream": {
+    "files": [
+      "model-00001-of-00004.safetensors",
+      "model-00002-of-00004.safetensors",
+      "model-00003-of-00004.safetensors",
+      "model-00004-of-00004.safetensors"
+    ],
+    "total_bytes": 15231271864,
+    "all_files_present": true
+  },
+  "qwen": {
+    "files": [
+      "model-00001-of-00004.safetensors",
+      "model-00002-of-00004.safetensors",
+      "model-00003-of-00004.safetensors",
+      "model-00004-of-00004.safetensors"
+    ],
+    "total_bytes": 15231271888,
+    "all_files_present": true
+  }
+}

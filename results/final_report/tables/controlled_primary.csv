@@ -1,0 +1,3 @@
+model,estimate_pp,ci95_lo_pp,ci95_hi_pp,adjusted_lo_pp,adjusted_hi_pp,independent_states
+llada,4.3125,3.0,5.6875,2.8125,5.9375,400
+dream,6.0,4.5625,7.5625,4.375,7.75,400

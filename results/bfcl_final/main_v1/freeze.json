@@ -1,0 +1,67 @@
+{
+  "scope": "bfcl-derived-main-v1 held-out test",
+  "config": {
+    "study": "bfcl-derived-main-v1",
+    "split": "test",
+    "table_size": 32,
+    "source_count": 400,
+    "position_strata": 8,
+    "data_seed": 1299061,
+    "decode_seed": 1299061,
+    "bootstrap_seed": 1299077,
+    "bootstrap_replicates": 10000,
+    "models": [
+      "llada",
+      "dream"
+    ],
+    "schedules": [
+      "PF",
+      "DF",
+      "CF"
+    ],
+    "primary_outcome": "dependent_correct",
+    "primary_contrast": "(PF-DF)_two_hop - (PF-DF)_one_hop",
+    "primary_family_size": 2,
+    "context_limit": 4096
+  },
+  "frozen_at_utc": "2026-11-29T11:04:10.019868+00:00",
+  "git_commit": "fee38d30cef8b3380afd3cfd826ed60450bb2dfa",
+  "git_dirty": true,
+  "code_sha256": {
+    "dlm/canvas.py": "c3992cd49487357448f393b83f74a02027e47a7796058ea11f468d9b9110953f",
+    "dlm/decoder.py": "9469559b891b3a9b88a80bed27993a164906910a44aa6a12a2937d363d6d2e1d",
+    "dlm/models.py": "2ff3816c4c31e7a2d60afb44534376c7b25f04765146bac3c50f9fc11d34bce7",
+    "dlm/schedules.py": "e900f063046c888f48b751dc6c1ad2f3fb0f5772ad11910b226dabd06a7c5501",
+    "experiments/bfcl/final_stage/calibration/PROTOCOL.md": "a638d470d039a36dd7021bd07723611f565e4d108af84f77f77e50b9c2d848f7",
+    "experiments/bfcl/final_stage/calibration/analyze.py": "6e6e9a833e9e8c5e16b45db05abc30d39b3e4d9894771956a75e063285fc4b23",
+    "experiments/bfcl/final_stage/calibration/prepare.py": "b725a0b7898064154403f6973b07511fbed485eed09d3a55842d7f4471d8e251",
+    "experiments/bfcl/final_stage/calibration/run.py": "3d4578e1be26a9ee31d2edd903698883c96f921a8f0ce1690419dd42291bc617",
+    "experiments/bfcl/final_stage/calibration/run_gpu.sh": "96dce44a358e831f1cae8576fac0709bc394cd1f9ed2781376e24d4439c261be",
+    "experiments/bfcl/final_stage/main/PREREG.md": "a643a4d4a22d0230aa8960126981d799334799f0c8c5cafcc46e9bbf87ad6505",
+    "experiments/bfcl/final_stage/main/analyze.py": "1f443d194c725b8cbb49c68cbe4ca9ac1c142d141482ed79a44a9588f036d902",
+    "experiments/bfcl/final_stage/main/config.json": "b97689a9689de6bc72450855bd3d73dddc1efea39767f922b4ffee8451882006",
+    "experiments/bfcl/final_stage/main/prepare.py": "5f13221cd437fd7ed46329b6033e81b7b04bb6a69f6dc10735aa15aaad1abaf0",
+    "experiments/bfcl/final_stage/main/run.py": "2a7b56c2ec791ed26fa63e773e392f008fa379fd2072fc232fd79671b6834e40",
+    "experiments/bfcl/final_stage/main/run_gpu.sh": "c1e7a6dff819edb0c3cd2e357fa88c4bdfd7655b0bea0fdd21a4ca04b775a553",
+    "experiments/bfcl/final_stage/main/stats.py": "cfa63aba4ec6dec25fb150dc206ff0d55a66d4b7f123521b931625775b7eced8",
+    "experiments/bfcl/final_stage/stage1.py": "3b10954808381ff69465aa8babb50f6635b0aec1e80138eb85e3d1619d08a016",
+    "experiments/bfcl/final_stage/stage1_run.py": "2d24a9f95feda812ec2d866045dd947b34c88a4191c2b8462619baf95f6148d0",
+    "experiments/bfcl/inventory.py": "c5d38f6f1eaec429706df8a7d5bf65ec16220782492ee98f6e30bbd8be75ff66"
+  },
+  "data_sha256": {
+    "symbol_pool.json": "47007cf50444fac0a7f1bb61d0ec948e3b7e06cbfae4868a78d78307aec95000",
+    "sources.jsonl": "8cbc04447d2fa4761a93c7cb34906a0013b1c45e9b59823c968e56e1acda3547",
+    "items.jsonl": "957221f377a7d6c748486c107b40190fe7ed82147506efd837130e6510cad15e",
+    "schemas.json": "9e8f8e39cac2f3a6f59dc2e2854eeb7404893af02bea085df05d6fa21cda89ca",
+    "design_decision.json": "0d0a05881b54fa55f0773d0c01ca386990dd6c61fa7dff7c44eae30a68b45201",
+    "manifest.json": "27f1b4d13d8fca6b87166520121af7c7c01aa98e0ed424180d94a58057908f88",
+    "simulator_validation.json": "3f09527c6808aa91ef810588edad029640dabdbbbf4a309fca7964856097d055",
+    "token_audit.json": "da9ee198dbd8cbb250a5ff6a1f7b181ae95a4deae434aa98227ef73f07673a2f",
+    "source_provenance.json": "6c5864a6fa34faa2f29ed316737d7e93aecbadc520c8110c68c379136318892b"
+  },
+  "models": {
+    "llada": "08b83a6feb34df1a6011b80c3c00c7563e963b07",
+    "dream": "05334cb9faaf763692dcf9d8737c642be2b2a6ae"
+  },
+  "parent_calibration_freeze_sha256": "2d89c9e0aeb9f3716f14012b2c045e751099ba71f8d75062cc3c77b7a63ae131"
+}

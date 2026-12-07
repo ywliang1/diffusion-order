@@ -1,0 +1,9 @@
+model,shard,completed,attempts,summed_attempt_seconds,hosts,gpu_names
+llada,0,335,1,30641.99866919592,rosetta7.csail.mit.edu,NVIDIA RTX A6000
+llada,1,335,1,31564.277125073946,rosetta7.csail.mit.edu,NVIDIA RTX A6000
+llada,2,330,1,31571.146339585073,rosetta7.csail.mit.edu,NVIDIA RTX A6000
+dream,0,250,1,26471.113194976002,rosetta7.csail.mit.edu,NVIDIA RTX A6000
+dream,1,250,1,26857.28814055992,rosetta7.csail.mit.edu,NVIDIA RTX A6000
+dream,2,250,1,29403.797674611094,rosetta7.csail.mit.edu,NVIDIA RTX A6000
+dream,3,250,1,28390.101513036992,rosetta7.csail.mit.edu,NVIDIA RTX A6000
+qwen,0,400,1,702.6496055989992,rosetta7.csail.mit.edu,NVIDIA RTX A6000

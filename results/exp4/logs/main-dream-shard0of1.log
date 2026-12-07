@@ -1,0 +1,73 @@
+
+LAUNCH attempt 1 Tue Nov 17 23:51:46 2026 host rosetta21.csail.mit.edu
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:12<00:36, 12.28s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:28<00:29, 14.81s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:41<00:13, 13.64s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:45<00:00, 10.13s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:45<00:00, 11.47s/it]
+/data/rbg/users/linrui/llada/.venv/lib/python3.12/site-packages/transformers/generation/configuration_utils.py:590: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.0` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`. This was detected when initializing the generation config instance, which means the corresponding file may hold incorrect parameterization and should be fixed.
+  warnings.warn(
+/data/rbg/users/linrui/llada/.venv/lib/python3.12/site-packages/transformers/generation/configuration_utils.py:590: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.0` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+START shard 0/1 groups 1600 todo 1600 gpu 7 NVIDIA RTX A6000
+PROGRESS 200 rows 49.1s
+PROGRESS 400 rows 90.7s
+PROGRESS 600 rows 132.4s
+PROGRESS 800 rows 174.1s
+PROGRESS 1000 rows 215.9s
+PROGRESS 1200 rows 257.8s
+PROGRESS 1400 rows 299.7s
+PROGRESS 1600 rows 341.6s
+PROGRESS 1800 rows 383.5s
+PROGRESS 2000 rows 425.3s
+PROGRESS 2200 rows 467.1s
+PROGRESS 2400 rows 508.9s
+PROGRESS 2600 rows 550.6s
+PROGRESS 2800 rows 592.3s
+PROGRESS 3000 rows 634.1s
+PROGRESS 3200 rows 675.8s
+PROGRESS 3400 rows 717.6s
+PROGRESS 3600 rows 759.3s
+PROGRESS 3800 rows 801.1s
+PROGRESS 4000 rows 842.8s
+PROGRESS 4200 rows 884.6s
+PROGRESS 4400 rows 926.3s
+PROGRESS 4600 rows 968.0s
+PROGRESS 4800 rows 1009.8s
+PROGRESS 5000 rows 1051.7s
+PROGRESS 5200 rows 1093.5s
+PROGRESS 5400 rows 1135.4s
+PROGRESS 5600 rows 1177.2s
+PROGRESS 5800 rows 1219.0s
+PROGRESS 6000 rows 1260.9s
+PROGRESS 6200 rows 1302.7s
+PROGRESS 6400 rows 1344.5s
+PROGRESS 6600 rows 1386.3s
+PROGRESS 6800 rows 1428.1s
+PROGRESS 7000 rows 1470.0s
+PROGRESS 7200 rows 1511.8s
+PROGRESS 7400 rows 1553.7s
+PROGRESS 7600 rows 1595.6s
+PROGRESS 7800 rows 1637.4s
+PROGRESS 8000 rows 1679.1s
+PROGRESS 8200 rows 1720.9s
+PROGRESS 8400 rows 1762.6s
+PROGRESS 8600 rows 1804.4s
+PROGRESS 8800 rows 1846.1s
+PROGRESS 9000 rows 1887.9s
+PROGRESS 9200 rows 1929.6s
+PROGRESS 9400 rows 1971.3s
+PROGRESS 9600 rows 2013.1s
+PROGRESS 9800 rows 2054.8s
+PROGRESS 10000 rows 2096.5s
+PROGRESS 10200 rows 2138.2s
+PROGRESS 10400 rows 2180.0s
+PROGRESS 10600 rows 2221.8s
+PROGRESS 10800 rows 2263.5s
+PROGRESS 11000 rows 2305.3s
+PROGRESS 11200 rows 2347.1s
+PROGRESS 11400 rows 2388.9s
+PROGRESS 11600 rows 2430.7s
+PROGRESS 11800 rows 2472.5s
+PROGRESS 12000 rows 2514.3s
+PROGRESS 12200 rows 2556.0s
+PROGRESS 12400 rows 2597.7s
+PROGRESS 12600 rows 2639.5s
+PROGRESS 12800 rows 2681.3s
+DONE shard 0 new 12800 seconds 2681.3 peak_GB 15.71

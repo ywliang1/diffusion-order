@@ -1,0 +1,8 @@
+{
+  "purpose": "Reserve prompts inspected during the November 28 survey for development, not final testing. Historical prepared/trace IDs are added automatically by inventory.py.",
+  "items": [
+    {"id": "multi_turn_base_0", "reason": "Prompt structure inspected during survey; reserve the same base-case family in all multi-turn variants."},
+    {"id": "web_search_0", "reason": "Prompt inspected during survey; development only if this category is used."},
+    {"id": "memory_0-customer-0", "reason": "Prompt inspected during survey; development only if this category is used."}
+  ]
+}

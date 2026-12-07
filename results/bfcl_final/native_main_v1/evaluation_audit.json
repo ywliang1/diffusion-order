@@ -1,0 +1,58 @@
+{
+  "all_passed": true,
+  "complete_grid": 2400,
+  "questions_per_arm": 200,
+  "source_category_counts": {
+    "simple_python": 50,
+    "live_simple": 50,
+    "live_multiple": 100
+  },
+  "raw_predictions_unchanged_from_pre_evaluation_audit": true,
+  "freeze_sha256": "cbc1ebbfb0629769952f340732c259baa4c8d8f3c366936d64429aea19f0d161",
+  "scores_sha256": "c4096a16a25facbd44b9a89bdc00f764bf91df4671eb0866354cbff015ce7b6d",
+  "paired_tests_independently_checked_against_scipy": [
+    {
+      "comparison": "llada/python/CF-L2R",
+      "wins": 57,
+      "losses": 12,
+      "scipy_exact_p": 3.7422494875036195e-08,
+      "passed": true
+    },
+    {
+      "comparison": "llada/python/NPF-CF",
+      "wins": 12,
+      "losses": 19,
+      "scipy_exact_p": 0.28104151505976915,
+      "passed": true
+    },
+    {
+      "comparison": "llada/python/NPF-L2R",
+      "wins": 44,
+      "losses": 6,
+      "scipy_exact_p": 3.243740565039843e-08,
+      "passed": true
+    },
+    {
+      "comparison": "dream/python/CF-L2R",
+      "wins": 14,
+      "losses": 72,
+      "scipy_exact_p": 1.4450157667486737e-10,
+      "passed": true
+    },
+    {
+      "comparison": "dream/python/NPF-CF",
+      "wins": 67,
+      "losses": 11,
+      "scipy_exact_p": 6.11831045524052e-11,
+      "passed": true
+    },
+    {
+      "comparison": "dream/python/NPF-L2R",
+      "wins": 9,
+      "losses": 11,
+      "scipy_exact_p": 0.8238029479980469,
+      "passed": true
+    }
+  ],
+  "all_error_classes_sum_to_denominator": true
+}

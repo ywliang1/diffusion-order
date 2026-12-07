@@ -1,0 +1,11 @@
+model,format,policy,questions,at_step_zero,median_first_eos_commit_step,min_first_eos_commit_step,max_first_eos_commit_step
+llada,python,CF,200,200,0.0,0,0
+llada,python,L2R,200,0,28.5,9,383
+llada,python,NPF,200,0,7.0,3,62
+llada,json,CF,200,200,0.0,0,0
+llada,json,L2R,200,0,60.0,27,383
+dream,python,CF,200,200,0.0,0,0
+dream,python,L2R,200,0,23.0,8,142
+dream,python,NPF,200,0,7.0,3,128
+dream,json,CF,200,180,0.0,0,22
+dream,json,L2R,200,0,28.0,15,383

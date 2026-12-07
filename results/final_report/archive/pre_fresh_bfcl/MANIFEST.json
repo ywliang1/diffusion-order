@@ -1,0 +1,25 @@
+{
+  "scope": "Historical report and plotting diagnostics before fresh BFCL studies; excluded from new BFCL evidence",
+  "files": [
+    {
+      "original_path": "results/final_report/report.md",
+      "archive_path": "results/final_report/archive/pre_fresh_bfcl/report.md",
+      "sha256": "2ac2a2db9e22b70b616c7fb767c28b5b95400b11736464f222ffa09b68ba18c4"
+    },
+    {
+      "original_path": "results/final_report/diagnostics.json",
+      "archive_path": "results/final_report/archive/pre_fresh_bfcl/diagnostics.json",
+      "sha256": "9afdb4123d82ef332bc327667611d0b315bd5bcf4297ec210d491f41358ddf16"
+    },
+    {
+      "original_path": "results/final_report/validation.json",
+      "archive_path": "results/final_report/archive/pre_fresh_bfcl/validation.json",
+      "sha256": "8b8023f5de848b542da60e47ff6bb0c8e509bccbed7cc710a4b9a30c21ae813a"
+    },
+    {
+      "original_path": "experiments/final_report.py",
+      "archive_path": "results/final_report/archive/pre_fresh_bfcl/generator.py",
+      "sha256": "0884086647f8c2f2f23612045fa15e662d82eeb729fe1bdda5b61aa6e13ceee2"
+    }
+  ]
+}

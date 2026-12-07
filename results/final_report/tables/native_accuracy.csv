@@ -1,0 +1,13 @@
+model,format,policy,questions,correct,accuracy,official_pipeline_correct,official_pipeline_accuracy,parse_valid
+llada,python,CF,200,155,0.775,155,0.775,189
+llada,python,L2R,200,110,0.55,110,0.55,183
+llada,python,NPF,200,148,0.74,148,0.74,192
+llada,json,CF,200,149,0.745,149,0.745,188
+llada,json,L2R,200,160,0.8,159,0.795,195
+dream,python,CF,200,74,0.37,74,0.37,158
+dream,python,L2R,200,132,0.66,132,0.66,164
+dream,python,NPF,200,130,0.65,130,0.65,162
+dream,json,CF,200,140,0.7,146,0.73,178
+dream,json,L2R,200,154,0.77,155,0.775,195
+qwen,python,AR,200,161,0.805,161,0.805,195
+qwen,json,AR,200,163,0.815,162,0.81,197

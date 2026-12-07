@@ -1,0 +1,74 @@
+{
+  "scope": "original native BFCL questions; development only",
+  "execution_revision": 2,
+  "shards": {
+    "llada": 3,
+    "dream": 4,
+    "qwen": 1
+  },
+  "parent_freeze_sha256": "68f895eca0d4258d2202343e51be93a83877f4456e346f7fc11ed6161d9fdf72",
+  "parent_inputs_identical": true,
+  "no_parent_predictions_before_amendment": true,
+  "frozen_at_utc": "2026-11-30T02:29:29.603822+00:00",
+  "code_sha256": {
+    "dlm/models.py": "2ff3816c4c31e7a2d60afb44534376c7b25f04765146bac3c50f9fc11d34bce7",
+    "dlm/schedules.py": "e900f063046c888f48b751dc6c1ad2f3fb0f5772ad11910b226dabd06a7c5501",
+    "experiments/bfcl/final_stage/native_v2/DEV_PROTOCOL.md": "eb9c831a2bf3c3d8abc9c1861509037ca62f4cf7beea52210c01d6ab1178a93c",
+    "experiments/bfcl/final_stage/native_v2/EXECUTION_AMENDMENT.md": "070165a8fbf9499c45c6c47026ec9cfea7a8d3fda0cdd0b2ed3c3227a014b1c7",
+    "experiments/bfcl/final_stage/native_v2/common.py": "94f098f03979c386e6e316eb0a112e85458569d239de71d4399fcc10c6345884",
+    "experiments/bfcl/final_stage/native_v2/decode.py": "5f5bbb38f3730a633a9cdc610b6559733c537ff6a6501c9a6ee402404367e588",
+    "experiments/bfcl/final_stage/native_v2/evaluate.py": "bc9626f8d4cf449ed2d57d5ac8fe0660c481655f49ba29fda4d10597c5e8690c",
+    "experiments/bfcl/final_stage/native_v2/launch.py": "3656823871d8f6d5d442c211152c2b461bb84bdd915f26d0be5c1990ff5edf52",
+    "experiments/bfcl/final_stage/native_v2/prepare.py": "d6bd28660cc7dd48c44c564fe738067a9421d0ef86e7f36715fb4f1bd59508ef",
+    "experiments/bfcl/final_stage/native_v2/reference.py": "77b4323bf9ce369536124c6df5ea2a7bd43e20220ef74628255f7ae9be4da28a",
+    "experiments/bfcl/final_stage/native_v2/run.py": "0e74283c08fb158f53e471d8a5c1c6bdc3d7bdf837779f50bab0b60390be29e2",
+    "experiments/bfcl/final_stage/native_v2/run_dev.sh": "22ca0e403ed5ae78b1af470641580fdc1ba4d611da64c5b76f42aa9dd8bfcfcb",
+    "experiments/bfcl/final_stage/native_v2/score.py": "f221cd829de20d6bf567c45e177f210f0827f3ff05552597509840226246a4bd",
+    "experiments/bfcl/inventory.py": "c5d38f6f1eaec429706df8a7d5bf65ec16220782492ee98f6e30bbd8be75ff66"
+  },
+  "data_sha256": {
+    "catalog.jsonl": "ed60886ad607bbbb8f8d5dec30f0797cdc0e4652d19ac2162596a57b6c1b8295",
+    "context_audit.json": "ed9ec15dcce88151c0fd45ba1d3dfd0488c976783b1921979e2a79838326640c",
+    "dev.jsonl": "dd3cf857d46a5d926682e83952a70f27397bb86117489c3ef38494229c9712bc",
+    "test.jsonl": "9834791887842326e5fe71960d87f87f972a66504987812185b1525641e0ab3b",
+    "dev_answers.jsonl": "7276c97142fe17eb45cab60906f926ba55c2d29caa62b954deea2bd5734fd26a",
+    "source_provenance.json": "96cf1f743e23d590b453fd9591f569db8d215a1689e117fd52cb78e334ac3b4c",
+    "split_manifest.json": "2448e8f83d27664158c21a6379699dc3bab990214e70a11c8adda55ad3296be9",
+    "dev_config.json": "0ee6362a440de0bab40ac3b19a878bb8a709362a4909e83d238a6bba1f677e2a",
+    "dev_gold_checks.json": "6d48a820a251690e52486912c149b05d1c1246a0040fca28e7d46fb514c795fa",
+    "scorer_validation_final.json": "e70146d641a97200666a614e08908aa73a3054e3ee3116e1272e559b099b762a",
+    "stop_token_audit.json": "880dacc7bb27a12e2c52f19c396d9d2a2da1e51101e00636183b45289b69e3f4",
+    "native_question_audit.json": "eff5442f9a62b6060d20691e47553435f72639b4186da49baab64e5d0b27a61c",
+    "execution_identity_audit.json": "0976d41932064588707837657f6202f56128499005a844883ee68794ceb7e138"
+  },
+  "models": {
+    "llada": "08b83a6feb34df1a6011b80c3c00c7563e963b07",
+    "dream": "05334cb9faaf763692dcf9d8737c642be2b2a6ae",
+    "qwen": "a09a35458c702b33eeacc393d103063234e8bc28"
+  },
+  "config": {
+    "stage": "native-bfcl-development-only",
+    "seed": 1299201,
+    "output_tokens": 384,
+    "output_rule": "round up (longest validated dev reference + EOS + 32-token margin) to a multiple of 64",
+    "dev_reference_max_tokens": {
+      "llada": {
+        "python": 285,
+        "json": 306
+      },
+      "dream": {
+        "python": 274,
+        "json": 303
+      },
+      "qwen": {
+        "python": 274,
+        "json": 303
+      }
+    },
+    "context_limit": 4096,
+    "masked_tokens_committed_per_pass": 1,
+    "diffusion_passes": 384,
+    "eos_rule": "fill the entire canvas, then crop at the earliest final EOS by output position",
+    "main_generation_enabled": false
+  }
+}
